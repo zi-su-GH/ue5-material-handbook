@@ -30,6 +30,15 @@ v0.2 写的是「别名能用，只是重定向到目标类」。MCP 实测推�
 
 392 个节点堆在一个材质里，编译失败（「只能有一个 Material Attribute Layers 节点」等组合冲突），与节点存在性无关。
 
+**测试方式踩的坑（两次编辑器崩溃）**
+
+| 时间 | 触发 | 报错 | 表现 |
+|---|---|---|---|
+| 15:26 | 材质里含 `GenericConstant` | `LowLevelFatalError [MaterialExpressionGenericConstant.h:15] Pure virtual not implemented` | 编辑器崩溃；那次 `add_material_node` 在客户端只看到 `-32001 Request timed out` |
+| 20:49 | 重启后材质被编辑器打开编译，含未绑定输入的 `MaterialCache` | `Ensure failed: MaterialCacheDescriptor.TagOffset != 0xffffui16`（`PrimitiveSceneProxy.cpp:1288`） | 渲染线程崩溃 |
+
+两次都出在 `/Game/M_Verify` 这个 392 节点的测试材质上。教训：验证节点存不存在，不要往一个材质里堆几百个，更不要混抽象类和依赖运行环境描述的节点；正确做法是一个节点一个材质，或者只建不编译。
+
 **清理**
 
 5 个临时材质用完即删（`/Game/M_Verify`、`M_ProbeTmp`、`M_AProbeTmp`、`M_BProbeTmp`、`M_Tmp2`），复查 `does_asset_exist` 全为 False。

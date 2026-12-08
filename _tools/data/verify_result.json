@@ -17,5 +17,20 @@
  "total_passed": 337,
  "alias_verified": 54,
  "alias_method": "MCP add_material_node 抽测 Remap/Burn 报 UNKNOWN_TYPE；再用 unreal.load_class(None, '/Script/Engine.MaterialExpressionXxx') 全量查 54 个，全部返回 None",
- "cleanup": "5 个临时材质已删：/Game/M_Verify、M_ProbeTmp、M_AProbeTmp、M_BProbeTmp、M_Tmp2（2026-12-08 20:5x 复查均 does_asset_exist=False）"
+ "cleanup": "5 个临时材质已删：/Game/M_Verify、M_ProbeTmp、M_AProbeTmp、M_BProbeTmp、M_Tmp2（2026-12-08 20:5x 复查均 does_asset_exist=False）",
+ "crashes": [
+  {
+   "time": "2026-12-08 15:26",
+   "trigger": "M_Verify 材质里含 GenericConstant",
+   "error": "LowLevelFatalError [MaterialExpressionGenericConstant.h:15] Pure virtual not implemented (UMaterialExpressionGenericConstant::GetConstantValue)",
+   "effect": "编辑器崩溃；同一次 add_material_node 请求在客户端表现为 -32001 Request timed out"
+  },
+  {
+   "time": "2026-12-08 20:49",
+   "trigger": "M_Verify 重启后被材质编辑器打开并编译，含未绑定输入的 MaterialCache 节点",
+   "error": "Ensure condition failed: !bSupportsMaterialCache || MaterialCacheDescriptor.TagOffset != 0xffffui16 (PrimitiveSceneProxy.cpp:1288) — Primitive writes to material cache with an unallocated descriptor",
+   "effect": "渲染线程崩溃（RDGExecute RenderThread），编辑器退出"
+  }
+ ],
+ "crash_lesson": "验证材质不要混入抽象类（会调纯虚函数）和 MaterialCache 这类依赖运行环境描述的节点；节点存在性验证应一个个单独建材质，或只建不编译。"
 }
