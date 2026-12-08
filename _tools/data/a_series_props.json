@@ -1,0 +1,510 @@
+{
+ "ScalarParameter": {
+  "path": "/Script/Engine.MaterialExpressionScalarParameter",
+  "parent": "MaterialExpressionParameter",
+  "inputs": [],
+  "outputs": [
+   ""
+  ],
+  "input_types": [],
+  "props": {
+   "default_value": "0.0",
+   "parameter_name": "Param",
+   "group": "None",
+   "sort_priority": "32",
+   "slider_min": "0.0",
+   "slider_max": "0.0"
+  }
+ },
+ "VectorParameter": {
+  "path": "/Script/Engine.MaterialExpressionVectorParameter",
+  "parent": "MaterialExpressionParameter",
+  "inputs": [],
+  "outputs": [
+   "RGB",
+   "R",
+   "G",
+   "B",
+   "A",
+   "RGBA"
+  ],
+  "input_types": [],
+  "props": {
+   "default_value": "<Struct 'LinearColor' (0x000001CED4C10578) {r: 0.000000, g: ",
+   "parameter_name": "Param",
+   "group": "None",
+   "sort_priority": "32"
+  }
+ },
+ "TextureSampleParameter2D": {
+  "path": "/Script/Engine.MaterialExpressionTextureSampleParameter2D",
+  "parent": "MaterialExpressionTextureSampleParameter",
+  "inputs": [
+   "UVs",
+   "Apply View MipBias"
+  ],
+  "outputs": [
+   "RGB",
+   "R",
+   "G",
+   "B",
+   "A",
+   "RGBA"
+  ],
+  "input_types": [
+   "15",
+   "512"
+  ],
+  "props": {
+   "const_coordinate": "0",
+   "parameter_name": "None",
+   "group": "None",
+   "sort_priority": "32",
+   "texture": "<Object '/Engine/EngineResources/DefaultTexture.DefaultTextu",
+   "sampler_type": "<MaterialSamplerType.SAMPLERTYPE_COLOR: 0>",
+   "sampler_source": "<SamplerSourceMode.SSM_FROM_TEXTURE_ASSET: 0>"
+  }
+ },
+ "TextureCoordinate": {
+  "path": "/Script/Engine.MaterialExpressionTextureCoordinate",
+  "parent": "MaterialExpression",
+  "inputs": [],
+  "outputs": [
+   ""
+  ],
+  "input_types": [],
+  "props": {
+   "u_tiling": "1.0",
+   "v_tiling": "1.0",
+   "coordinate_index": "0"
+  }
+ },
+ "Panner": {
+  "path": "/Script/Engine.MaterialExpressionPanner",
+  "parent": "MaterialExpression",
+  "inputs": [
+   "Coordinate",
+   "Time",
+   "Speed"
+  ],
+  "outputs": [
+   ""
+  ],
+  "input_types": [
+   "15",
+   "15",
+   "15"
+  ],
+  "props": {
+   "const_coordinate": "0",
+   "speed_x": "0.0",
+   "speed_y": "0.0"
+  }
+ },
+ "Multiply": {
+  "path": "/Script/Engine.MaterialExpressionMultiply",
+  "parent": "MaterialExpression",
+  "inputs": [
+   "A",
+   "B"
+  ],
+  "outputs": [
+   ""
+  ],
+  "input_types": [
+   "15",
+   "15"
+  ],
+  "props": {
+   "const_a": "0.0",
+   "const_b": "1.0"
+  }
+ },
+ "Add": {
+  "path": "/Script/Engine.MaterialExpressionAdd",
+  "parent": "MaterialExpression",
+  "inputs": [
+   "A",
+   "B"
+  ],
+  "outputs": [
+   ""
+  ],
+  "input_types": [
+   "15",
+   "15"
+  ],
+  "props": {
+   "const_a": "0.0",
+   "const_b": "1.0"
+  }
+ },
+ "Power": {
+  "path": "/Script/Engine.MaterialExpressionPower",
+  "parent": "MaterialExpression",
+  "inputs": [
+   "Base",
+   "Exp"
+  ],
+  "outputs": [
+   ""
+  ],
+  "input_types": [
+   "15",
+   "15"
+  ],
+  "props": {
+   "const_exponent": "2.0"
+  }
+ },
+ "Clamp": {
+  "path": "/Script/Engine.MaterialExpressionClamp",
+  "parent": "MaterialExpression",
+  "inputs": [
+   "None",
+   "Min",
+   "Max"
+  ],
+  "outputs": [
+   ""
+  ],
+  "input_types": [
+   "15",
+   "15",
+   "15"
+  ],
+  "props": {
+   "min_default": "0.0",
+   "max_default": "1.0"
+  }
+ },
+ "OneMinus": {
+  "path": "/Script/Engine.MaterialExpressionOneMinus",
+  "parent": "MaterialExpression",
+  "inputs": [
+   "None"
+  ],
+  "outputs": [
+   ""
+  ],
+  "input_types": [
+   "15"
+  ],
+  "props": {}
+ },
+ "ComponentMask": {
+  "path": "/Script/Engine.MaterialExpressionComponentMask",
+  "parent": "MaterialExpression",
+  "inputs": [
+   "None"
+  ],
+  "outputs": [
+   ""
+  ],
+  "input_types": [
+   "15"
+  ],
+  "props": {
+   "r": "False",
+   "g": "False",
+   "b": "False",
+   "a": "False"
+  }
+ },
+ "AppendVector": {
+  "path": "/Script/Engine.MaterialExpressionAppendVector",
+  "parent": "MaterialExpression",
+  "inputs": [
+   "A",
+   "B"
+  ],
+  "outputs": [
+   ""
+  ],
+  "input_types": [
+   "15",
+   "15"
+  ],
+  "props": {}
+ },
+ "Desaturation": {
+  "path": "/Script/Engine.MaterialExpressionDesaturation",
+  "parent": "MaterialExpression",
+  "inputs": [
+   "None",
+   "Fraction"
+  ],
+  "outputs": [
+   ""
+  ],
+  "input_types": [
+   "15",
+   "15"
+  ],
+  "props": {}
+ },
+ "Time": {
+  "path": "/Script/Engine.MaterialExpressionTime",
+  "parent": "MaterialExpression",
+  "inputs": [],
+  "outputs": [
+   ""
+  ],
+  "input_types": [],
+  "props": {
+   "period": "0.0"
+  }
+ },
+ "WorldPosition": {
+  "path": "/Script/Engine.MaterialExpressionWorldPosition",
+  "parent": "MaterialExpression",
+  "inputs": [],
+  "outputs": [
+   "XYZ",
+   "XY",
+   "Z"
+  ],
+  "input_types": [],
+  "props": {}
+ },
+ "VertexNormalWS": {
+  "path": "/Script/Engine.MaterialExpressionVertexNormalWS",
+  "parent": "MaterialExpressionExternalCodeBase",
+  "inputs": [],
+  "outputs": [
+   ""
+  ],
+  "input_types": [],
+  "props": {}
+ },
+ "DotProduct": {
+  "path": "/Script/Engine.MaterialExpressionDotProduct",
+  "parent": "MaterialExpression",
+  "inputs": [
+   "A",
+   "B"
+  ],
+  "outputs": [
+   ""
+  ],
+  "input_types": [
+   "15",
+   "15"
+  ],
+  "props": {}
+ },
+ "If": {
+  "path": "/Script/Engine.MaterialExpressionIf",
+  "parent": "MaterialExpression",
+  "inputs": [
+   "A",
+   "B",
+   "A > B",
+   "A == B",
+   "A < B"
+  ],
+  "outputs": [
+   ""
+  ],
+  "input_types": [
+   "20777487",
+   "20777487",
+   "1024",
+   "1024",
+   "1024"
+  ],
+  "props": {
+   "const_b": "0.0"
+  }
+ },
+ "StaticSwitch": {
+  "path": "/Script/Engine.MaterialExpressionStaticSwitch",
+  "parent": "MaterialExpression",
+  "inputs": [
+   "True",
+   "False",
+   "Value"
+  ],
+  "outputs": [
+   ""
+  ],
+  "input_types": [
+   "1024",
+   "1024",
+   "16777216"
+  ],
+  "props": {
+   "default_value": "False"
+  }
+ },
+ "Custom": {
+  "path": "/Script/Engine.MaterialExpressionCustom",
+  "parent": "MaterialExpression",
+  "inputs": [
+   "None"
+  ],
+  "outputs": [
+   ""
+  ],
+  "input_types": [
+   "1024"
+  ],
+  "props": {}
+ },
+ "Comment": {
+  "path": "/Script/Engine.MaterialExpressionComment",
+  "parent": "MaterialExpression",
+  "inputs": [],
+  "outputs": [
+   ""
+  ],
+  "input_types": [],
+  "props": {}
+ },
+ "MakeMaterialAttributes": {
+  "path": "/Script/Engine.MaterialExpressionMakeMaterialAttributes",
+  "parent": "MaterialExpression",
+  "inputs": [
+   "BaseColor",
+   "Metallic",
+   "Specular",
+   "Roughness",
+   "Anisotropy",
+   "EmissiveColor",
+   "Opacity",
+   "OpacityMask",
+   "Normal",
+   "Tangent",
+   "WorldPositionOffset",
+   "SubsurfaceColor",
+   "ClearCoat",
+   "ClearCoatRoughness",
+   "AmbientOcclusion",
+   "Refraction",
+   "CustomizedUVs_0",
+   "CustomizedUVs_1",
+   "CustomizedUVs_2",
+   "CustomizedUVs_3",
+   "CustomizedUVs_4",
+   "CustomizedUVs_5",
+   "CustomizedUVs_6",
+   "CustomizedUVs_7",
+   "PixelDepthOffset",
+   "ShadingModel",
+   "Displacement"
+  ],
+  "outputs": [
+   ""
+  ],
+  "input_types": [
+   "15",
+   "15",
+   "15",
+   "15",
+   "15",
+   "15",
+   "15",
+   "15",
+   "15",
+   "15",
+   "15",
+   "15",
+   "15",
+   "15",
+   "15",
+   "15",
+   "15",
+   "15",
+   "15",
+   "15",
+   "15",
+   "15",
+   "15",
+   "15",
+   "15",
+   "65536",
+   "15"
+  ],
+  "props": {}
+ },
+ "BreakMaterialAttributes": {
+  "path": "/Script/Engine.MaterialExpressionBreakMaterialAttributes",
+  "parent": "MaterialExpression",
+  "inputs": [
+   "属性"
+  ],
+  "outputs": [
+   "BaseColor",
+   "Metallic",
+   "Specular",
+   "Roughness",
+   "Anisotropy",
+   "EmissiveColor",
+   "Opacity",
+   "OpacityMask",
+   "Normal",
+   "Tangent",
+   "WorldPositionOffset",
+   "SubsurfaceColor",
+   "ClearCoat",
+   "ClearCoatRoughness",
+   "AmbientOcclusion",
+   "Refraction",
+   "CustomizedUV0",
+   "CustomizedUV1",
+   "CustomizedUV2",
+   "CustomizedUV3",
+   "CustomizedUV4",
+   "CustomizedUV5",
+   "CustomizedUV6",
+   "CustomizedUV7",
+   "PixelDepthOffset",
+   "ShadingModel",
+   "Displacement"
+  ],
+  "input_types": [
+   "2048"
+  ],
+  "props": {}
+ },
+ "SceneDepth": {
+  "path": "/Script/Engine.MaterialExpressionSceneDepth",
+  "parent": "MaterialExpression",
+  "inputs": [
+   "UVs"
+  ],
+  "outputs": [
+   "R"
+  ],
+  "input_types": [
+   "15"
+  ],
+  "props": {}
+ },
+ "PixelDepth": {
+  "path": "/Script/Engine.MaterialExpressionPixelDepth",
+  "parent": "MaterialExpressionExternalCodeBase",
+  "inputs": [],
+  "outputs": [
+   "R"
+  ],
+  "input_types": [],
+  "props": {}
+ },
+ "Noise": {
+  "path": "/Script/Engine.MaterialExpressionNoise",
+  "parent": "MaterialExpression",
+  "inputs": [
+   "World Position",
+   "FilterWidth"
+  ],
+  "outputs": [
+   ""
+  ],
+  "input_types": [
+   "15",
+   "15"
+  ],
+  "props": {}
+ }
+}

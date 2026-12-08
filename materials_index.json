@@ -2,7 +2,7 @@
  "engine": "5.8.4-58902052",
  "generated": "2026-12-08",
  "total": 392,
- "built": 7,
+ "built": 33,
  "fields": [
   "no",
   "cn",
@@ -61,7 +61,7 @@
    "group": "param",
    "groupName": "参数",
    "detail": "详版",
-   "built": false
+   "built": true
   },
   {
    "no": "A06",
@@ -71,7 +71,7 @@
    "group": "param",
    "groupName": "参数",
    "detail": "详版",
-   "built": false
+   "built": true
   },
   {
    "no": "A07",
@@ -81,7 +81,7 @@
    "group": "texture",
    "groupName": "纹理与采样",
    "detail": "详版",
-   "built": false
+   "built": true
   },
   {
    "no": "A08",
@@ -91,17 +91,17 @@
    "group": "texture",
    "groupName": "纹理与采样",
    "detail": "详版",
-   "built": false
+   "built": true
   },
   {
    "no": "A09",
-   "cn": "平移 UV",
+   "cn": "平移UV",
    "en": "Panner",
    "path": "/Script/Engine.MaterialExpressionPanner",
    "group": "texture",
    "groupName": "纹理与采样",
    "detail": "详版",
-   "built": false
+   "built": true
   },
   {
    "no": "A10",
@@ -111,7 +111,7 @@
    "group": "math",
    "groupName": "算术与数学",
    "detail": "详版",
-   "built": false
+   "built": true
   },
   {
    "no": "A11",
@@ -121,7 +121,7 @@
    "group": "math",
    "groupName": "算术与数学",
    "detail": "详版",
-   "built": false
+   "built": true
   },
   {
    "no": "A12",
@@ -131,7 +131,7 @@
    "group": "math",
    "groupName": "算术与数学",
    "detail": "详版",
-   "built": false
+   "built": true
   },
   {
    "no": "A13",
@@ -141,7 +141,7 @@
    "group": "math",
    "groupName": "算术与数学",
    "detail": "详版",
-   "built": false
+   "built": true
   },
   {
    "no": "A14",
@@ -151,7 +151,7 @@
    "group": "math",
    "groupName": "算术与数学",
    "detail": "详版",
-   "built": false
+   "built": true
   },
   {
    "no": "A15",
@@ -161,7 +161,7 @@
    "group": "vector",
    "groupName": "向量与通道",
    "detail": "详版",
-   "built": false
+   "built": true
   },
   {
    "no": "A16",
@@ -171,7 +171,7 @@
    "group": "vector",
    "groupName": "向量与通道",
    "detail": "详版",
-   "built": false
+   "built": true
   },
   {
    "no": "A17",
@@ -181,7 +181,7 @@
    "group": "color",
    "groupName": "颜色处理",
    "detail": "详版",
-   "built": false
+   "built": true
   },
   {
    "no": "A18",
@@ -191,7 +191,7 @@
    "group": "math",
    "groupName": "算术与数学",
    "detail": "详版",
-   "built": false
+   "built": true
   },
   {
    "no": "A19",
@@ -201,7 +201,7 @@
    "group": "coord",
    "groupName": "坐标与空间",
    "detail": "详版",
-   "built": false
+   "built": true
   },
   {
    "no": "A20",
@@ -211,7 +211,7 @@
    "group": "coord",
    "groupName": "坐标与空间",
    "detail": "详版",
-   "built": false
+   "built": true
   },
   {
    "no": "A21",
@@ -221,7 +221,7 @@
    "group": "math",
    "groupName": "算术与数学",
    "detail": "详版",
-   "built": false
+   "built": true
   },
   {
    "no": "A22",
@@ -231,7 +231,7 @@
    "group": "flow",
    "groupName": "流程控制",
    "detail": "详版",
-   "built": false
+   "built": true
   },
   {
    "no": "A23",
@@ -241,17 +241,17 @@
    "group": "flow",
    "groupName": "流程控制",
    "detail": "详版",
-   "built": false
+   "built": true
   },
   {
    "no": "A24",
-   "cn": "自定义 HLSL",
+   "cn": "自定义HLSL",
    "en": "Custom",
    "path": "/Script/Engine.MaterialExpressionCustom",
    "group": "util",
    "groupName": "工具与组织",
    "detail": "详版",
-   "built": false
+   "built": true
   },
   {
    "no": "A25",
@@ -261,7 +261,7 @@
    "group": "util",
    "groupName": "工具与组织",
    "detail": "详版",
-   "built": false
+   "built": true
   },
   {
    "no": "A26",
@@ -271,7 +271,7 @@
    "group": "matattr",
    "groupName": "材质属性",
    "detail": "详版",
-   "built": false
+   "built": true
   },
   {
    "no": "A27",
@@ -281,7 +281,7 @@
    "group": "matattr",
    "groupName": "材质属性",
    "detail": "详版",
-   "built": false
+   "built": true
   },
   {
    "no": "A28",
@@ -291,7 +291,7 @@
    "group": "scene",
    "groupName": "场景与深度",
    "detail": "详版",
-   "built": false
+   "built": true
   },
   {
    "no": "A29",
@@ -301,7 +301,7 @@
    "group": "scene",
    "groupName": "场景与深度",
    "detail": "详版",
-   "built": false
+   "built": true
   },
   {
    "no": "A30",
@@ -311,7 +311,7 @@
    "group": "trig",
    "groupName": "三角与噪声",
    "detail": "详版",
-   "built": false
+   "built": true
   },
   {
    "no": "B001",

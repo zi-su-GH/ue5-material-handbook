@@ -603,7 +603,7 @@
   },
   {
    "name": "Panner",
-   "cn": "平移 UV",
+   "cn": "平移UV",
    "group": "texture"
   },
   {
@@ -678,7 +678,7 @@
   },
   {
    "name": "Custom",
-   "cn": "自定义 HLSL",
+   "cn": "自定义HLSL",
    "group": "util"
   },
   {
