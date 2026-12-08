@@ -11,7 +11,7 @@
 <details open>
 <summary>展开：用途</summary>
 
-> **这是重定向别名。** 在编辑器里添加 `MaterialXRgbToHsv`，实际创建出来的是 `RgbToHsv` 节点——引擎保留旧类名做兼容，两者是同一个东西。同一节点看 [B140 RgbToHsv](B140_RGB转HSV_RgbToHsv.md)。
+> **这是重定向别名，名字不可用。** 按 `MaterialXRgbToHsv` 这个名字添加会失败（MCP 报 `UNKNOWN_TYPE: Unknown node type`）；能创建出来的是 `RgbToHsv`。别名只存在于反射绑定层，编辑器里显示的是 `RgbToHsv` 节点。同一节点看 [B140 RgbToHsv](B140_RGB转HSV_RgbToHsv.md)。
 
 > 自动生成条目。本页只有实读的引脚与元数据，用途解释待补。
 

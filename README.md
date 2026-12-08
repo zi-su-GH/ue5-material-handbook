@@ -26,7 +26,7 @@ UE 5.8.4 材质编辑器里 **每一个可添加节点** 一篇文档：它是�
 
 现状：**392 篇全部建成**。A 系列 30 篇手写（引脚、属性、配法、坑都在）；B 系列 362 篇的内容核心是实读引脚表，用途解释大多标着「待补」——两档厚薄不同，0B 的详细度列能区分。
 
-**392 里有 54 个是重定向别名**：在编辑器里添加 `StrataSlabBSDF` 实际出现的是 `SubstrateSlabBSDF`，加 `Overlay` 得到的是 `MaterialXOverlay`。这类条目的 §1 第一行会说明并链到目标篇，全表在 00 的 §5。
+**392 里有 54 个名字不可用**：`StrataSlabBSDF`、`Overlay`、`Remap` 这类是重定向别名，按名添加会报 `UNKNOWN_TYPE`，能建出来的是 `SubstrateSlabBSDF`、`MaterialXOverlay`、`MaterialXRemap`。这类条目的 §1 第一行会说明并链到目标篇，全表在 00 的 §5，实测记录在 §5.4。
 
 ## 数据从哪来
 

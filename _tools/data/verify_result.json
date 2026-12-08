@@ -1,0 +1,18 @@
+{
+ "method": "MCP material.add_material_node（nodeKind=batch），materialPath=/Game/M_Verify，UE 5.8.4，2026-12-08",
+ "tested_independent": 337,
+ "succeeded": 337,
+ "failed": [],
+ "alias_tested_sample": [
+  "Remap",
+  "Burn",
+  "Overlay(未执行，Burn 已中断)"
+ ],
+ "alias_result": "UNKNOWN_TYPE：Unknown node type",
+ "abstract": {
+  "GenericConstant": "引擎日志报 Class which was marked abstract，创建后被 nulled out"
+ },
+ "note": "MCP 按类名字符串查找 UClass，别名类名不在任何模块里，所以按名添加失败。Python 的 unreal 模块绑定含别名转发，能拿到类对象并重定向，两者结论不同。",
+ "mcp_quirk": "nodeType='StaticSwitch' 被 MCP 当成简写，实际创建 StaticSwitchParameter",
+ "total_passed": 337
+}

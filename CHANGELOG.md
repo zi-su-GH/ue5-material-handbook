@@ -4,6 +4,32 @@
 
 ---
 
+## v0.3 · 2026-12-08 · MCP 逐个实测
+
+**方法**
+
+建 `/Game/M_Verify`，用 `material.add_material_node` 的 batch 模式分 5 批把 392 个条目逐个添加，只判断存不存在。
+
+**结果**
+
+| 类别 | 数 | 结果 |
+|---|---|---|
+| 独立节点 | 337 | 全部 success |
+| 重定向别名 | 54 | 全部 `UNKNOWN_TYPE` |
+| 抽象类 | 1 | `GenericConstant`，创建后被置空 |
+
+**修正了 v0.2 的一个错误结论**
+
+v0.2 写的是「别名能用，只是重定向到目标类」。MCP 实测推翻了：`Remap`、`Burn` 按名添加直接报 `UNKNOWN_TYPE`。两种通道行为不同——Python 的 `unreal` 模块导出了 UHT 的别名转发，能拿到类对象；MCP 按类名字符串找 UClass，别名不在任何模块里。人用的是按名添加这条路，所以以 MCP 为准。
+
+**记录的一个 MCP 怪例**
+
+`nodeType="StaticSwitch"` 被 MCP 当成简写，实际创建的是 `StaticSwitchParameter`。MCP 有一层自己的短名映射。
+
+**副作用**
+
+392 个节点堆在一个材质里，编译失败（「只能有一个 Material Attribute Layers 节点」等组合冲突），与节点存在性无关。临时材质已清理。
+
 ## v0.2 · 2026-12-08 · B 系列全量生成
 
 **规模**
