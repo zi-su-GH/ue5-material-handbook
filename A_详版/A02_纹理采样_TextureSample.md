@@ -165,7 +165,7 @@
 - A07 TextureSampleParameter2D —— 正文「用 `TextureSampleParameter2D`」，见 §1
 - A08 TextureCoordinate —— 正文「接 `TextureCoordinate`」，见 §3 配法三
 - A09 Panner —— 正文「`Panner`（SpeedX / SpeedY 控流速）」，见 §3 配法三
-- [A03 LinearInterpolate](A03_线性插值_LinearInterpolate.md) —— 正文「用 `LinearInterpolate` 混」，见 §3 配法四
+- [A03 LinearInterpolate](A03_线性插值_LinearInterpolate%28Lerp%29.md) —— 正文「用 `LinearInterpolate` 混」，见 §3 配法四
 - A15 ComponentMask —— 正文「用 `RGB` 再接 `ComponentMask`」，见 §2.2
 
 </details>
@@ -174,4 +174,4 @@
 
 ---
 
-> **编号 A02** ｜ [主清单](../00_总纲/00_材质_清单.md) ｜ [0A 分组总览](../00_总纲/0A_节点分组总览.md) ｜ [0B 全量索引](../00_总纲/0B_单节点全量索引.md) ｜ [0C 引脚类型](../00_总纲/0C_引脚类型与数据流.md) ｜ 上一篇 [A01 Constant3Vector](A01_常量三通道_Constant3Vector.md) ｜ 下一篇 [A03 LinearInterpolate](A03_线性插值_LinearInterpolate.md)
+> **编号 A02** ｜ [主清单](../00_总纲/00_材质_清单.md) ｜ [0A 分组总览](../00_总纲/0A_节点分组总览.md) ｜ [0B 全量索引](../00_总纲/0B_单节点全量索引.md) ｜ [0C 引脚类型](../00_总纲/0C_引脚类型与数据流.md) ｜ 上一篇 [A01 Constant3Vector](A01_常量三通道_Constant3Vector.md) ｜ 下一篇 [A03 LinearInterpolate](A03_线性插值_LinearInterpolate%28Lerp%29.md)
