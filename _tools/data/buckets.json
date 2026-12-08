@@ -1,0 +1,716 @@
+{
+ "engine": "5.8.4-58902052",
+ "source": "反射实读（unreal 模块 dir() + CDO 读取），2026-12-08",
+ "groups": [
+  {
+   "key": "const",
+   "name": "常量与字面量",
+   "members": [
+    "Constant",
+    "Constant2Vector",
+    "Constant3Vector",
+    "Constant4Vector",
+    "ConstantBiasScale",
+    "ConstantDouble",
+    "DataDrivenShaderPlatformInfoSwitch",
+    "GenericConstant",
+    "ShadingModel",
+    "StaticBool"
+   ]
+  },
+  {
+   "key": "param",
+   "name": "参数",
+   "members": [
+    "ChannelMaskParameter",
+    "CollectionParameter",
+    "CollectionTransform",
+    "CurveAtlasRowParameter",
+    "DoubleVectorParameter",
+    "DynamicParameter",
+    "FontSampleParameter",
+    "ScalarParameter",
+    "StaticBoolParameter",
+    "StaticComponentMaskParameter",
+    "StaticSwitchParameter",
+    "VectorParameter"
+   ]
+  },
+  {
+   "key": "math",
+   "name": "算术与数学",
+   "members": [
+    "Abs",
+    "Add",
+    "Ceil",
+    "Clamp",
+    "CrossProduct",
+    "DDX",
+    "DDY",
+    "DeltaTime",
+    "DeriveNormalZ",
+    "Divide",
+    "DotProduct",
+    "Exponential",
+    "Exponential2",
+    "FloatToUInt",
+    "Floor",
+    "Fmod",
+    "Frac",
+    "InverseLinearInterpolate",
+    "Length",
+    "LinearInterpolate",
+    "Logarithm",
+    "Logarithm10",
+    "Logarithm2",
+    "Max",
+    "Min",
+    "Modulo",
+    "Multiply",
+    "Normalize",
+    "OneMinus",
+    "Power",
+    "Remap",
+    "Round",
+    "Saturate",
+    "Sign",
+    "SmoothStep",
+    "SphereMask",
+    "SphericalParticleOpacity",
+    "SquareRoot",
+    "Step",
+    "Subtract",
+    "Time",
+    "Truncate",
+    "TruncateLWC",
+    "UIntToFloat"
+   ]
+  },
+  {
+   "key": "trig",
+   "name": "三角与噪声",
+   "members": [
+    "Arccosine",
+    "ArccosineFast",
+    "Arcsine",
+    "ArcsineFast",
+    "Arctangent",
+    "Arctangent2",
+    "Arctangent2Fast",
+    "ArctangentFast",
+    "Cosine",
+    "Noise",
+    "ScalarBlueNoise",
+    "Sine",
+    "Sobol",
+    "Tangent",
+    "TemporalSobol",
+    "VectorNoise"
+   ]
+  },
+  {
+   "key": "vector",
+   "name": "向量与通道",
+   "members": [
+    "Append3Vector",
+    "Append4Vector",
+    "AppendVector",
+    "ComponentMask",
+    "RotateAboutAxis",
+    "Rotator",
+    "Transform",
+    "TransformPosition"
+   ]
+  },
+  {
+   "key": "composite",
+   "name": "混合与合成",
+   "members": [
+    "Blend",
+    "Burn",
+    "Difference",
+    "DisjointOver",
+    "Dodge",
+    "Mask",
+    "Matte",
+    "Minus",
+    "Over",
+    "Overlay",
+    "Place2D",
+    "Plus",
+    "Premult",
+    "Ramp4",
+    "RampLeftRight",
+    "RampTopBottom",
+    "Rotate2D",
+    "SplitLeftRight",
+    "SplitTopBottom",
+    "Unpremult"
+   ]
+  },
+  {
+   "key": "texture",
+   "name": "纹理与采样",
+   "members": [
+    "AntialiasedTextureMask",
+    "BumpOffset",
+    "FontSample",
+    "Panner",
+    "RecordTextureStreamingInfo",
+    "SpriteTextureSampler",
+    "TextureCoordinate",
+    "TextureObject",
+    "TextureObjectFromCollection",
+    "TextureObjectParameter",
+    "TextureProperty",
+    "TextureSample",
+    "TextureSampleParameter2D",
+    "TextureSampleParameter2DArray",
+    "TextureSampleParameterBlur",
+    "TextureSampleParameterCube",
+    "TextureSampleParameterCubeArray",
+    "TextureSampleParameterSubUV",
+    "TextureSampleParameterVolume"
+   ]
+  },
+  {
+   "key": "coord",
+   "name": "坐标与空间",
+   "members": [
+    "ActorPositionWS",
+    "Bounds",
+    "CameraPositionWS",
+    "CameraVectorWS",
+    "LightVector",
+    "LocalPosition",
+    "MapARPassthroughCameraUV",
+    "ObjectBounds",
+    "ObjectLocalBounds",
+    "ObjectOrientation",
+    "ObjectPositionWS",
+    "ObjectRadius",
+    "PixelNormalWS",
+    "PreSkinnedLocalBounds",
+    "PreSkinnedNormal",
+    "PreSkinnedPosition",
+    "ReflectionVectorWS",
+    "TwoSidedSign",
+    "VertexColor",
+    "VertexNormalWS",
+    "VertexTangentWS",
+    "ViewProperty",
+    "ViewSize",
+    "WorldPosition"
+   ]
+  },
+  {
+   "key": "color",
+   "name": "颜色处理",
+   "members": [
+    "AtmosphericFogColor",
+    "BlackBody",
+    "ColorRamp",
+    "Desaturation",
+    "HairColor",
+    "HsvToRgb",
+    "Luminance",
+    "RgbToHsv",
+    "SRGBColorToWorkingColorSpace"
+   ]
+  },
+  {
+   "key": "scene",
+   "name": "场景与深度",
+   "members": [
+    "DBufferTexture",
+    "DepthFade",
+    "DepthOfFieldFunction",
+    "Distance",
+    "DistanceCullFade",
+    "DistanceFieldApproxAO",
+    "DistanceFieldGradient",
+    "DistanceFieldsRenderingSwitch",
+    "DistanceToNearestSurface",
+    "FontSignedDistance",
+    "PathTracingBufferTexture",
+    "PixelDepth",
+    "SceneColor",
+    "SceneDepth",
+    "SceneDepthWithoutWater",
+    "SceneTexelSize",
+    "SceneTexture",
+    "Screen",
+    "ScreenPosition",
+    "UserSceneTexture"
+   ]
+  },
+  {
+   "key": "light",
+   "name": "光照与阴影",
+   "members": [
+    "AtmosphericLightColor",
+    "AtmosphericLightVector",
+    "EyeAdaptation",
+    "EyeAdaptationInverse",
+    "Fresnel",
+    "GIReplace",
+    "LightmapUVs",
+    "LightmassReplace",
+    "MainDirectionalLight",
+    "PrecomputedAOMask",
+    "ReflectionCapturePassSwitch",
+    "ShadowReplace"
+   ]
+  },
+  {
+   "key": "sky",
+   "name": "大气与体积",
+   "members": [
+    "CloudSampleAttribute",
+    "SkyAtmosphereAerialPerspective",
+    "SkyAtmosphereDistantLightScatteredLuminance",
+    "SkyAtmosphereLightDirection",
+    "SkyAtmosphereLightDiskLuminance",
+    "SkyAtmosphereLightIlluminance",
+    "SkyAtmosphereLightIlluminanceOnGround",
+    "SkyAtmosphereViewLuminance",
+    "SkyLightEnvMapSample",
+    "SparseVolumeTextureObject",
+    "SparseVolumeTextureObjectParameter",
+    "SparseVolumeTextureSample",
+    "SparseVolumeTextureSampleParameter",
+    "VolumetricAdvancedMaterialInput",
+    "VolumetricCloudEmptySpaceSkippingInput"
+   ]
+  },
+  {
+   "key": "particle",
+   "name": "粒子与特效",
+   "members": [
+    "DecalColor",
+    "DecalDerivative",
+    "DecalLifetimeOpacity",
+    "DecalMipmapLevel",
+    "HairAttributes",
+    "ParticleColor",
+    "ParticleDirection",
+    "ParticleMacroUV",
+    "ParticleMotionBlurFade",
+    "ParticlePositionWS",
+    "ParticleRadius",
+    "ParticleRandom",
+    "ParticleRelativeTime",
+    "ParticleSize",
+    "ParticleSpeed",
+    "ParticleSpriteRotation",
+    "ParticleSubUV",
+    "ParticleSubUVProperties",
+    "PerInstanceCustomData",
+    "PerInstanceCustomData3Vector",
+    "PerInstanceFadeAmount",
+    "PerInstanceRandom",
+    "VertexInterpolator"
+   ]
+  },
+  {
+   "key": "matattr",
+   "name": "材质属性",
+   "members": [
+    "BlendMaterialAttributes",
+    "BreakMaterialAttributes",
+    "GetMaterialAttributes",
+    "LayerStack",
+    "LegacyBlendMaterialAttributes",
+    "MakeMaterialAttributes",
+    "MaterialAttributeLayers",
+    "SetMaterialAttributes"
+   ]
+  },
+  {
+   "key": "flow",
+   "name": "流程控制",
+   "members": [
+    "BindlessSwitch",
+    "FeatureLevelSwitch",
+    "If",
+    "IfThenElse",
+    "IsFirstPerson",
+    "IsOrthographic",
+    "NaniteReplace",
+    "PathTracingQualitySwitch",
+    "PathTracingRayTypeSwitch",
+    "PostVolumeUserFlagTest",
+    "PreviousFrameSwitch",
+    "QualitySwitch",
+    "RayTracingQualitySwitch",
+    "RequiredSamplersSwitch",
+    "ShaderStageSwitch",
+    "ShadingPathSwitch",
+    "StaticSwitch",
+    "Switch"
+   ]
+  },
+  {
+   "key": "output",
+   "name": "输出节点",
+   "members": [
+    "AbsorptionMediumMaterialOutput",
+    "BentNormalCustomOutput",
+    "ClearCoatNormalCustomOutput",
+    "FirstPersonOutput",
+    "FunctionOutput",
+    "LandscapeGrassOutput",
+    "LandscapePhysicalMaterialOutput",
+    "MaterialLayerOutput",
+    "MotionVectorWorldOffsetOutput",
+    "NeuralNetworkOutput",
+    "RuntimeVirtualTextureOutput",
+    "SingleLayerWaterMaterialOutput",
+    "SubsurfaceMediumMaterialOutput",
+    "TangentOutput",
+    "TemporalResponsivenessOutput",
+    "ThinTranslucentMaterialOutput",
+    "VolumetricAdvancedMaterialOutput",
+    "VolumetricCloudEmptySpaceSkippingOutput"
+   ]
+  },
+  {
+   "key": "substrate",
+   "name": "Substrate 分层着色",
+   "members": [
+    "StrataAdd",
+    "StrataConvertToDecal",
+    "StrataEyeBSDF",
+    "StrataHairBSDF",
+    "StrataHazinessToSecondaryRoughness",
+    "StrataHorizontalMixing",
+    "StrataLegacyConversion",
+    "StrataLightFunction",
+    "StrataMetalnessToDiffuseAlbedoF0",
+    "StrataPostProcess",
+    "StrataSimpleClearCoatBSDF",
+    "StrataSingleLayerWaterBSDF",
+    "StrataSlabBSDF",
+    "StrataThinFilm",
+    "StrataTransmittanceToMFP",
+    "StrataUI",
+    "StrataUnlitBSDF",
+    "StrataVerticalLayering",
+    "StrataVolumetricFogCloudBSDF",
+    "StrataWeight",
+    "SubstrateAdd",
+    "SubstrateConvertMaterialAttributes",
+    "SubstrateConvertToDecal",
+    "SubstrateEyeBSDF",
+    "SubstrateHairBSDF",
+    "SubstrateHazinessToSecondaryRoughness",
+    "SubstrateHorizontalMixing",
+    "SubstrateLightFunction",
+    "SubstrateMetalnessToDiffuseAlbedoF0",
+    "SubstratePostProcess",
+    "SubstrateSelect",
+    "SubstrateShadingModels",
+    "SubstrateSimpleClearCoatBSDF",
+    "SubstrateSingleLayerWaterBSDF",
+    "SubstrateSlabBSDF",
+    "SubstrateThinFilm",
+    "SubstrateToonBSDF",
+    "SubstrateTransmittanceToMFP",
+    "SubstrateUI",
+    "SubstrateUnlitBSDF",
+    "SubstrateVerticalLayering",
+    "SubstrateVolumetricFogCloudBSDF",
+    "SubstrateWeight"
+   ]
+  },
+  {
+   "key": "materialx",
+   "name": "MaterialX 节点",
+   "members": [
+    "MaterialXAppend3Vector",
+    "MaterialXAppend4Vector",
+    "MaterialXBurn",
+    "MaterialXContrast",
+    "MaterialXDifference",
+    "MaterialXDisjointOver",
+    "MaterialXDodge",
+    "MaterialXExponential",
+    "MaterialXFractal",
+    "MaterialXFractal3D",
+    "MaterialXHsvToRgb",
+    "MaterialXLength",
+    "MaterialXLogarithm",
+    "MaterialXLuminance",
+    "MaterialXMask",
+    "MaterialXMatte",
+    "MaterialXMinus",
+    "MaterialXMod",
+    "MaterialXOver",
+    "MaterialXOverlay",
+    "MaterialXPlace2D",
+    "MaterialXPlus",
+    "MaterialXPremult",
+    "MaterialXRamp4",
+    "MaterialXRampLeftRight",
+    "MaterialXRampTopBottom",
+    "MaterialXRange",
+    "MaterialXRemap",
+    "MaterialXRgbToHsv",
+    "MaterialXRotate2D",
+    "MaterialXScreen",
+    "MaterialXSplitLeftRight",
+    "MaterialXSplitTopBottom",
+    "MaterialXSwizzle",
+    "MaterialXTextureSampleParameterBlur",
+    "MaterialXUnpremult"
+   ]
+  },
+  {
+   "key": "landscape",
+   "name": "地形与植被",
+   "members": [
+    "LandscapeLayerBlend",
+    "LandscapeLayerCoords",
+    "LandscapeLayerSample",
+    "LandscapeLayerSwitch",
+    "LandscapeLayerWeight",
+    "LandscapeVisibilityMask",
+    "SpeedTree",
+    "TerrainLayerCoords",
+    "TerrainLayerSwitch",
+    "TerrainLayerWeight"
+   ]
+  },
+  {
+   "key": "virtualtex",
+   "name": "虚拟纹理",
+   "members": [
+    "MeshPaintTextureCoordinateIndex",
+    "MeshPaintTextureObject",
+    "MeshPaintTextureReplace",
+    "RuntimeVirtualTextureCustomData",
+    "RuntimeVirtualTextureReplace",
+    "RuntimeVirtualTextureSample",
+    "RuntimeVirtualTextureSampleParameter",
+    "TextureCollection",
+    "TextureCollectionParameter",
+    "VirtualTextureFeatureSwitch"
+   ]
+  },
+  {
+   "key": "physics",
+   "name": "物理场与神经",
+   "members": [
+    "EvalPhysicsIntegerField",
+    "EvalPhysicsScalarField",
+    "EvalPhysicsVectorField",
+    "NeuralNetworkInput",
+    "SamplePhysicsIntegerField",
+    "SamplePhysicsScalarField",
+    "SamplePhysicsVectorField"
+   ]
+  },
+  {
+   "key": "util",
+   "name": "工具与组织",
+   "members": [
+    "Comment",
+    "Custom",
+    "FunctionInput",
+    "MaterialCache",
+    "MaterialFunctionCall",
+    "MaterialProxyReplace",
+    "MaterialSample",
+    "NamedRerouteDeclaration",
+    "NamedRerouteUsage",
+    "Reroute"
+   ]
+  }
+ ],
+ "excluded": [
+  "Aggregate",
+  "AggregateEntry",
+  "BlendMode",
+  "BoundsType",
+  "Composite",
+  "Convert",
+  "ConvertInput",
+  "ConvertOutput",
+  "ConvertType",
+  "CustomOutput",
+  "ExternalCodeBase",
+  "In",
+  "MakeAggregateKind",
+  "MaterialExpression",
+  "MaterialXIn",
+  "MaterialXOut",
+  "NamedRerouteBase",
+  "Operator",
+  "OperatorInput",
+  "OperatorKind",
+  "Out",
+  "Parameter",
+  "PinBase",
+  "RerouteBase",
+  "SparseVolumeTextureBase",
+  "StrataBSDF",
+  "StrataUtilityBase",
+  "SubstrateBSDF",
+  "SubstrateUtilityBase",
+  "TextureBase",
+  "TextureSampleParameter"
+ ],
+ "a_series": [
+  {
+   "name": "Constant3Vector",
+   "cn": "常量三通道",
+   "group": "const"
+  },
+  {
+   "name": "TextureSample",
+   "cn": "纹理采样",
+   "group": "texture"
+  },
+  {
+   "name": "LinearInterpolate",
+   "cn": "线性插值",
+   "group": "math"
+  },
+  {
+   "name": "Fresnel",
+   "cn": "菲涅尔",
+   "group": "light"
+  },
+  {
+   "name": "ScalarParameter",
+   "cn": "标量参数",
+   "group": "param"
+  },
+  {
+   "name": "VectorParameter",
+   "cn": "向量参数",
+   "group": "param"
+  },
+  {
+   "name": "TextureSampleParameter2D",
+   "cn": "纹理采样参数",
+   "group": "texture"
+  },
+  {
+   "name": "TextureCoordinate",
+   "cn": "纹理坐标",
+   "group": "texture"
+  },
+  {
+   "name": "Panner",
+   "cn": "平移 UV",
+   "group": "texture"
+  },
+  {
+   "name": "Multiply",
+   "cn": "乘法",
+   "group": "math"
+  },
+  {
+   "name": "Add",
+   "cn": "加法",
+   "group": "math"
+  },
+  {
+   "name": "Power",
+   "cn": "幂",
+   "group": "math"
+  },
+  {
+   "name": "Clamp",
+   "cn": "限幅",
+   "group": "math"
+  },
+  {
+   "name": "OneMinus",
+   "cn": "一减",
+   "group": "math"
+  },
+  {
+   "name": "ComponentMask",
+   "cn": "通道掩码",
+   "group": "vector"
+  },
+  {
+   "name": "AppendVector",
+   "cn": "拼接向量",
+   "group": "vector"
+  },
+  {
+   "name": "Desaturation",
+   "cn": "去饱和",
+   "group": "color"
+  },
+  {
+   "name": "Time",
+   "cn": "时间",
+   "group": "math"
+  },
+  {
+   "name": "WorldPosition",
+   "cn": "世界位置",
+   "group": "coord"
+  },
+  {
+   "name": "VertexNormalWS",
+   "cn": "顶点法线",
+   "group": "coord"
+  },
+  {
+   "name": "DotProduct",
+   "cn": "点积",
+   "group": "math"
+  },
+  {
+   "name": "If",
+   "cn": "条件",
+   "group": "flow"
+  },
+  {
+   "name": "StaticSwitch",
+   "cn": "静态开关",
+   "group": "flow"
+  },
+  {
+   "name": "Custom",
+   "cn": "自定义 HLSL",
+   "group": "util"
+  },
+  {
+   "name": "Comment",
+   "cn": "注释",
+   "group": "util"
+  },
+  {
+   "name": "MakeMaterialAttributes",
+   "cn": "打包材质属性",
+   "group": "matattr"
+  },
+  {
+   "name": "BreakMaterialAttributes",
+   "cn": "拆解材质属性",
+   "group": "matattr"
+  },
+  {
+   "name": "SceneDepth",
+   "cn": "场景深度",
+   "group": "scene"
+  },
+  {
+   "name": "PixelDepth",
+   "cn": "像素深度",
+   "group": "scene"
+  },
+  {
+   "name": "Noise",
+   "cn": "噪声",
+   "group": "trig"
+  }
+ ],
+ "unmatched": []
+}

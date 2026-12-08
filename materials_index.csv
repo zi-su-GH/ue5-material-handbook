@@ -1,0 +1,393 @@
+﻿编号,中文名,英文名,类路径,分组,分组中文,详细度,状态
+A01,常量三通道,Constant3Vector,/Script/Engine.MaterialExpressionConstant3Vector,const,常量与字面量,详版,已建
+A02,纹理采样,TextureSample,/Script/Engine.MaterialExpressionTextureSample,texture,纹理与采样,详版,已建
+A03,线性插值,LinearInterpolate,/Script/Engine.MaterialExpressionLinearInterpolate,math,算术与数学,详版,已建
+A04,菲涅尔,Fresnel,/Script/Engine.MaterialExpressionFresnel,light,光照与阴影,详版,已建
+A05,标量参数,ScalarParameter,/Script/Engine.MaterialExpressionScalarParameter,param,参数,详版,待建
+A06,向量参数,VectorParameter,/Script/Engine.MaterialExpressionVectorParameter,param,参数,详版,待建
+A07,纹理采样参数,TextureSampleParameter2D,/Script/Engine.MaterialExpressionTextureSampleParameter2D,texture,纹理与采样,详版,待建
+A08,纹理坐标,TextureCoordinate,/Script/Engine.MaterialExpressionTextureCoordinate,texture,纹理与采样,详版,待建
+A09,平移 UV,Panner,/Script/Engine.MaterialExpressionPanner,texture,纹理与采样,详版,待建
+A10,乘法,Multiply,/Script/Engine.MaterialExpressionMultiply,math,算术与数学,详版,待建
+A11,加法,Add,/Script/Engine.MaterialExpressionAdd,math,算术与数学,详版,待建
+A12,幂,Power,/Script/Engine.MaterialExpressionPower,math,算术与数学,详版,待建
+A13,限幅,Clamp,/Script/Engine.MaterialExpressionClamp,math,算术与数学,详版,待建
+A14,一减,OneMinus,/Script/Engine.MaterialExpressionOneMinus,math,算术与数学,详版,待建
+A15,通道掩码,ComponentMask,/Script/Engine.MaterialExpressionComponentMask,vector,向量与通道,详版,待建
+A16,拼接向量,AppendVector,/Script/Engine.MaterialExpressionAppendVector,vector,向量与通道,详版,待建
+A17,去饱和,Desaturation,/Script/Engine.MaterialExpressionDesaturation,color,颜色处理,详版,待建
+A18,时间,Time,/Script/Engine.MaterialExpressionTime,math,算术与数学,详版,待建
+A19,世界位置,WorldPosition,/Script/Engine.MaterialExpressionWorldPosition,coord,坐标与空间,详版,待建
+A20,顶点法线,VertexNormalWS,/Script/Engine.MaterialExpressionVertexNormalWS,coord,坐标与空间,详版,待建
+A21,点积,DotProduct,/Script/Engine.MaterialExpressionDotProduct,math,算术与数学,详版,待建
+A22,条件,If,/Script/Engine.MaterialExpressionIf,flow,流程控制,详版,待建
+A23,静态开关,StaticSwitch,/Script/Engine.MaterialExpressionStaticSwitch,flow,流程控制,详版,待建
+A24,自定义 HLSL,Custom,/Script/Engine.MaterialExpressionCustom,util,工具与组织,详版,待建
+A25,注释,Comment,/Script/Engine.MaterialExpressionComment,util,工具与组织,详版,待建
+A26,打包材质属性,MakeMaterialAttributes,/Script/Engine.MaterialExpressionMakeMaterialAttributes,matattr,材质属性,详版,待建
+A27,拆解材质属性,BreakMaterialAttributes,/Script/Engine.MaterialExpressionBreakMaterialAttributes,matattr,材质属性,详版,待建
+A28,场景深度,SceneDepth,/Script/Engine.MaterialExpressionSceneDepth,scene,场景与深度,详版,待建
+A29,像素深度,PixelDepth,/Script/Engine.MaterialExpressionPixelDepth,scene,场景与深度,详版,待建
+A30,噪声,Noise,/Script/Engine.MaterialExpressionNoise,trig,三角与噪声,详版,待建
+B001,常量,Constant,/Script/Engine.MaterialExpressionConstant,const,常量与字面量,基础版,已建
+B002,常量2向量,Constant2Vector,/Script/Engine.MaterialExpressionConstant2Vector,const,常量与字面量,基础版,待建
+B003,常量4向量,Constant4Vector,/Script/Engine.MaterialExpressionConstant4Vector,const,常量与字面量,基础版,待建
+B004,常量BiasScale,ConstantBiasScale,/Script/Engine.MaterialExpressionConstantBiasScale,const,常量与字面量,基础版,待建
+B005,常量双精度,ConstantDouble,/Script/Engine.MaterialExpressionConstantDouble,const,常量与字面量,基础版,待建
+B006,数据驱动着色器平台信息开关,DataDrivenShaderPlatformInfoSwitch,/Script/Engine.MaterialExpressionDataDrivenShaderPlatformInfoSwitch,const,常量与字面量,基础版,待建
+B007,通用常量,GenericConstant,/Script/Engine.MaterialExpressionGenericConstant,const,常量与字面量,基础版,待建
+B008,着色模型,ShadingModel,/Script/Engine.MaterialExpressionShadingModel,const,常量与字面量,基础版,待建
+B009,静态布尔,StaticBool,/Script/Engine.MaterialExpressionStaticBool,const,常量与字面量,基础版,待建
+B010,通道掩码参数,ChannelMaskParameter,/Script/Engine.MaterialExpressionChannelMaskParameter,param,参数,基础版,待建
+B011,集合参数,CollectionParameter,/Script/Engine.MaterialExpressionCollectionParameter,param,参数,基础版,待建
+B012,集合变换,CollectionTransform,/Script/Engine.MaterialExpressionCollectionTransform,param,参数,基础版,待建
+B013,曲线图集行参数,CurveAtlasRowParameter,/Script/Engine.MaterialExpressionCurveAtlasRowParameter,param,参数,基础版,待建
+B014,双精度向量参数,DoubleVectorParameter,/Script/Engine.MaterialExpressionDoubleVectorParameter,param,参数,基础版,待建
+B015,动态参数,DynamicParameter,/Script/Engine.MaterialExpressionDynamicParameter,param,参数,基础版,待建
+B016,字体采样参数,FontSampleParameter,/Script/Engine.MaterialExpressionFontSampleParameter,param,参数,基础版,待建
+B017,静态布尔参数,StaticBoolParameter,/Script/Engine.MaterialExpressionStaticBoolParameter,param,参数,基础版,待建
+B018,静态分量掩码参数,StaticComponentMaskParameter,/Script/Engine.MaterialExpressionStaticComponentMaskParameter,param,参数,基础版,待建
+B019,静态开关参数,StaticSwitchParameter,/Script/Engine.MaterialExpressionStaticSwitchParameter,param,参数,基础版,待建
+B020,绝对值,Abs,/Script/Engine.MaterialExpressionAbs,math,算术与数学,基础版,待建
+B021,向上取整,Ceil,/Script/Engine.MaterialExpressionCeil,math,算术与数学,基础版,待建
+B022,叉积,CrossProduct,/Script/Engine.MaterialExpressionCrossProduct,math,算术与数学,基础版,待建
+B023,DDX,DDX,/Script/Engine.MaterialExpressionDDX,math,算术与数学,基础版,待建
+B024,DDY,DDY,/Script/Engine.MaterialExpressionDDY,math,算术与数学,基础版,待建
+B025,增量时间,DeltaTime,/Script/Engine.MaterialExpressionDeltaTime,math,算术与数学,基础版,待建
+B026,推导法线Z,DeriveNormalZ,/Script/Engine.MaterialExpressionDeriveNormalZ,math,算术与数学,基础版,待建
+B027,除法,Divide,/Script/Engine.MaterialExpressionDivide,math,算术与数学,基础版,待建
+B028,指数,Exponential,/Script/Engine.MaterialExpressionExponential,math,算术与数学,基础版,待建
+B029,指数2,Exponential2,/Script/Engine.MaterialExpressionExponential2,math,算术与数学,基础版,待建
+B030,浮点转UInt,FloatToUInt,/Script/Engine.MaterialExpressionFloatToUInt,math,算术与数学,基础版,待建
+B031,向下取整,Floor,/Script/Engine.MaterialExpressionFloor,math,算术与数学,基础版,待建
+B032,浮点取模,Fmod,/Script/Engine.MaterialExpressionFmod,math,算术与数学,基础版,待建
+B033,小数部分,Frac,/Script/Engine.MaterialExpressionFrac,math,算术与数学,基础版,待建
+B034,反向线性插值,InverseLinearInterpolate,/Script/Engine.MaterialExpressionInverseLinearInterpolate,math,算术与数学,基础版,待建
+B035,长度,Length,/Script/Engine.MaterialExpressionLength,math,算术与数学,基础版,待建
+B036,对数,Logarithm,/Script/Engine.MaterialExpressionLogarithm,math,算术与数学,基础版,待建
+B037,对数10,Logarithm10,/Script/Engine.MaterialExpressionLogarithm10,math,算术与数学,基础版,待建
+B038,对数2,Logarithm2,/Script/Engine.MaterialExpressionLogarithm2,math,算术与数学,基础版,待建
+B039,最大值,Max,/Script/Engine.MaterialExpressionMax,math,算术与数学,基础版,待建
+B040,最小值,Min,/Script/Engine.MaterialExpressionMin,math,算术与数学,基础版,待建
+B041,取模,Modulo,/Script/Engine.MaterialExpressionModulo,math,算术与数学,基础版,待建
+B042,归一化,Normalize,/Script/Engine.MaterialExpressionNormalize,math,算术与数学,基础版,待建
+B043,重映射,Remap,/Script/Engine.MaterialExpressionRemap,math,算术与数学,基础版,待建
+B044,四舍五入,Round,/Script/Engine.MaterialExpressionRound,math,算术与数学,基础版,待建
+B045,饱和,Saturate,/Script/Engine.MaterialExpressionSaturate,math,算术与数学,基础版,待建
+B046,符号,Sign,/Script/Engine.MaterialExpressionSign,math,算术与数学,基础版,待建
+B047,平滑阶跃,SmoothStep,/Script/Engine.MaterialExpressionSmoothStep,math,算术与数学,基础版,待建
+B048,球形掩码,SphereMask,/Script/Engine.MaterialExpressionSphereMask,math,算术与数学,基础版,待建
+B049,球形粒子不透明度,SphericalParticleOpacity,/Script/Engine.MaterialExpressionSphericalParticleOpacity,math,算术与数学,基础版,待建
+B050,平方根,SquareRoot,/Script/Engine.MaterialExpressionSquareRoot,math,算术与数学,基础版,待建
+B051,阶跃,Step,/Script/Engine.MaterialExpressionStep,math,算术与数学,基础版,待建
+B052,减法,Subtract,/Script/Engine.MaterialExpressionSubtract,math,算术与数学,基础版,待建
+B053,截断,Truncate,/Script/Engine.MaterialExpressionTruncate,math,算术与数学,基础版,待建
+B054,截断LWC,TruncateLWC,/Script/Engine.MaterialExpressionTruncateLWC,math,算术与数学,基础版,待建
+B055,UInt转浮点,UIntToFloat,/Script/Engine.MaterialExpressionUIntToFloat,math,算术与数学,基础版,待建
+B056,Arccosine,Arccosine,/Script/Engine.MaterialExpressionArccosine,trig,三角与噪声,基础版,待建
+B057,Arccosine快速,ArccosineFast,/Script/Engine.MaterialExpressionArccosineFast,trig,三角与噪声,基础版,待建
+B058,Arcsine,Arcsine,/Script/Engine.MaterialExpressionArcsine,trig,三角与噪声,基础版,待建
+B059,Arcsine快速,ArcsineFast,/Script/Engine.MaterialExpressionArcsineFast,trig,三角与噪声,基础版,待建
+B060,Arctangent,Arctangent,/Script/Engine.MaterialExpressionArctangent,trig,三角与噪声,基础版,待建
+B061,Arctangent2,Arctangent2,/Script/Engine.MaterialExpressionArctangent2,trig,三角与噪声,基础版,待建
+B062,Arctangent2快速,Arctangent2Fast,/Script/Engine.MaterialExpressionArctangent2Fast,trig,三角与噪声,基础版,待建
+B063,Arctangent快速,ArctangentFast,/Script/Engine.MaterialExpressionArctangentFast,trig,三角与噪声,基础版,待建
+B064,余弦,Cosine,/Script/Engine.MaterialExpressionCosine,trig,三角与噪声,基础版,待建
+B065,标量蓝噪声,ScalarBlueNoise,/Script/Engine.MaterialExpressionScalarBlueNoise,trig,三角与噪声,基础版,待建
+B066,正弦,Sine,/Script/Engine.MaterialExpressionSine,trig,三角与噪声,基础版,待建
+B067,索伯尔序列,Sobol,/Script/Engine.MaterialExpressionSobol,trig,三角与噪声,基础版,待建
+B068,切线,Tangent,/Script/Engine.MaterialExpressionTangent,trig,三角与噪声,基础版,待建
+B069,时域索伯尔序列,TemporalSobol,/Script/Engine.MaterialExpressionTemporalSobol,trig,三角与噪声,基础版,待建
+B070,向量噪声,VectorNoise,/Script/Engine.MaterialExpressionVectorNoise,trig,三角与噪声,基础版,待建
+B071,拼接3向量,Append3Vector,/Script/Engine.MaterialExpressionAppend3Vector,vector,向量与通道,基础版,待建
+B072,拼接4向量,Append4Vector,/Script/Engine.MaterialExpressionAppend4Vector,vector,向量与通道,基础版,待建
+B073,旋转绕轴,RotateAboutAxis,/Script/Engine.MaterialExpressionRotateAboutAxis,vector,向量与通道,基础版,待建
+B074,旋转器,Rotator,/Script/Engine.MaterialExpressionRotator,vector,向量与通道,基础版,待建
+B075,变换,Transform,/Script/Engine.MaterialExpressionTransform,vector,向量与通道,基础版,待建
+B076,变换位置,TransformPosition,/Script/Engine.MaterialExpressionTransformPosition,vector,向量与通道,基础版,待建
+B077,混合,Blend,/Script/Engine.MaterialExpressionBlend,composite,混合与合成,基础版,已建
+B078,灼烧,Burn,/Script/Engine.MaterialExpressionBurn,composite,混合与合成,基础版,待建
+B079,差值,Difference,/Script/Engine.MaterialExpressionDifference,composite,混合与合成,基础版,待建
+B080,分离覆盖,DisjointOver,/Script/Engine.MaterialExpressionDisjointOver,composite,混合与合成,基础版,待建
+B081,减淡,Dodge,/Script/Engine.MaterialExpressionDodge,composite,混合与合成,基础版,待建
+B082,掩码,Mask,/Script/Engine.MaterialExpressionMask,composite,混合与合成,基础版,待建
+B083,遮片,Matte,/Script/Engine.MaterialExpressionMatte,composite,混合与合成,基础版,待建
+B084,减,Minus,/Script/Engine.MaterialExpressionMinus,composite,混合与合成,基础版,待建
+B085,覆盖,Over,/Script/Engine.MaterialExpressionOver,composite,混合与合成,基础版,待建
+B086,叠加,Overlay,/Script/Engine.MaterialExpressionOverlay,composite,混合与合成,基础版,待建
+B087,放置2D,Place2D,/Script/Engine.MaterialExpressionPlace2D,composite,混合与合成,基础版,待建
+B088,加亮,Plus,/Script/Engine.MaterialExpressionPlus,composite,混合与合成,基础版,待建
+B089,预乘,Premult,/Script/Engine.MaterialExpressionPremult,composite,混合与合成,基础版,待建
+B090,渐变4,Ramp4,/Script/Engine.MaterialExpressionRamp4,composite,混合与合成,基础版,待建
+B091,渐变左右,RampLeftRight,/Script/Engine.MaterialExpressionRampLeftRight,composite,混合与合成,基础版,待建
+B092,渐变上下,RampTopBottom,/Script/Engine.MaterialExpressionRampTopBottom,composite,混合与合成,基础版,待建
+B093,旋转2D,Rotate2D,/Script/Engine.MaterialExpressionRotate2D,composite,混合与合成,基础版,待建
+B094,拆分左右,SplitLeftRight,/Script/Engine.MaterialExpressionSplitLeftRight,composite,混合与合成,基础版,待建
+B095,拆分上下,SplitTopBottom,/Script/Engine.MaterialExpressionSplitTopBottom,composite,混合与合成,基础版,待建
+B096,去预乘,Unpremult,/Script/Engine.MaterialExpressionUnpremult,composite,混合与合成,基础版,待建
+B097,抗锯齿纹理掩码,AntialiasedTextureMask,/Script/Engine.MaterialExpressionAntialiasedTextureMask,texture,纹理与采样,基础版,待建
+B098,凹凸偏移,BumpOffset,/Script/Engine.MaterialExpressionBumpOffset,texture,纹理与采样,基础版,待建
+B099,字体采样,FontSample,/Script/Engine.MaterialExpressionFontSample,texture,纹理与采样,基础版,待建
+B100,记录纹理流送信息,RecordTextureStreamingInfo,/Script/Engine.MaterialExpressionRecordTextureStreamingInfo,texture,纹理与采样,基础版,待建
+B101,精灵纹理Sampler,SpriteTextureSampler,/Script/Engine.MaterialExpressionSpriteTextureSampler,texture,纹理与采样,基础版,待建
+B102,纹理对象,TextureObject,/Script/Engine.MaterialExpressionTextureObject,texture,纹理与采样,基础版,待建
+B103,纹理对象From集合,TextureObjectFromCollection,/Script/Engine.MaterialExpressionTextureObjectFromCollection,texture,纹理与采样,基础版,待建
+B104,纹理对象参数,TextureObjectParameter,/Script/Engine.MaterialExpressionTextureObjectParameter,texture,纹理与采样,基础版,待建
+B105,纹理属性,TextureProperty,/Script/Engine.MaterialExpressionTextureProperty,texture,纹理与采样,基础版,待建
+B106,纹理采样参数2D数组,TextureSampleParameter2DArray,/Script/Engine.MaterialExpressionTextureSampleParameter2DArray,texture,纹理与采样,基础版,待建
+B107,纹理采样参数模糊,TextureSampleParameterBlur,/Script/Engine.MaterialExpressionTextureSampleParameterBlur,texture,纹理与采样,基础版,待建
+B108,纹理采样参数立方,TextureSampleParameterCube,/Script/Engine.MaterialExpressionTextureSampleParameterCube,texture,纹理与采样,基础版,待建
+B109,纹理采样参数立方数组,TextureSampleParameterCubeArray,/Script/Engine.MaterialExpressionTextureSampleParameterCubeArray,texture,纹理与采样,基础版,待建
+B110,纹理采样参数子UV,TextureSampleParameterSubUV,/Script/Engine.MaterialExpressionTextureSampleParameterSubUV,texture,纹理与采样,基础版,待建
+B111,纹理采样参数体积,TextureSampleParameterVolume,/Script/Engine.MaterialExpressionTextureSampleParameterVolume,texture,纹理与采样,基础版,待建
+B112,Actor位置世界空间,ActorPositionWS,/Script/Engine.MaterialExpressionActorPositionWS,coord,坐标与空间,基础版,待建
+B113,包围盒,Bounds,/Script/Engine.MaterialExpressionBounds,coord,坐标与空间,基础版,待建
+B114,相机位置世界空间,CameraPositionWS,/Script/Engine.MaterialExpressionCameraPositionWS,coord,坐标与空间,基础版,待建
+B115,相机向量世界空间,CameraVectorWS,/Script/Engine.MaterialExpressionCameraVectorWS,coord,坐标与空间,基础版,待建
+B116,光照向量,LightVector,/Script/Engine.MaterialExpressionLightVector,coord,坐标与空间,基础版,待建
+B117,局部位置,LocalPosition,/Script/Engine.MaterialExpressionLocalPosition,coord,坐标与空间,基础版,待建
+B118,映射AR透传相机UV,MapARPassthroughCameraUV,/Script/Engine.MaterialExpressionMapARPassthroughCameraUV,coord,坐标与空间,基础版,待建
+B119,对象包围盒,ObjectBounds,/Script/Engine.MaterialExpressionObjectBounds,coord,坐标与空间,基础版,待建
+B120,对象局部包围盒,ObjectLocalBounds,/Script/Engine.MaterialExpressionObjectLocalBounds,coord,坐标与空间,基础版,待建
+B121,对象朝向,ObjectOrientation,/Script/Engine.MaterialExpressionObjectOrientation,coord,坐标与空间,基础版,待建
+B122,对象位置世界空间,ObjectPositionWS,/Script/Engine.MaterialExpressionObjectPositionWS,coord,坐标与空间,基础版,待建
+B123,对象半径,ObjectRadius,/Script/Engine.MaterialExpressionObjectRadius,coord,坐标与空间,基础版,待建
+B124,像素法线世界空间,PixelNormalWS,/Script/Engine.MaterialExpressionPixelNormalWS,coord,坐标与空间,基础版,待建
+B125,预蒙皮局部包围盒,PreSkinnedLocalBounds,/Script/Engine.MaterialExpressionPreSkinnedLocalBounds,coord,坐标与空间,基础版,待建
+B126,预蒙皮法线,PreSkinnedNormal,/Script/Engine.MaterialExpressionPreSkinnedNormal,coord,坐标与空间,基础版,待建
+B127,预蒙皮位置,PreSkinnedPosition,/Script/Engine.MaterialExpressionPreSkinnedPosition,coord,坐标与空间,基础版,待建
+B128,反射向量世界空间,ReflectionVectorWS,/Script/Engine.MaterialExpressionReflectionVectorWS,coord,坐标与空间,基础版,待建
+B129,双面符号,TwoSidedSign,/Script/Engine.MaterialExpressionTwoSidedSign,coord,坐标与空间,基础版,待建
+B130,顶点颜色,VertexColor,/Script/Engine.MaterialExpressionVertexColor,coord,坐标与空间,基础版,待建
+B131,顶点切线世界空间,VertexTangentWS,/Script/Engine.MaterialExpressionVertexTangentWS,coord,坐标与空间,基础版,待建
+B132,视图属性,ViewProperty,/Script/Engine.MaterialExpressionViewProperty,coord,坐标与空间,基础版,待建
+B133,视图尺寸,ViewSize,/Script/Engine.MaterialExpressionViewSize,coord,坐标与空间,基础版,待建
+B134,大气雾颜色,AtmosphericFogColor,/Script/Engine.MaterialExpressionAtmosphericFogColor,color,颜色处理,基础版,待建
+B135,黑体,BlackBody,/Script/Engine.MaterialExpressionBlackBody,color,颜色处理,基础版,待建
+B136,颜色渐变,ColorRamp,/Script/Engine.MaterialExpressionColorRamp,color,颜色处理,基础版,待建
+B137,毛发颜色,HairColor,/Script/Engine.MaterialExpressionHairColor,color,颜色处理,基础版,待建
+B138,HSV转RGB,HsvToRgb,/Script/Engine.MaterialExpressionHsvToRgb,color,颜色处理,基础版,待建
+B139,亮度,Luminance,/Script/Engine.MaterialExpressionLuminance,color,颜色处理,基础版,待建
+B140,RGB转HSV,RgbToHsv,/Script/Engine.MaterialExpressionRgbToHsv,color,颜色处理,基础版,待建
+B141,sRGB颜色转工作颜色空间,SRGBColorToWorkingColorSpace,/Script/Engine.MaterialExpressionSRGBColorToWorkingColorSpace,color,颜色处理,基础版,待建
+B142,D缓冲纹理,DBufferTexture,/Script/Engine.MaterialExpressionDBufferTexture,scene,场景与深度,基础版,待建
+B143,深度淡出,DepthFade,/Script/Engine.MaterialExpressionDepthFade,scene,场景与深度,基础版,待建
+B144,深度的场函数,DepthOfFieldFunction,/Script/Engine.MaterialExpressionDepthOfFieldFunction,scene,场景与深度,基础版,待建
+B145,距离,Distance,/Script/Engine.MaterialExpressionDistance,scene,场景与深度,基础版,待建
+B146,距离Cull淡出,DistanceCullFade,/Script/Engine.MaterialExpressionDistanceCullFade,scene,场景与深度,基础版,待建
+B147,距离场近似AO,DistanceFieldApproxAO,/Script/Engine.MaterialExpressionDistanceFieldApproxAO,scene,场景与深度,基础版,待建
+B148,距离场梯度,DistanceFieldGradient,/Script/Engine.MaterialExpressionDistanceFieldGradient,scene,场景与深度,基础版,待建
+B149,距离场渲染开关,DistanceFieldsRenderingSwitch,/Script/Engine.MaterialExpressionDistanceFieldsRenderingSwitch,scene,场景与深度,基础版,待建
+B150,距离转最近表面,DistanceToNearestSurface,/Script/Engine.MaterialExpressionDistanceToNearestSurface,scene,场景与深度,基础版,待建
+B151,字体有符号距离,FontSignedDistance,/Script/Engine.MaterialExpressionFontSignedDistance,scene,场景与深度,基础版,待建
+B152,路径追踪缓冲纹理,PathTracingBufferTexture,/Script/Engine.MaterialExpressionPathTracingBufferTexture,scene,场景与深度,基础版,待建
+B153,场景颜色,SceneColor,/Script/Engine.MaterialExpressionSceneColor,scene,场景与深度,基础版,待建
+B154,场景深度无水,SceneDepthWithoutWater,/Script/Engine.MaterialExpressionSceneDepthWithoutWater,scene,场景与深度,基础版,待建
+B155,场景纹素尺寸,SceneTexelSize,/Script/Engine.MaterialExpressionSceneTexelSize,scene,场景与深度,基础版,待建
+B156,场景纹理,SceneTexture,/Script/Engine.MaterialExpressionSceneTexture,scene,场景与深度,基础版,待建
+B157,滤色,Screen,/Script/Engine.MaterialExpressionScreen,scene,场景与深度,基础版,待建
+B158,滤色位置,ScreenPosition,/Script/Engine.MaterialExpressionScreenPosition,scene,场景与深度,基础版,待建
+B159,用户场景纹理,UserSceneTexture,/Script/Engine.MaterialExpressionUserSceneTexture,scene,场景与深度,基础版,待建
+B160,大气光照颜色,AtmosphericLightColor,/Script/Engine.MaterialExpressionAtmosphericLightColor,light,光照与阴影,基础版,待建
+B161,大气光照向量,AtmosphericLightVector,/Script/Engine.MaterialExpressionAtmosphericLightVector,light,光照与阴影,基础版,待建
+B162,眼睛适应,EyeAdaptation,/Script/Engine.MaterialExpressionEyeAdaptation,light,光照与阴影,基础版,待建
+B163,眼睛适应反向,EyeAdaptationInverse,/Script/Engine.MaterialExpressionEyeAdaptationInverse,light,光照与阴影,基础版,待建
+B164,全局光照替换,GIReplace,/Script/Engine.MaterialExpressionGIReplace,light,光照与阴影,基础版,待建
+B165,光照贴图UVs,LightmapUVs,/Script/Engine.MaterialExpressionLightmapUVs,light,光照与阴影,基础版,待建
+B166,光照贴图替换,LightmassReplace,/Script/Engine.MaterialExpressionLightmassReplace,light,光照与阴影,基础版,待建
+B167,主平行光光照,MainDirectionalLight,/Script/Engine.MaterialExpressionMainDirectionalLight,light,光照与阴影,基础版,待建
+B168,预计算AO掩码,PrecomputedAOMask,/Script/Engine.MaterialExpressionPrecomputedAOMask,light,光照与阴影,基础版,待建
+B169,反射捕捉通道开关,ReflectionCapturePassSwitch,/Script/Engine.MaterialExpressionReflectionCapturePassSwitch,light,光照与阴影,基础版,待建
+B170,阴影替换,ShadowReplace,/Script/Engine.MaterialExpressionShadowReplace,light,光照与阴影,基础版,待建
+B171,云采样Attribute,CloudSampleAttribute,/Script/Engine.MaterialExpressionCloudSampleAttribute,sky,大气与体积,基础版,待建
+B172,天空大气空中透视,SkyAtmosphereAerialPerspective,/Script/Engine.MaterialExpressionSkyAtmosphereAerialPerspective,sky,大气与体积,基础版,待建
+B173,天空大气远处光照散射亮度,SkyAtmosphereDistantLightScatteredLuminance,/Script/Engine.MaterialExpressionSkyAtmosphereDistantLightScatteredLuminance,sky,大气与体积,基础版,待建
+B174,天空大气光照方向,SkyAtmosphereLightDirection,/Script/Engine.MaterialExpressionSkyAtmosphereLightDirection,sky,大气与体积,基础版,待建
+B175,天空大气光照圆盘亮度,SkyAtmosphereLightDiskLuminance,/Script/Engine.MaterialExpressionSkyAtmosphereLightDiskLuminance,sky,大气与体积,基础版,待建
+B176,天空大气光照照度,SkyAtmosphereLightIlluminance,/Script/Engine.MaterialExpressionSkyAtmosphereLightIlluminance,sky,大气与体积,基础版,待建
+B177,天空大气光照照度On地面,SkyAtmosphereLightIlluminanceOnGround,/Script/Engine.MaterialExpressionSkyAtmosphereLightIlluminanceOnGround,sky,大气与体积,基础版,待建
+B178,天空大气视图亮度,SkyAtmosphereViewLuminance,/Script/Engine.MaterialExpressionSkyAtmosphereViewLuminance,sky,大气与体积,基础版,待建
+B179,天空光照环境映射采样,SkyLightEnvMapSample,/Script/Engine.MaterialExpressionSkyLightEnvMapSample,sky,大气与体积,基础版,待建
+B180,稀疏体积纹理对象,SparseVolumeTextureObject,/Script/Engine.MaterialExpressionSparseVolumeTextureObject,sky,大气与体积,基础版,待建
+B181,稀疏体积纹理对象参数,SparseVolumeTextureObjectParameter,/Script/Engine.MaterialExpressionSparseVolumeTextureObjectParameter,sky,大气与体积,基础版,待建
+B182,稀疏体积纹理采样,SparseVolumeTextureSample,/Script/Engine.MaterialExpressionSparseVolumeTextureSample,sky,大气与体积,基础版,待建
+B183,稀疏体积纹理采样参数,SparseVolumeTextureSampleParameter,/Script/Engine.MaterialExpressionSparseVolumeTextureSampleParameter,sky,大气与体积,基础版,待建
+B184,Volumetric高级材质输入,VolumetricAdvancedMaterialInput,/Script/Engine.MaterialExpressionVolumetricAdvancedMaterialInput,sky,大气与体积,基础版,待建
+B185,Volumetric云空空间跳过输入,VolumetricCloudEmptySpaceSkippingInput,/Script/Engine.MaterialExpressionVolumetricCloudEmptySpaceSkippingInput,sky,大气与体积,基础版,待建
+B186,贴花颜色,DecalColor,/Script/Engine.MaterialExpressionDecalColor,particle,粒子与特效,基础版,待建
+B187,贴花Derivative,DecalDerivative,/Script/Engine.MaterialExpressionDecalDerivative,particle,粒子与特效,基础版,待建
+B188,贴花生命周期不透明度,DecalLifetimeOpacity,/Script/Engine.MaterialExpressionDecalLifetimeOpacity,particle,粒子与特效,基础版,待建
+B189,贴花Mipmap级别,DecalMipmapLevel,/Script/Engine.MaterialExpressionDecalMipmapLevel,particle,粒子与特效,基础版,待建
+B190,毛发属性,HairAttributes,/Script/Engine.MaterialExpressionHairAttributes,particle,粒子与特效,基础版,待建
+B191,粒子颜色,ParticleColor,/Script/Engine.MaterialExpressionParticleColor,particle,粒子与特效,基础版,待建
+B192,粒子方向,ParticleDirection,/Script/Engine.MaterialExpressionParticleDirection,particle,粒子与特效,基础版,待建
+B193,粒子宏UV,ParticleMacroUV,/Script/Engine.MaterialExpressionParticleMacroUV,particle,粒子与特效,基础版,待建
+B194,粒子运动模糊淡出,ParticleMotionBlurFade,/Script/Engine.MaterialExpressionParticleMotionBlurFade,particle,粒子与特效,基础版,待建
+B195,粒子位置世界空间,ParticlePositionWS,/Script/Engine.MaterialExpressionParticlePositionWS,particle,粒子与特效,基础版,待建
+B196,粒子半径,ParticleRadius,/Script/Engine.MaterialExpressionParticleRadius,particle,粒子与特效,基础版,待建
+B197,粒子随机,ParticleRandom,/Script/Engine.MaterialExpressionParticleRandom,particle,粒子与特效,基础版,待建
+B198,粒子相对时间,ParticleRelativeTime,/Script/Engine.MaterialExpressionParticleRelativeTime,particle,粒子与特效,基础版,待建
+B199,粒子尺寸,ParticleSize,/Script/Engine.MaterialExpressionParticleSize,particle,粒子与特效,基础版,待建
+B200,粒子Speed,ParticleSpeed,/Script/Engine.MaterialExpressionParticleSpeed,particle,粒子与特效,基础版,待建
+B201,粒子精灵旋转,ParticleSpriteRotation,/Script/Engine.MaterialExpressionParticleSpriteRotation,particle,粒子与特效,基础版,待建
+B202,粒子子UV,ParticleSubUV,/Script/Engine.MaterialExpressionParticleSubUV,particle,粒子与特效,基础版,待建
+B203,粒子子UVProperties,ParticleSubUVProperties,/Script/Engine.MaterialExpressionParticleSubUVProperties,particle,粒子与特效,基础版,待建
+B204,每实例自定义数据,PerInstanceCustomData,/Script/Engine.MaterialExpressionPerInstanceCustomData,particle,粒子与特效,基础版,待建
+B205,每实例自定义数据3向量,PerInstanceCustomData3Vector,/Script/Engine.MaterialExpressionPerInstanceCustomData3Vector,particle,粒子与特效,基础版,待建
+B206,每实例淡出量,PerInstanceFadeAmount,/Script/Engine.MaterialExpressionPerInstanceFadeAmount,particle,粒子与特效,基础版,待建
+B207,每实例随机,PerInstanceRandom,/Script/Engine.MaterialExpressionPerInstanceRandom,particle,粒子与特效,基础版,待建
+B208,顶点插值器,VertexInterpolator,/Script/Engine.MaterialExpressionVertexInterpolator,particle,粒子与特效,基础版,待建
+B209,混合材质属性,BlendMaterialAttributes,/Script/Engine.MaterialExpressionBlendMaterialAttributes,matattr,材质属性,基础版,待建
+B210,获取材质属性,GetMaterialAttributes,/Script/Engine.MaterialExpressionGetMaterialAttributes,matattr,材质属性,基础版,待建
+B211,层栈,LayerStack,/Script/Engine.MaterialExpressionLayerStack,matattr,材质属性,基础版,待建
+B212,旧版混合材质属性,LegacyBlendMaterialAttributes,/Script/Engine.MaterialExpressionLegacyBlendMaterialAttributes,matattr,材质属性,基础版,待建
+B213,材质AttributeLayers,MaterialAttributeLayers,/Script/Engine.MaterialExpressionMaterialAttributeLayers,matattr,材质属性,基础版,待建
+B214,设置材质属性,SetMaterialAttributes,/Script/Engine.MaterialExpressionSetMaterialAttributes,matattr,材质属性,基础版,待建
+B215,无绑定开关,BindlessSwitch,/Script/Engine.MaterialExpressionBindlessSwitch,flow,流程控制,基础版,待建
+B216,特性级别开关,FeatureLevelSwitch,/Script/Engine.MaterialExpressionFeatureLevelSwitch,flow,流程控制,基础版,待建
+B217,条件则否则,IfThenElse,/Script/Engine.MaterialExpressionIfThenElse,flow,流程控制,基础版,待建
+B218,Is第一人称,IsFirstPerson,/Script/Engine.MaterialExpressionIsFirstPerson,flow,流程控制,基础版,待建
+B219,Is正交,IsOrthographic,/Script/Engine.MaterialExpressionIsOrthographic,flow,流程控制,基础版,待建
+B220,Nanite替换,NaniteReplace,/Script/Engine.MaterialExpressionNaniteReplace,flow,流程控制,基础版,待建
+B221,路径追踪质量开关,PathTracingQualitySwitch,/Script/Engine.MaterialExpressionPathTracingQualitySwitch,flow,流程控制,基础版,待建
+B222,路径追踪射线类型开关,PathTracingRayTypeSwitch,/Script/Engine.MaterialExpressionPathTracingRayTypeSwitch,flow,流程控制,基础版,待建
+B223,后体积用户标记测试,PostVolumeUserFlagTest,/Script/Engine.MaterialExpressionPostVolumeUserFlagTest,flow,流程控制,基础版,待建
+B224,上一帧帧开关,PreviousFrameSwitch,/Script/Engine.MaterialExpressionPreviousFrameSwitch,flow,流程控制,基础版,待建
+B225,质量开关,QualitySwitch,/Script/Engine.MaterialExpressionQualitySwitch,flow,流程控制,基础版,待建
+B226,射线追踪质量开关,RayTracingQualitySwitch,/Script/Engine.MaterialExpressionRayTracingQualitySwitch,flow,流程控制,基础版,待建
+B227,必需采样器开关,RequiredSamplersSwitch,/Script/Engine.MaterialExpressionRequiredSamplersSwitch,flow,流程控制,基础版,待建
+B228,着色器阶段开关,ShaderStageSwitch,/Script/Engine.MaterialExpressionShaderStageSwitch,flow,流程控制,基础版,待建
+B229,着色路径开关,ShadingPathSwitch,/Script/Engine.MaterialExpressionShadingPathSwitch,flow,流程控制,基础版,待建
+B230,开关,Switch,/Script/Engine.MaterialExpressionSwitch,flow,流程控制,基础版,待建
+B231,吸收介质材质输出,AbsorptionMediumMaterialOutput,/Script/Engine.MaterialExpressionAbsorptionMediumMaterialOutput,output,输出节点,基础版,待建
+B232,弯折法线自定义输出,BentNormalCustomOutput,/Script/Engine.MaterialExpressionBentNormalCustomOutput,output,输出节点,基础版,待建
+B233,清漆层法线自定义输出,ClearCoatNormalCustomOutput,/Script/Engine.MaterialExpressionClearCoatNormalCustomOutput,output,输出节点,基础版,待建
+B234,第一人称输出,FirstPersonOutput,/Script/Engine.MaterialExpressionFirstPersonOutput,output,输出节点,基础版,待建
+B235,函数输出,FunctionOutput,/Script/Engine.MaterialExpressionFunctionOutput,output,输出节点,基础版,待建
+B236,地形草地输出,LandscapeGrassOutput,/Script/Engine.MaterialExpressionLandscapeGrassOutput,output,输出节点,基础版,待建
+B237,地形物理材质输出,LandscapePhysicalMaterialOutput,/Script/Engine.MaterialExpressionLandscapePhysicalMaterialOutput,output,输出节点,基础版,待建
+B238,材质层输出,MaterialLayerOutput,/Script/Engine.MaterialExpressionMaterialLayerOutput,output,输出节点,基础版,待建
+B239,运动向量世界偏移输出,MotionVectorWorldOffsetOutput,/Script/Engine.MaterialExpressionMotionVectorWorldOffsetOutput,output,输出节点,基础版,待建
+B240,神经网络输出,NeuralNetworkOutput,/Script/Engine.MaterialExpressionNeuralNetworkOutput,output,输出节点,基础版,待建
+B241,运行时虚拟纹理输出,RuntimeVirtualTextureOutput,/Script/Engine.MaterialExpressionRuntimeVirtualTextureOutput,output,输出节点,基础版,待建
+B242,单层水材质输出,SingleLayerWaterMaterialOutput,/Script/Engine.MaterialExpressionSingleLayerWaterMaterialOutput,output,输出节点,基础版,待建
+B243,Subsurface介质材质输出,SubsurfaceMediumMaterialOutput,/Script/Engine.MaterialExpressionSubsurfaceMediumMaterialOutput,output,输出节点,基础版,待建
+B244,切线输出,TangentOutput,/Script/Engine.MaterialExpressionTangentOutput,output,输出节点,基础版,待建
+B245,时域响应度输出,TemporalResponsivenessOutput,/Script/Engine.MaterialExpressionTemporalResponsivenessOutput,output,输出节点,基础版,待建
+B246,薄透明材质输出,ThinTranslucentMaterialOutput,/Script/Engine.MaterialExpressionThinTranslucentMaterialOutput,output,输出节点,基础版,待建
+B247,Volumetric高级材质输出,VolumetricAdvancedMaterialOutput,/Script/Engine.MaterialExpressionVolumetricAdvancedMaterialOutput,output,输出节点,基础版,待建
+B248,Volumetric云空空间跳过输出,VolumetricCloudEmptySpaceSkippingOutput,/Script/Engine.MaterialExpressionVolumetricCloudEmptySpaceSkippingOutput,output,输出节点,基础版,待建
+B249,Strata加法,StrataAdd,/Script/Engine.MaterialExpressionStrataAdd,substrate,Substrate 分层着色,基础版,待建
+B250,Strata转换转贴花,StrataConvertToDecal,/Script/Engine.MaterialExpressionStrataConvertToDecal,substrate,Substrate 分层着色,基础版,待建
+B251,Strata眼睛BSDF,StrataEyeBSDF,/Script/Engine.MaterialExpressionStrataEyeBSDF,substrate,Substrate 分层着色,基础版,待建
+B252,Strata毛发BSDF,StrataHairBSDF,/Script/Engine.MaterialExpressionStrataHairBSDF,substrate,Substrate 分层着色,基础版,待建
+B253,Strata雾度转次级粗糙度,StrataHazinessToSecondaryRoughness,/Script/Engine.MaterialExpressionStrataHazinessToSecondaryRoughness,substrate,Substrate 分层着色,基础版,待建
+B254,Strata水平混合,StrataHorizontalMixing,/Script/Engine.MaterialExpressionStrataHorizontalMixing,substrate,Substrate 分层着色,基础版,待建
+B255,Strata旧版Conversion,StrataLegacyConversion,/Script/Engine.MaterialExpressionStrataLegacyConversion,substrate,Substrate 分层着色,基础版,待建
+B256,Strata光照函数,StrataLightFunction,/Script/Engine.MaterialExpressionStrataLightFunction,substrate,Substrate 分层着色,基础版,待建
+B257,Strata金属度转漫反射反照率F0,StrataMetalnessToDiffuseAlbedoF0,/Script/Engine.MaterialExpressionStrataMetalnessToDiffuseAlbedoF0,substrate,Substrate 分层着色,基础版,待建
+B258,Strata后Process,StrataPostProcess,/Script/Engine.MaterialExpressionStrataPostProcess,substrate,Substrate 分层着色,基础版,待建
+B259,Strata简单清漆层BSDF,StrataSimpleClearCoatBSDF,/Script/Engine.MaterialExpressionStrataSimpleClearCoatBSDF,substrate,Substrate 分层着色,基础版,待建
+B260,Strata单层水BSDF,StrataSingleLayerWaterBSDF,/Script/Engine.MaterialExpressionStrataSingleLayerWaterBSDF,substrate,Substrate 分层着色,基础版,待建
+B261,Strata平板BSDF,StrataSlabBSDF,/Script/Engine.MaterialExpressionStrataSlabBSDF,substrate,Substrate 分层着色,基础版,待建
+B262,Strata薄Film,StrataThinFilm,/Script/Engine.MaterialExpressionStrataThinFilm,substrate,Substrate 分层着色,基础版,待建
+B263,Strata透射率转平均自由程,StrataTransmittanceToMFP,/Script/Engine.MaterialExpressionStrataTransmittanceToMFP,substrate,Substrate 分层着色,基础版,待建
+B264,StrataUI,StrataUI,/Script/Engine.MaterialExpressionStrataUI,substrate,Substrate 分层着色,基础版,待建
+B265,Strata无光照BSDF,StrataUnlitBSDF,/Script/Engine.MaterialExpressionStrataUnlitBSDF,substrate,Substrate 分层着色,基础版,待建
+B266,Strata垂直Layering,StrataVerticalLayering,/Script/Engine.MaterialExpressionStrataVerticalLayering,substrate,Substrate 分层着色,基础版,待建
+B267,StrataVolumetric雾云BSDF,StrataVolumetricFogCloudBSDF,/Script/Engine.MaterialExpressionStrataVolumetricFogCloudBSDF,substrate,Substrate 分层着色,基础版,待建
+B268,Strata权重,StrataWeight,/Script/Engine.MaterialExpressionStrataWeight,substrate,Substrate 分层着色,基础版,待建
+B269,Substrate加法,SubstrateAdd,/Script/Engine.MaterialExpressionSubstrateAdd,substrate,Substrate 分层着色,基础版,待建
+B270,Substrate转换材质属性,SubstrateConvertMaterialAttributes,/Script/Engine.MaterialExpressionSubstrateConvertMaterialAttributes,substrate,Substrate 分层着色,基础版,待建
+B271,Substrate转换转贴花,SubstrateConvertToDecal,/Script/Engine.MaterialExpressionSubstrateConvertToDecal,substrate,Substrate 分层着色,基础版,待建
+B272,Substrate眼睛BSDF,SubstrateEyeBSDF,/Script/Engine.MaterialExpressionSubstrateEyeBSDF,substrate,Substrate 分层着色,基础版,待建
+B273,Substrate毛发BSDF,SubstrateHairBSDF,/Script/Engine.MaterialExpressionSubstrateHairBSDF,substrate,Substrate 分层着色,基础版,待建
+B274,Substrate雾度转次级粗糙度,SubstrateHazinessToSecondaryRoughness,/Script/Engine.MaterialExpressionSubstrateHazinessToSecondaryRoughness,substrate,Substrate 分层着色,基础版,待建
+B275,Substrate水平混合,SubstrateHorizontalMixing,/Script/Engine.MaterialExpressionSubstrateHorizontalMixing,substrate,Substrate 分层着色,基础版,待建
+B276,Substrate光照函数,SubstrateLightFunction,/Script/Engine.MaterialExpressionSubstrateLightFunction,substrate,Substrate 分层着色,基础版,待建
+B277,Substrate金属度转漫反射反照率F0,SubstrateMetalnessToDiffuseAlbedoF0,/Script/Engine.MaterialExpressionSubstrateMetalnessToDiffuseAlbedoF0,substrate,Substrate 分层着色,基础版,待建
+B278,Substrate后Process,SubstratePostProcess,/Script/Engine.MaterialExpressionSubstratePostProcess,substrate,Substrate 分层着色,基础版,待建
+B279,Substrate选择,SubstrateSelect,/Script/Engine.MaterialExpressionSubstrateSelect,substrate,Substrate 分层着色,基础版,待建
+B280,Substrate着色模型,SubstrateShadingModels,/Script/Engine.MaterialExpressionSubstrateShadingModels,substrate,Substrate 分层着色,基础版,待建
+B281,Substrate简单清漆层BSDF,SubstrateSimpleClearCoatBSDF,/Script/Engine.MaterialExpressionSubstrateSimpleClearCoatBSDF,substrate,Substrate 分层着色,基础版,待建
+B282,Substrate单层水BSDF,SubstrateSingleLayerWaterBSDF,/Script/Engine.MaterialExpressionSubstrateSingleLayerWaterBSDF,substrate,Substrate 分层着色,基础版,待建
+B283,Substrate平板BSDF,SubstrateSlabBSDF,/Script/Engine.MaterialExpressionSubstrateSlabBSDF,substrate,Substrate 分层着色,基础版,待建
+B284,Substrate薄Film,SubstrateThinFilm,/Script/Engine.MaterialExpressionSubstrateThinFilm,substrate,Substrate 分层着色,基础版,待建
+B285,Substrate卡通BSDF,SubstrateToonBSDF,/Script/Engine.MaterialExpressionSubstrateToonBSDF,substrate,Substrate 分层着色,基础版,待建
+B286,Substrate透射率转平均自由程,SubstrateTransmittanceToMFP,/Script/Engine.MaterialExpressionSubstrateTransmittanceToMFP,substrate,Substrate 分层着色,基础版,待建
+B287,SubstrateUI,SubstrateUI,/Script/Engine.MaterialExpressionSubstrateUI,substrate,Substrate 分层着色,基础版,待建
+B288,Substrate无光照BSDF,SubstrateUnlitBSDF,/Script/Engine.MaterialExpressionSubstrateUnlitBSDF,substrate,Substrate 分层着色,基础版,待建
+B289,Substrate垂直Layering,SubstrateVerticalLayering,/Script/Engine.MaterialExpressionSubstrateVerticalLayering,substrate,Substrate 分层着色,基础版,待建
+B290,SubstrateVolumetric雾云BSDF,SubstrateVolumetricFogCloudBSDF,/Script/Engine.MaterialExpressionSubstrateVolumetricFogCloudBSDF,substrate,Substrate 分层着色,基础版,待建
+B291,Substrate权重,SubstrateWeight,/Script/Engine.MaterialExpressionSubstrateWeight,substrate,Substrate 分层着色,基础版,待建
+B292,材质X拼接3向量,MaterialXAppend3Vector,/Script/Engine.MaterialExpressionMaterialXAppend3Vector,materialx,MaterialX 节点,基础版,待建
+B293,材质X拼接4向量,MaterialXAppend4Vector,/Script/Engine.MaterialExpressionMaterialXAppend4Vector,materialx,MaterialX 节点,基础版,待建
+B294,材质X灼烧,MaterialXBurn,/Script/Engine.MaterialExpressionMaterialXBurn,materialx,MaterialX 节点,基础版,待建
+B295,材质X对比度,MaterialXContrast,/Script/Engine.MaterialExpressionMaterialXContrast,materialx,MaterialX 节点,基础版,待建
+B296,材质X差值,MaterialXDifference,/Script/Engine.MaterialExpressionMaterialXDifference,materialx,MaterialX 节点,基础版,待建
+B297,材质X分离覆盖,MaterialXDisjointOver,/Script/Engine.MaterialExpressionMaterialXDisjointOver,materialx,MaterialX 节点,基础版,待建
+B298,材质X减淡,MaterialXDodge,/Script/Engine.MaterialExpressionMaterialXDodge,materialx,MaterialX 节点,基础版,待建
+B299,材质X指数,MaterialXExponential,/Script/Engine.MaterialExpressionMaterialXExponential,materialx,MaterialX 节点,基础版,待建
+B300,材质XFractal,MaterialXFractal,/Script/Engine.MaterialExpressionMaterialXFractal,materialx,MaterialX 节点,基础版,待建
+B301,材质XFractal3D,MaterialXFractal3D,/Script/Engine.MaterialExpressionMaterialXFractal3D,materialx,MaterialX 节点,基础版,待建
+B302,材质XHSV转RGB,MaterialXHsvToRgb,/Script/Engine.MaterialExpressionMaterialXHsvToRgb,materialx,MaterialX 节点,基础版,待建
+B303,材质X长度,MaterialXLength,/Script/Engine.MaterialExpressionMaterialXLength,materialx,MaterialX 节点,基础版,待建
+B304,材质X对数,MaterialXLogarithm,/Script/Engine.MaterialExpressionMaterialXLogarithm,materialx,MaterialX 节点,基础版,待建
+B305,材质X亮度,MaterialXLuminance,/Script/Engine.MaterialExpressionMaterialXLuminance,materialx,MaterialX 节点,基础版,待建
+B306,材质X掩码,MaterialXMask,/Script/Engine.MaterialExpressionMaterialXMask,materialx,MaterialX 节点,基础版,待建
+B307,材质X遮片,MaterialXMatte,/Script/Engine.MaterialExpressionMaterialXMatte,materialx,MaterialX 节点,基础版,待建
+B308,材质X减,MaterialXMinus,/Script/Engine.MaterialExpressionMaterialXMinus,materialx,MaterialX 节点,基础版,待建
+B309,材质XMod,MaterialXMod,/Script/Engine.MaterialExpressionMaterialXMod,materialx,MaterialX 节点,基础版,待建
+B310,材质X覆盖,MaterialXOver,/Script/Engine.MaterialExpressionMaterialXOver,materialx,MaterialX 节点,基础版,待建
+B311,材质X叠加,MaterialXOverlay,/Script/Engine.MaterialExpressionMaterialXOverlay,materialx,MaterialX 节点,基础版,待建
+B312,材质X放置2D,MaterialXPlace2D,/Script/Engine.MaterialExpressionMaterialXPlace2D,materialx,MaterialX 节点,基础版,待建
+B313,材质X加亮,MaterialXPlus,/Script/Engine.MaterialExpressionMaterialXPlus,materialx,MaterialX 节点,基础版,待建
+B314,材质X预乘,MaterialXPremult,/Script/Engine.MaterialExpressionMaterialXPremult,materialx,MaterialX 节点,基础版,待建
+B315,材质X渐变4,MaterialXRamp4,/Script/Engine.MaterialExpressionMaterialXRamp4,materialx,MaterialX 节点,基础版,待建
+B316,材质X渐变左右,MaterialXRampLeftRight,/Script/Engine.MaterialExpressionMaterialXRampLeftRight,materialx,MaterialX 节点,基础版,待建
+B317,材质X渐变上下,MaterialXRampTopBottom,/Script/Engine.MaterialExpressionMaterialXRampTopBottom,materialx,MaterialX 节点,基础版,待建
+B318,材质X范围,MaterialXRange,/Script/Engine.MaterialExpressionMaterialXRange,materialx,MaterialX 节点,基础版,待建
+B319,材质X重映射,MaterialXRemap,/Script/Engine.MaterialExpressionMaterialXRemap,materialx,MaterialX 节点,基础版,待建
+B320,材质XRGB转HSV,MaterialXRgbToHsv,/Script/Engine.MaterialExpressionMaterialXRgbToHsv,materialx,MaterialX 节点,基础版,待建
+B321,材质X旋转2D,MaterialXRotate2D,/Script/Engine.MaterialExpressionMaterialXRotate2D,materialx,MaterialX 节点,基础版,待建
+B322,材质X滤色,MaterialXScreen,/Script/Engine.MaterialExpressionMaterialXScreen,materialx,MaterialX 节点,基础版,待建
+B323,材质X拆分左右,MaterialXSplitLeftRight,/Script/Engine.MaterialExpressionMaterialXSplitLeftRight,materialx,MaterialX 节点,基础版,待建
+B324,材质X拆分上下,MaterialXSplitTopBottom,/Script/Engine.MaterialExpressionMaterialXSplitTopBottom,materialx,MaterialX 节点,基础版,待建
+B325,材质X通道重排,MaterialXSwizzle,/Script/Engine.MaterialExpressionMaterialXSwizzle,materialx,MaterialX 节点,基础版,待建
+B326,材质X纹理采样参数模糊,MaterialXTextureSampleParameterBlur,/Script/Engine.MaterialExpressionMaterialXTextureSampleParameterBlur,materialx,MaterialX 节点,基础版,待建
+B327,材质X去预乘,MaterialXUnpremult,/Script/Engine.MaterialExpressionMaterialXUnpremult,materialx,MaterialX 节点,基础版,待建
+B328,地形层混合,LandscapeLayerBlend,/Script/Engine.MaterialExpressionLandscapeLayerBlend,landscape,地形与植被,基础版,待建
+B329,地形层Coords,LandscapeLayerCoords,/Script/Engine.MaterialExpressionLandscapeLayerCoords,landscape,地形与植被,基础版,待建
+B330,地形层采样,LandscapeLayerSample,/Script/Engine.MaterialExpressionLandscapeLayerSample,landscape,地形与植被,基础版,待建
+B331,地形层开关,LandscapeLayerSwitch,/Script/Engine.MaterialExpressionLandscapeLayerSwitch,landscape,地形与植被,基础版,待建
+B332,地形层权重,LandscapeLayerWeight,/Script/Engine.MaterialExpressionLandscapeLayerWeight,landscape,地形与植被,基础版,待建
+B333,地形可见性掩码,LandscapeVisibilityMask,/Script/Engine.MaterialExpressionLandscapeVisibilityMask,landscape,地形与植被,基础版,待建
+B334,SpeedTree,SpeedTree,/Script/Engine.MaterialExpressionSpeedTree,landscape,地形与植被,基础版,待建
+B335,地形层Coords,TerrainLayerCoords,/Script/Engine.MaterialExpressionTerrainLayerCoords,landscape,地形与植被,基础版,待建
+B336,地形层开关,TerrainLayerSwitch,/Script/Engine.MaterialExpressionTerrainLayerSwitch,landscape,地形与植被,基础版,待建
+B337,地形层权重,TerrainLayerWeight,/Script/Engine.MaterialExpressionTerrainLayerWeight,landscape,地形与植被,基础版,待建
+B338,网格绘制纹理坐标Index,MeshPaintTextureCoordinateIndex,/Script/Engine.MaterialExpressionMeshPaintTextureCoordinateIndex,virtualtex,虚拟纹理,基础版,待建
+B339,网格绘制纹理对象,MeshPaintTextureObject,/Script/Engine.MaterialExpressionMeshPaintTextureObject,virtualtex,虚拟纹理,基础版,待建
+B340,网格绘制纹理替换,MeshPaintTextureReplace,/Script/Engine.MaterialExpressionMeshPaintTextureReplace,virtualtex,虚拟纹理,基础版,待建
+B341,运行时虚拟纹理自定义数据,RuntimeVirtualTextureCustomData,/Script/Engine.MaterialExpressionRuntimeVirtualTextureCustomData,virtualtex,虚拟纹理,基础版,待建
+B342,运行时虚拟纹理替换,RuntimeVirtualTextureReplace,/Script/Engine.MaterialExpressionRuntimeVirtualTextureReplace,virtualtex,虚拟纹理,基础版,待建
+B343,运行时虚拟纹理采样,RuntimeVirtualTextureSample,/Script/Engine.MaterialExpressionRuntimeVirtualTextureSample,virtualtex,虚拟纹理,基础版,待建
+B344,运行时虚拟纹理采样参数,RuntimeVirtualTextureSampleParameter,/Script/Engine.MaterialExpressionRuntimeVirtualTextureSampleParameter,virtualtex,虚拟纹理,基础版,待建
+B345,纹理集合,TextureCollection,/Script/Engine.MaterialExpressionTextureCollection,virtualtex,虚拟纹理,基础版,待建
+B346,纹理集合参数,TextureCollectionParameter,/Script/Engine.MaterialExpressionTextureCollectionParameter,virtualtex,虚拟纹理,基础版,待建
+B347,虚拟纹理特性开关,VirtualTextureFeatureSwitch,/Script/Engine.MaterialExpressionVirtualTextureFeatureSwitch,virtualtex,虚拟纹理,基础版,待建
+B348,求值物理整数场,EvalPhysicsIntegerField,/Script/Engine.MaterialExpressionEvalPhysicsIntegerField,physics,物理场与神经,基础版,待建
+B349,求值物理标量场,EvalPhysicsScalarField,/Script/Engine.MaterialExpressionEvalPhysicsScalarField,physics,物理场与神经,基础版,待建
+B350,求值物理向量场,EvalPhysicsVectorField,/Script/Engine.MaterialExpressionEvalPhysicsVectorField,physics,物理场与神经,基础版,待建
+B351,神经网络输入,NeuralNetworkInput,/Script/Engine.MaterialExpressionNeuralNetworkInput,physics,物理场与神经,基础版,待建
+B352,采样物理整数场,SamplePhysicsIntegerField,/Script/Engine.MaterialExpressionSamplePhysicsIntegerField,physics,物理场与神经,基础版,待建
+B353,采样物理标量场,SamplePhysicsScalarField,/Script/Engine.MaterialExpressionSamplePhysicsScalarField,physics,物理场与神经,基础版,待建
+B354,采样物理向量场,SamplePhysicsVectorField,/Script/Engine.MaterialExpressionSamplePhysicsVectorField,physics,物理场与神经,基础版,待建
+B355,函数输入,FunctionInput,/Script/Engine.MaterialExpressionFunctionInput,util,工具与组织,基础版,待建
+B356,材质缓存,MaterialCache,/Script/Engine.MaterialExpressionMaterialCache,util,工具与组织,基础版,待建
+B357,材质函数Call,MaterialFunctionCall,/Script/Engine.MaterialExpressionMaterialFunctionCall,util,工具与组织,基础版,待建
+B358,材质代理替换,MaterialProxyReplace,/Script/Engine.MaterialExpressionMaterialProxyReplace,util,工具与组织,基础版,待建
+B359,材质采样,MaterialSample,/Script/Engine.MaterialExpressionMaterialSample,util,工具与组织,基础版,待建
+B360,命名重路由声明,NamedRerouteDeclaration,/Script/Engine.MaterialExpressionNamedRerouteDeclaration,util,工具与组织,基础版,待建
+B361,命名重路由使用,NamedRerouteUsage,/Script/Engine.MaterialExpressionNamedRerouteUsage,util,工具与组织,基础版,待建
+B362,重路由,Reroute,/Script/Engine.MaterialExpressionReroute,util,工具与组织,基础版,已建
