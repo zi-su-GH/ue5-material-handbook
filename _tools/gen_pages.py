@@ -198,6 +198,8 @@ def build():
     data = json.load(open(os.path.join(DATA, "buckets.json"), encoding="utf-8"))
     cat = json.load(open(os.path.join(DATA, "expression_catalog.json"), encoding="utf-8"))
     real_path = {r["cls"]: r["path"] for r in cat}
+    disp_path = os.path.join(DATA, "display_names.json")
+    disp = json.load(open(disp_path, encoding="utf-8")) if os.path.exists(disp_path) else {}
     groups = data["groups"]
     a_series = data["a_series"]
     have = built_numbers()
@@ -210,6 +212,7 @@ def build():
             "no": f"A{i:02d}", "cn": x["cn"], "en": x["name"],
             "path": real_path.get("MaterialExpression" + x["name"], PATH_PREFIX + x["name"]), "group": x["group"],
             "detail": "详版", "built": f"A{i:02d}" in have,
+            "display": disp.get(x["name"], x["name"]),
         })
     # B 系列：跳过 A 已占用的
     n = 0
@@ -222,6 +225,7 @@ def build():
                 "no": f"B{n:03d}", "cn": cn_of(m), "en": m,
                 "path": real_path.get("MaterialExpression" + m, PATH_PREFIX + m), "group": g["key"],
                 "detail": "基础版", "built": f"B{n:03d}" in have,
+                "display": disp.get(m, m),
             })
     return data, entries
 
@@ -250,10 +254,18 @@ def fill_auto(path, mapping):
 
 
 def index_table(entries):
-    out = ["| 编号 | 中文名 | 英文名 | 类路径 | 分组 | 详细度 | 状态 |", "|---|---|---|---|---|---|---|"]
+    out = ["| 编号 | 中文名 | 面板名_类名 | 类路径 | 分组 | 详细度 | 状态 |", "|---|---|---|---|---|---|---|"]
     for e in entries:
         st = "已建" if e["built"] else "待建"
-        out.append(f"| {e['no']} | {e['cn']} | {e['en']} | `{e['path']}` | {e['group']} | {e['detail']} | {st} |")
+        out.append(f"| {e['no']} | {e['cn']} | {e['display']}_{e['en']} | `{e['path']}` | {e['group']} | {e['detail']} | {st} |")
+    return "\n".join(out)
+
+
+def names_table(entries):
+    rows = sorted(entries, key=lambda e: (e["display"].lower(), e["en"]))
+    out = ["| 面板名_类名 | 编号 | 中文名 | 分组 | 详细度 |", "|---|---|---|---|---|"]
+    for e in rows:
+        out.append(f"| `{e['display']}_{e['en']}` | {e['no']} | {e['cn']} | {e['group']} | {e['detail']} |")
     return "\n".join(out)
 
 
@@ -296,6 +308,16 @@ def main():
             changed.append("00_总纲/0B_单节点全量索引.md")
             if not check:
                 open(IDX, "w", encoding="utf-8", newline="").write(new_idx)
+
+    # 0G 对照表
+    gp = os.path.join(ROOT, "00_总纲", "0G_面板名与类名对照.md")
+    new_g = fill_auto(gp, {"names": names_table(entries)})
+    if new_g is not None:
+        old = open(gp, encoding="utf-8").read()
+        if new_g != old:
+            changed.append("00_总纲/0G_面板名与类名对照.md")
+            if not check:
+                open(gp, "w", encoding="utf-8", newline="").write(new_g)
 
     # materials_index
     payload = {

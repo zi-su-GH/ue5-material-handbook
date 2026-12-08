@@ -4,6 +4,19 @@
 
 ---
 
+## v0.4 · 2026-12-08 · 面板名对照 + 快捷键表
+
+**新增 0G 面板名与类名对照**
+
+- 392 条，格式 `面板名_类名`（`Lerp_LinearInterpolate`），按面板名字母序排，带编号与分组。
+- 显示名来源分两类：人工特例表 226 条（`gen_display_names.py` 的 `OVERRIDE`）、规则推导 166 条（类名驼峰拆词）。**不是逐项实读**，原因写在 0G 的可信度表里：`MenuCategories`/`Outputs` 是 protected，`GetCreationName()` 不是 UFUNCTION，`MaterialEditor.dll` 里 ASCII 与 UTF-16 两种编码都搜不到那张硬编码表。
+- 0B 索引的「英文名」列改为「面板名_类名」，一列解决两套名字。
+
+**新增 0H 键盘快速创建**
+
+- 22 个键位：1–4 常量、A/D/E/I/L/M/N/O/P/R/S/T/U/V 单键、Shift+C 与 Shift+R 组合。
+- 键位表来自两份互相独立的教程，完全一致；第三份中文教程的 `P=Power`/`S=Sine`/`C=Clamp` 与另两份冲突，判为错误。未逐键实测。
+
 ## v0.3 · 2026-12-08 · MCP 逐个实测
 
 **方法**
