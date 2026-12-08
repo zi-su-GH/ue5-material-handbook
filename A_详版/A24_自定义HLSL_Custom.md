@@ -134,7 +134,7 @@
 <summary>展开：相关节点</summary>
 
 - [A25 注释 Comment](A25_注释_Comment.md)
-- [A15 通道掩码 ComponentMask](A15_通道掩码_ComponentMask.md)
+- [A15 通道掩码 ComponentMask](A15_通道掩码_Mask_ComponentMask.md)
 
 </details>
 

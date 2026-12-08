@@ -1,4 +1,4 @@
-# A15 · 通道掩码 ComponentMask
+# A15 · 通道掩码 Mask_ComponentMask
 
 > 路径 `/Script/Engine.MaterialExpressionComponentMask` · 分组 向量与通道 · 输出 1 个
 > 一句话：按勾选挑出通道，输出类型随勾选数量变化。

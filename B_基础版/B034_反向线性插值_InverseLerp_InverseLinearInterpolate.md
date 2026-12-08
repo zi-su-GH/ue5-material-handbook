@@ -1,4 +1,4 @@
-# B034 · 反向线性插值 InverseLinearInterpolate
+# B034 · 反向线性插值 InverseLerp_InverseLinearInterpolate
 
 > 路径 `/Script/Engine.MaterialExpressionInverseLinearInterpolate` · 分组 算术与数学 · 输出 1 个（无名）
 > 一句话：算术与数学组，3 个输入、1 个输出。

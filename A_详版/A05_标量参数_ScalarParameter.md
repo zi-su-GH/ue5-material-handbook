@@ -131,7 +131,7 @@
 
 - [A06 向量参数 VectorParameter](A06_向量参数_VectorParameter.md)
 - [A10 乘法 Multiply](A10_乘法_Multiply.md)
-- [A03 线性插值 LinearInterpolate](A03_线性插值_LinearInterpolate%28Lerp%29.md)
+- [A03 线性插值 LinearInterpolate](A03_线性插值_Lerp_LinearInterpolate.md)
 
 </details>
 

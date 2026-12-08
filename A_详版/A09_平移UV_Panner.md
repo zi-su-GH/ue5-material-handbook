@@ -132,7 +132,7 @@
 <details>
 <summary>展开：相关节点</summary>
 
-- [A08 纹理坐标 TextureCoordinate](A08_纹理坐标_TextureCoordinate.md)
+- [A08 纹理坐标 TextureCoordinate](A08_纹理坐标_TexCoord_TextureCoordinate.md)
 - [A18 时间 Time](A18_时间_Time.md)
 - [A02 纹理采样 TextureSample](A02_纹理采样_TextureSample.md)
 
@@ -142,4 +142,4 @@
 
 ---
 
-> **编号 A09** ｜ [主清单](../00_总纲/00_材质_清单.md) ｜ [0A 分组总览](../00_总纲/0A_节点分组总览.md) ｜ [0B 全量索引](../00_总纲/0B_单节点全量索引.md) ｜ [0C 引脚类型](../00_总纲/0C_引脚类型与数据流.md) ｜ 上一篇 [A08 TextureCoordinate](A08_纹理坐标_TextureCoordinate.md) ｜ 下一篇 [A10 Multiply](A10_乘法_Multiply.md)
+> **编号 A09** ｜ [主清单](../00_总纲/00_材质_清单.md) ｜ [0A 分组总览](../00_总纲/0A_节点分组总览.md) ｜ [0B 全量索引](../00_总纲/0B_单节点全量索引.md) ｜ [0C 引脚类型](../00_总纲/0C_引脚类型与数据流.md) ｜ 上一篇 [A08 TextureCoordinate](A08_纹理坐标_TexCoord_TextureCoordinate.md) ｜ 下一篇 [A10 Multiply](A10_乘法_Multiply.md)

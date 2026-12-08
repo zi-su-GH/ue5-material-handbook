@@ -127,7 +127,7 @@
 <summary>展开：相关节点</summary>
 
 - [A09 平移UV Panner](A09_平移UV_Panner.md)
-- [A08 纹理坐标 TextureCoordinate](A08_纹理坐标_TextureCoordinate.md)
+- [A08 纹理坐标 TextureCoordinate](A08_纹理坐标_TexCoord_TextureCoordinate.md)
 
 </details>
 

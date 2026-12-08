@@ -130,7 +130,7 @@
 
 - [A10 乘法 Multiply](A10_乘法_Multiply.md)
 - [A13 限幅 Clamp](A13_限幅_Clamp.md)
-- [A08 纹理坐标 TextureCoordinate](A08_纹理坐标_TextureCoordinate.md)
+- [A08 纹理坐标 TextureCoordinate](A08_纹理坐标_TexCoord_TextureCoordinate.md)
 
 </details>
 

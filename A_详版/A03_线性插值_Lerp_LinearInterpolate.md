@@ -1,4 +1,4 @@
-# A03 · 线性插值 LinearInterpolate(Lerp)
+# A03 · 线性插值 Lerp_LinearInterpolate
 
 > 路径 `/Script/Engine.MaterialExpressionLinearInterpolate` · 分组 算术与数学 · 输出 1 个，类型跟随输入
 > 一句话：按 Alpha 在 A 和 B 之间取中间值；面板上显示的名字是 `Lerp`。

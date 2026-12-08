@@ -125,8 +125,8 @@
 <details>
 <summary>展开：相关节点</summary>
 
-- [A15 通道掩码 ComponentMask](A15_通道掩码_ComponentMask.md)
-- [A08 纹理坐标 TextureCoordinate](A08_纹理坐标_TextureCoordinate.md)
+- [A15 通道掩码 ComponentMask](A15_通道掩码_Mask_ComponentMask.md)
+- [A08 纹理坐标 TextureCoordinate](A08_纹理坐标_TexCoord_TextureCoordinate.md)
 
 </details>
 
@@ -134,4 +134,4 @@
 
 ---
 
-> **编号 A16** ｜ [主清单](../00_总纲/00_材质_清单.md) ｜ [0A 分组总览](../00_总纲/0A_节点分组总览.md) ｜ [0B 全量索引](../00_总纲/0B_单节点全量索引.md) ｜ [0C 引脚类型](../00_总纲/0C_引脚类型与数据流.md) ｜ 上一篇 [A15 ComponentMask](A15_通道掩码_ComponentMask.md) ｜ 下一篇 [A17 Desaturation](A17_去饱和_Desaturation.md)
+> **编号 A16** ｜ [主清单](../00_总纲/00_材质_清单.md) ｜ [0A 分组总览](../00_总纲/0A_节点分组总览.md) ｜ [0B 全量索引](../00_总纲/0B_单节点全量索引.md) ｜ [0C 引脚类型](../00_总纲/0C_引脚类型与数据流.md) ｜ 上一篇 [A15 ComponentMask](A15_通道掩码_Mask_ComponentMask.md) ｜ 下一篇 [A17 Desaturation](A17_去饱和_Desaturation.md)

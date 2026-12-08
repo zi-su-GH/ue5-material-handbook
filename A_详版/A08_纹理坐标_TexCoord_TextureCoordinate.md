@@ -1,4 +1,4 @@
-# A08 · 纹理坐标 TextureCoordinate
+# A08 · 纹理坐标 TexCoord_TextureCoordinate
 
 > 路径 `/Script/Engine.MaterialExpressionTextureCoordinate` · 分组 纹理与采样 · 输出 1 个
 > 一句话：给一个 UV，平铺次数由节点上的两个数值决定。

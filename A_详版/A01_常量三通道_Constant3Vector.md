@@ -142,7 +142,7 @@
 
 - A06 VectorParameter —— 正文「换 `VectorParameter`」，见 §1 与 §4.1
 - [A02 TextureSample](A02_纹理采样_TextureSample.md) —— 正文「一张遮罩贴图的 R 通道」，见 §3 配法二
-- [A03 LinearInterpolate](A03_线性插值_LinearInterpolate%28Lerp%29.md) —— 正文「接 `LinearInterpolate` 的 A 和 B」，见 §3 配法二
+- [A03 LinearInterpolate](A03_线性插值_Lerp_LinearInterpolate.md) —— 正文「接 `LinearInterpolate` 的 A 和 B」，见 §3 配法二
 
 </details>
 

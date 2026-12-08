@@ -125,7 +125,7 @@
 <details>
 <summary>展开：相关节点</summary>
 
-- [A15 通道掩码 ComponentMask](A15_通道掩码_ComponentMask.md)
+- [A15 通道掩码 ComponentMask](A15_通道掩码_Mask_ComponentMask.md)
 - [A06 向量参数 VectorParameter](A06_向量参数_VectorParameter.md)
 
 </details>

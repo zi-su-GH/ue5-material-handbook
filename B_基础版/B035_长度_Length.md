@@ -101,7 +101,7 @@
 ---
 
 <!-- auto:footer -->
-> **编号 B035** ｜ [主清单](../00_总纲/00_材质_清单.md) ｜ [0A 分组总览](../00_总纲/0A_节点分组总览.md) ｜ [0B 全量索引](../00_总纲/0B_单节点全量索引.md) ｜ [0C 引脚类型](../00_总纲/0C_引脚类型与数据流.md) ｜ 上一篇 [B034 InverseLinearInterpolate](B034_反向线性插值_InverseLinearInterpolate.md) ｜ 下一篇 [B036 Logarithm](B036_对数_Logarithm.md)
+> **编号 B035** ｜ [主清单](../00_总纲/00_材质_清单.md) ｜ [0A 分组总览](../00_总纲/0A_节点分组总览.md) ｜ [0B 全量索引](../00_总纲/0B_单节点全量索引.md) ｜ [0C 引脚类型](../00_总纲/0C_引脚类型与数据流.md) ｜ 上一篇 [B034 InverseLinearInterpolate](B034_反向线性插值_InverseLerp_InverseLinearInterpolate.md) ｜ 下一篇 [B036 Logarithm](B036_对数_Logarithm.md)
 <!-- /auto:footer -->
 
 *生成于 2026-12-08 · 正文待补*
