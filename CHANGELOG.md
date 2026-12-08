@@ -15,7 +15,7 @@
 | 类别 | 数 | 结果 |
 |---|---|---|
 | 独立节点 | 337 | 全部 success |
-| 重定向别名 | 54 | 全部 `UNKNOWN_TYPE` |
+| 重定向别名 | 54 | MCP 抽测报 `UNKNOWN_TYPE`；`load_class` 全量查 54 个均返回 None |
 | 抽象类 | 1 | `GenericConstant`，创建后被置空 |
 
 **修正了 v0.2 的一个错误结论**
@@ -28,7 +28,11 @@ v0.2 写的是「别名能用，只是重定向到目标类」。MCP 实测推�
 
 **副作用**
 
-392 个节点堆在一个材质里，编译失败（「只能有一个 Material Attribute Layers 节点」等组合冲突），与节点存在性无关。临时材质已清理。
+392 个节点堆在一个材质里，编译失败（「只能有一个 Material Attribute Layers 节点」等组合冲突），与节点存在性无关。
+
+**清理**
+
+5 个临时材质用完即删（`/Game/M_Verify`、`M_ProbeTmp`、`M_AProbeTmp`、`M_BProbeTmp`、`M_Tmp2`），复查 `does_asset_exist` 全为 False。
 
 ## v0.2 · 2026-12-08 · B 系列全量生成
 
