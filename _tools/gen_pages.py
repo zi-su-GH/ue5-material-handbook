@@ -124,6 +124,17 @@ TERMS = {
     # 工具
     "Comment": "注释", "Reroute": "重路由", "Named": "命名", "Declaration": "声明",
     "Usage": "使用", "Proxy": "代理", "Cache": "缓存", "MaterialX": "MaterialX",
+    # 专有名词与漏译（整体保留或固定译名）
+    "MaterialX": "MaterialX", "Strata": "Strata", "Substrate": "Substrate",
+    "BSDF": "BSDF", "F0": "F0", "DDX": "DDX", "DDY": "DDY", "LWC": "LWC",
+    "UInt": "无符号整数", "Sampler": "采样器", "BiasScale": "偏移缩放",
+    "Arccosine": "反余弦", "Arcsine": "反正弦", "Arctangent": "反正切",
+    "PostProcess": "后处理", "Layering": "分层", "Properties": "属性",
+    "Attribute": "属性", "AttributeLayers": "属性层", "Derivative": "导数",
+    "Coords": "坐标", "Cull": "剔除", "Speed": "速度", "From": "来自",
+    "Is": "是否为", "On": "在", "Index": "索引", "Fractal": "分形",
+    "Subsurface": "次表面", "Volumetric": "体积", "Film": "薄膜",
+    "UI": "界面", "HSL": "HSL", "Equation": "方程", "Noise": "噪声",
     # Substrate
     "Strata": "Strata", "Substrate": "Substrate", "BSDF": "BSDF", "Slab": "平板",
     "Unlit": "无光照", "UI": "UI", "Select": "选择", "Toon": "卡通", "ThinFilm": "薄膜",
@@ -132,7 +143,7 @@ TERMS = {
     "Transmittance": "透射率", "MFP": "平均自由程", "Horizontal": "水平",
     "Vertical": "垂直", "Mixing": "混合", "Simple": "简单", "Convert": "转换",
     "Decal": "贴花", "LightFunction": "光照函数", "PostProcess": "后处理",
-    "CloudBSDF": "云 BSDF", "LegacyConversion": "旧版转换", "Utility": "工具",
+    "CloudBSDF": "云BSDF", "LegacyConversion": "旧版转换", "Utility": "工具",
     "Base": "基类", "Select": "选择", "ShadingModels": "着色模型",
 }
 
@@ -146,12 +157,22 @@ def split_words(name):
 
 
 def cn_of(name):
+    """先整词查表，再按词贪心最长匹配拼接；未命中保留英文。"""
+    if name in TERMS:
+        return TERMS[name]
     words = split_words(name)
-    out = []
-    for w in words:
-        out.append(TERMS.get(w, w))
-    s = "".join(out)
-    return s or name
+    out, i = [], 0
+    while i < len(words):
+        for j in range(min(4, len(words) - i), 0, -1):
+            cand = "".join(words[i:i + j])
+            if cand in TERMS:
+                out.append(TERMS[cand])
+                i += j
+                break
+        else:
+            out.append(words[i])
+            i += 1
+    return "".join(out) or name
 
 
 def de_camel(name):
@@ -175,6 +196,8 @@ def built_numbers():
 
 def build():
     data = json.load(open(os.path.join(DATA, "buckets.json"), encoding="utf-8"))
+    cat = json.load(open(os.path.join(DATA, "expression_catalog.json"), encoding="utf-8"))
+    real_path = {r["cls"]: r["path"] for r in cat}
     groups = data["groups"]
     a_series = data["a_series"]
     have = built_numbers()
@@ -185,7 +208,7 @@ def build():
     for i, x in enumerate(a_series, 1):
         entries.append({
             "no": f"A{i:02d}", "cn": x["cn"], "en": x["name"],
-            "path": PATH_PREFIX + x["name"], "group": x["group"],
+            "path": real_path.get("MaterialExpression" + x["name"], PATH_PREFIX + x["name"]), "group": x["group"],
             "detail": "详版", "built": f"A{i:02d}" in have,
         })
     # B 系列：跳过 A 已占用的
@@ -197,7 +220,7 @@ def build():
             n += 1
             entries.append({
                 "no": f"B{n:03d}", "cn": cn_of(m), "en": m,
-                "path": PATH_PREFIX + m, "group": g["key"],
+                "path": real_path.get("MaterialExpression" + m, PATH_PREFIX + m), "group": g["key"],
                 "detail": "基础版", "built": f"B{n:03d}" in have,
             })
     return data, entries

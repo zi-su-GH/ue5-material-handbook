@@ -148,7 +148,7 @@ A 和 B 的类型可以不同，引擎按较宽的那个做转换。标量接一
 
 - [A01 Constant3Vector](A01_常量三通道_Constant3Vector.md) —— 正文「A 接色一，B 接色二」，见 §3 配法一
 - [A02 TextureSample](A02_纹理采样_TextureSample.md) —— 正文「Alpha 接遮罩贴图的 `R`」，见 §3 配法一
-- [B077 Blend](../B_基础版/B077_色块_Blend.md) —— 正文「用 composite 组的 `Blend`」，见 §1
+- [B077 Blend](../B_基础版/B077_混合_Blend.md) —— 正文「用 composite 组的 `Blend`」，见 §1
 - A18 Time —— 正文「Alpha 接 `Sine(Time × Speed)`」，见 §3 配法三
 - A23 StaticSwitch —— 正文「用 `StaticSwitch`」，见 §4.1
 

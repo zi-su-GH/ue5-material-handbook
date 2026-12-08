@@ -24,16 +24,19 @@ UE 5.8.4 材质编辑器里 **每一个可添加节点** 一篇文档：它是�
 - **详版（A 系列）**：手写。引脚逐个说、常用配法、坑、自检 3 问。属性名与默认值经 MCP（C++ 反射 `inspect_class`）实读。
 - **基础版（B 系列）**：按类名与反射数据生成。类路径 + 分组 + 引脚名 + 可编辑属性 + 自检问句；没有手写调参的地方统一标「生成条目，调参待补」——这是说清楚「这格是空的」，不是遗漏。
 
-现状：**A 系列 30 篇全部建成**（001–030，逐篇实读引脚与属性）；B 系列 3 篇样例（计划 362 篇）。全部 392 个可添加节点的编号已在 0B 里占位，状态列标明「已建 / 待建」。
+现状：**392 篇全部建成**。A 系列 30 篇手写（引脚、属性、配法、坑都在）；B 系列 362 篇的内容核心是实读引脚表，用途解释大多标着「待补」——两档厚薄不同，0B 的详细度列能区分。
+
+**392 里有 54 个是重定向别名**：在编辑器里添加 `StrataSlabBSDF` 实际出现的是 `SubstrateSlabBSDF`，加 `Overlay` 得到的是 `MaterialXOverlay`。这类条目的 §1 第一行会说明并链到目标篇，全表在 00 的 §5。
 
 ## 数据从哪来
 
 枚举编辑器 Python 环境里 `unreal` 模块的全部 `MaterialExpression*` 类（414 个），逐个：
 
-- 类路径 `/Script/Engine.<类名>` → 反射实读
+- 类路径 → 反射实读。多数是 `/Script/Engine.MaterialExpressionXxx`，但 **68 个不在 Engine 模块**：MaterialX 节点在 `/Script/InterchangeImport.`，另有个别在其它模块。路径一律用实读值，不按前缀拼
 - 父类链 → `__mro__` 实读
 - 菜单分类 `MenuCategories` → 该属性是 protected，Python 读不到，**只有 MCP `inspect_class` 能读**；本工程的分组是按类名语义归纳的，不是引擎菜单原文，见 00 的分级表
-- 引脚名与掩码 → `Outputs` 属性（同样 protected，只对 A 系列逐篇用 MCP 实读）
+- 引脚名 → `MaterialEditingLibrary.get_material_expression_input_names` / `..._output_names`，需要一个节点实例才能调，所以批量脚本会先建个临时材质把 362 个类都实例化一遍
+- 重定向别名 → 建完节点比对 `node.get_class().get_name()` 与目标类名，不一致的就是别名
 - 可编辑属性与默认值 → MCP `inspect_class` 的 `defaultProperties`
 
 引擎版本 `5.8.4-58902052+++UE5+Release-5.8`。
@@ -86,7 +89,7 @@ C_参数/
   C01_材质属性参数.md
   C02_节点参数.md
 A_详版/                        A01–A30（全 30 篇）
-B_基础版/                      B001–B362（已建 3）
+B_基础版/                      B001–B362（全 362 篇）
 _tools/                        gen_pages / validate / refold
   data/                        反射原始数据 + 分组定稿
 ```

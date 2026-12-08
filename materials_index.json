@@ -2,7 +2,7 @@
  "engine": "5.8.4-58902052",
  "generated": "2026-12-08",
  "total": 392,
- "built": 33,
+ "built": 392,
  "fields": [
   "no",
   "cn",
@@ -331,7 +331,7 @@
    "group": "const",
    "groupName": "常量与字面量",
    "detail": "基础版",
-   "built": false
+   "built": true
   },
   {
    "no": "B003",
@@ -341,17 +341,17 @@
    "group": "const",
    "groupName": "常量与字面量",
    "detail": "基础版",
-   "built": false
+   "built": true
   },
   {
    "no": "B004",
-   "cn": "常量BiasScale",
+   "cn": "常量偏移缩放",
    "en": "ConstantBiasScale",
    "path": "/Script/Engine.MaterialExpressionConstantBiasScale",
    "group": "const",
    "groupName": "常量与字面量",
    "detail": "基础版",
-   "built": false
+   "built": true
   },
   {
    "no": "B005",
@@ -361,7 +361,7 @@
    "group": "const",
    "groupName": "常量与字面量",
    "detail": "基础版",
-   "built": false
+   "built": true
   },
   {
    "no": "B006",
@@ -371,7 +371,7 @@
    "group": "const",
    "groupName": "常量与字面量",
    "detail": "基础版",
-   "built": false
+   "built": true
   },
   {
    "no": "B007",
@@ -381,7 +381,7 @@
    "group": "const",
    "groupName": "常量与字面量",
    "detail": "基础版",
-   "built": false
+   "built": true
   },
   {
    "no": "B008",
@@ -391,7 +391,7 @@
    "group": "const",
    "groupName": "常量与字面量",
    "detail": "基础版",
-   "built": false
+   "built": true
   },
   {
    "no": "B009",
@@ -401,7 +401,7 @@
    "group": "const",
    "groupName": "常量与字面量",
    "detail": "基础版",
-   "built": false
+   "built": true
   },
   {
    "no": "B010",
@@ -411,7 +411,7 @@
    "group": "param",
    "groupName": "参数",
    "detail": "基础版",
-   "built": false
+   "built": true
   },
   {
    "no": "B011",
@@ -421,7 +421,7 @@
    "group": "param",
    "groupName": "参数",
    "detail": "基础版",
-   "built": false
+   "built": true
   },
   {
    "no": "B012",
@@ -431,7 +431,7 @@
    "group": "param",
    "groupName": "参数",
    "detail": "基础版",
-   "built": false
+   "built": true
   },
   {
    "no": "B013",
@@ -441,7 +441,7 @@
    "group": "param",
    "groupName": "参数",
    "detail": "基础版",
-   "built": false
+   "built": true
   },
   {
    "no": "B014",
@@ -451,7 +451,7 @@
    "group": "param",
    "groupName": "参数",
    "detail": "基础版",
-   "built": false
+   "built": true
   },
   {
    "no": "B015",
@@ -461,7 +461,7 @@
    "group": "param",
    "groupName": "参数",
    "detail": "基础版",
-   "built": false
+   "built": true
   },
   {
    "no": "B016",
@@ -471,7 +471,7 @@
    "group": "param",
    "groupName": "参数",
    "detail": "基础版",
-   "built": false
+   "built": true
   },
   {
    "no": "B017",
@@ -481,7 +481,7 @@
    "group": "param",
    "groupName": "参数",
    "detail": "基础版",
-   "built": false
+   "built": true
   },
   {
    "no": "B018",
@@ -491,7 +491,7 @@
    "group": "param",
    "groupName": "参数",
    "detail": "基础版",
-   "built": false
+   "built": true
   },
   {
    "no": "B019",
@@ -501,7 +501,7 @@
    "group": "param",
    "groupName": "参数",
    "detail": "基础版",
-   "built": false
+   "built": true
   },
   {
    "no": "B020",
@@ -511,7 +511,7 @@
    "group": "math",
    "groupName": "算术与数学",
    "detail": "基础版",
-   "built": false
+   "built": true
   },
   {
    "no": "B021",
@@ -521,7 +521,7 @@
    "group": "math",
    "groupName": "算术与数学",
    "detail": "基础版",
-   "built": false
+   "built": true
   },
   {
    "no": "B022",
@@ -531,7 +531,7 @@
    "group": "math",
    "groupName": "算术与数学",
    "detail": "基础版",
-   "built": false
+   "built": true
   },
   {
    "no": "B023",
@@ -541,7 +541,7 @@
    "group": "math",
    "groupName": "算术与数学",
    "detail": "基础版",
-   "built": false
+   "built": true
   },
   {
    "no": "B024",
@@ -551,7 +551,7 @@
    "group": "math",
    "groupName": "算术与数学",
    "detail": "基础版",
-   "built": false
+   "built": true
   },
   {
    "no": "B025",
@@ -561,7 +561,7 @@
    "group": "math",
    "groupName": "算术与数学",
    "detail": "基础版",
-   "built": false
+   "built": true
   },
   {
    "no": "B026",
@@ -571,7 +571,7 @@
    "group": "math",
    "groupName": "算术与数学",
    "detail": "基础版",
-   "built": false
+   "built": true
   },
   {
    "no": "B027",
@@ -581,7 +581,7 @@
    "group": "math",
    "groupName": "算术与数学",
    "detail": "基础版",
-   "built": false
+   "built": true
   },
   {
    "no": "B028",
@@ -591,7 +591,7 @@
    "group": "math",
    "groupName": "算术与数学",
    "detail": "基础版",
-   "built": false
+   "built": true
   },
   {
    "no": "B029",
@@ -601,17 +601,17 @@
    "group": "math",
    "groupName": "算术与数学",
    "detail": "基础版",
-   "built": false
+   "built": true
   },
   {
    "no": "B030",
-   "cn": "浮点转UInt",
+   "cn": "浮点转无符号整数",
    "en": "FloatToUInt",
    "path": "/Script/Engine.MaterialExpressionFloatToUInt",
    "group": "math",
    "groupName": "算术与数学",
    "detail": "基础版",
-   "built": false
+   "built": true
   },
   {
    "no": "B031",
@@ -621,7 +621,7 @@
    "group": "math",
    "groupName": "算术与数学",
    "detail": "基础版",
-   "built": false
+   "built": true
   },
   {
    "no": "B032",
@@ -631,7 +631,7 @@
    "group": "math",
    "groupName": "算术与数学",
    "detail": "基础版",
-   "built": false
+   "built": true
   },
   {
    "no": "B033",
@@ -641,7 +641,7 @@
    "group": "math",
    "groupName": "算术与数学",
    "detail": "基础版",
-   "built": false
+   "built": true
   },
   {
    "no": "B034",
@@ -651,7 +651,7 @@
    "group": "math",
    "groupName": "算术与数学",
    "detail": "基础版",
-   "built": false
+   "built": true
   },
   {
    "no": "B035",
@@ -661,7 +661,7 @@
    "group": "math",
    "groupName": "算术与数学",
    "detail": "基础版",
-   "built": false
+   "built": true
   },
   {
    "no": "B036",
@@ -671,7 +671,7 @@
    "group": "math",
    "groupName": "算术与数学",
    "detail": "基础版",
-   "built": false
+   "built": true
   },
   {
    "no": "B037",
@@ -681,7 +681,7 @@
    "group": "math",
    "groupName": "算术与数学",
    "detail": "基础版",
-   "built": false
+   "built": true
   },
   {
    "no": "B038",
@@ -691,7 +691,7 @@
    "group": "math",
    "groupName": "算术与数学",
    "detail": "基础版",
-   "built": false
+   "built": true
   },
   {
    "no": "B039",
@@ -701,7 +701,7 @@
    "group": "math",
    "groupName": "算术与数学",
    "detail": "基础版",
-   "built": false
+   "built": true
   },
   {
    "no": "B040",
@@ -711,7 +711,7 @@
    "group": "math",
    "groupName": "算术与数学",
    "detail": "基础版",
-   "built": false
+   "built": true
   },
   {
    "no": "B041",
@@ -721,7 +721,7 @@
    "group": "math",
    "groupName": "算术与数学",
    "detail": "基础版",
-   "built": false
+   "built": true
   },
   {
    "no": "B042",
@@ -731,17 +731,17 @@
    "group": "math",
    "groupName": "算术与数学",
    "detail": "基础版",
-   "built": false
+   "built": true
   },
   {
    "no": "B043",
    "cn": "重映射",
    "en": "Remap",
-   "path": "/Script/Engine.MaterialExpressionRemap",
+   "path": "/Script/InterchangeImport.MaterialExpressionMaterialXRemap",
    "group": "math",
    "groupName": "算术与数学",
    "detail": "基础版",
-   "built": false
+   "built": true
   },
   {
    "no": "B044",
@@ -751,7 +751,7 @@
    "group": "math",
    "groupName": "算术与数学",
    "detail": "基础版",
-   "built": false
+   "built": true
   },
   {
    "no": "B045",
@@ -761,7 +761,7 @@
    "group": "math",
    "groupName": "算术与数学",
    "detail": "基础版",
-   "built": false
+   "built": true
   },
   {
    "no": "B046",
@@ -771,7 +771,7 @@
    "group": "math",
    "groupName": "算术与数学",
    "detail": "基础版",
-   "built": false
+   "built": true
   },
   {
    "no": "B047",
@@ -781,7 +781,7 @@
    "group": "math",
    "groupName": "算术与数学",
    "detail": "基础版",
-   "built": false
+   "built": true
   },
   {
    "no": "B048",
@@ -791,7 +791,7 @@
    "group": "math",
    "groupName": "算术与数学",
    "detail": "基础版",
-   "built": false
+   "built": true
   },
   {
    "no": "B049",
@@ -801,7 +801,7 @@
    "group": "math",
    "groupName": "算术与数学",
    "detail": "基础版",
-   "built": false
+   "built": true
   },
   {
    "no": "B050",
@@ -811,7 +811,7 @@
    "group": "math",
    "groupName": "算术与数学",
    "detail": "基础版",
-   "built": false
+   "built": true
   },
   {
    "no": "B051",
@@ -821,7 +821,7 @@
    "group": "math",
    "groupName": "算术与数学",
    "detail": "基础版",
-   "built": false
+   "built": true
   },
   {
    "no": "B052",
@@ -831,7 +831,7 @@
    "group": "math",
    "groupName": "算术与数学",
    "detail": "基础版",
-   "built": false
+   "built": true
   },
   {
    "no": "B053",
@@ -841,7 +841,7 @@
    "group": "math",
    "groupName": "算术与数学",
    "detail": "基础版",
-   "built": false
+   "built": true
   },
   {
    "no": "B054",
@@ -851,97 +851,97 @@
    "group": "math",
    "groupName": "算术与数学",
    "detail": "基础版",
-   "built": false
+   "built": true
   },
   {
    "no": "B055",
-   "cn": "UInt转浮点",
+   "cn": "无符号整数转浮点",
    "en": "UIntToFloat",
    "path": "/Script/Engine.MaterialExpressionUIntToFloat",
    "group": "math",
    "groupName": "算术与数学",
    "detail": "基础版",
-   "built": false
+   "built": true
   },
   {
    "no": "B056",
-   "cn": "Arccosine",
+   "cn": "反余弦",
    "en": "Arccosine",
    "path": "/Script/Engine.MaterialExpressionArccosine",
    "group": "trig",
    "groupName": "三角与噪声",
    "detail": "基础版",
-   "built": false
+   "built": true
   },
   {
    "no": "B057",
-   "cn": "Arccosine快速",
+   "cn": "反余弦快速",
    "en": "ArccosineFast",
    "path": "/Script/Engine.MaterialExpressionArccosineFast",
    "group": "trig",
    "groupName": "三角与噪声",
    "detail": "基础版",
-   "built": false
+   "built": true
   },
   {
    "no": "B058",
-   "cn": "Arcsine",
+   "cn": "反正弦",
    "en": "Arcsine",
    "path": "/Script/Engine.MaterialExpressionArcsine",
    "group": "trig",
    "groupName": "三角与噪声",
    "detail": "基础版",
-   "built": false
+   "built": true
   },
   {
    "no": "B059",
-   "cn": "Arcsine快速",
+   "cn": "反正弦快速",
    "en": "ArcsineFast",
    "path": "/Script/Engine.MaterialExpressionArcsineFast",
    "group": "trig",
    "groupName": "三角与噪声",
    "detail": "基础版",
-   "built": false
+   "built": true
   },
   {
    "no": "B060",
-   "cn": "Arctangent",
+   "cn": "反正切",
    "en": "Arctangent",
    "path": "/Script/Engine.MaterialExpressionArctangent",
    "group": "trig",
    "groupName": "三角与噪声",
    "detail": "基础版",
-   "built": false
+   "built": true
   },
   {
    "no": "B061",
-   "cn": "Arctangent2",
+   "cn": "反正切2",
    "en": "Arctangent2",
    "path": "/Script/Engine.MaterialExpressionArctangent2",
    "group": "trig",
    "groupName": "三角与噪声",
    "detail": "基础版",
-   "built": false
+   "built": true
   },
   {
    "no": "B062",
-   "cn": "Arctangent2快速",
+   "cn": "反正切2快速",
    "en": "Arctangent2Fast",
    "path": "/Script/Engine.MaterialExpressionArctangent2Fast",
    "group": "trig",
    "groupName": "三角与噪声",
    "detail": "基础版",
-   "built": false
+   "built": true
   },
   {
    "no": "B063",
-   "cn": "Arctangent快速",
+   "cn": "反正切快速",
    "en": "ArctangentFast",
    "path": "/Script/Engine.MaterialExpressionArctangentFast",
    "group": "trig",
    "groupName": "三角与噪声",
    "detail": "基础版",
-   "built": false
+   "built": true
   },
   {
    "no": "B064",
@@ -951,7 +951,7 @@
    "group": "trig",
    "groupName": "三角与噪声",
    "detail": "基础版",
-   "built": false
+   "built": true
   },
   {
    "no": "B065",
@@ -961,7 +961,7 @@
    "group": "trig",
    "groupName": "三角与噪声",
    "detail": "基础版",
-   "built": false
+   "built": true
   },
   {
    "no": "B066",
@@ -971,7 +971,7 @@
    "group": "trig",
    "groupName": "三角与噪声",
    "detail": "基础版",
-   "built": false
+   "built": true
   },
   {
    "no": "B067",
@@ -981,7 +981,7 @@
    "group": "trig",
    "groupName": "三角与噪声",
    "detail": "基础版",
-   "built": false
+   "built": true
   },
   {
    "no": "B068",
@@ -991,7 +991,7 @@
    "group": "trig",
    "groupName": "三角与噪声",
    "detail": "基础版",
-   "built": false
+   "built": true
   },
   {
    "no": "B069",
@@ -1001,7 +1001,7 @@
    "group": "trig",
    "groupName": "三角与噪声",
    "detail": "基础版",
-   "built": false
+   "built": true
   },
   {
    "no": "B070",
@@ -1011,27 +1011,27 @@
    "group": "trig",
    "groupName": "三角与噪声",
    "detail": "基础版",
-   "built": false
+   "built": true
   },
   {
    "no": "B071",
    "cn": "拼接3向量",
    "en": "Append3Vector",
-   "path": "/Script/Engine.MaterialExpressionAppend3Vector",
+   "path": "/Script/InterchangeImport.MaterialExpressionMaterialXAppend3Vector",
    "group": "vector",
    "groupName": "向量与通道",
    "detail": "基础版",
-   "built": false
+   "built": true
   },
   {
    "no": "B072",
    "cn": "拼接4向量",
    "en": "Append4Vector",
-   "path": "/Script/Engine.MaterialExpressionAppend4Vector",
+   "path": "/Script/InterchangeImport.MaterialExpressionMaterialXAppend4Vector",
    "group": "vector",
    "groupName": "向量与通道",
    "detail": "基础版",
-   "built": false
+   "built": true
   },
   {
    "no": "B073",
@@ -1041,7 +1041,7 @@
    "group": "vector",
    "groupName": "向量与通道",
    "detail": "基础版",
-   "built": false
+   "built": true
   },
   {
    "no": "B074",
@@ -1051,7 +1051,7 @@
    "group": "vector",
    "groupName": "向量与通道",
    "detail": "基础版",
-   "built": false
+   "built": true
   },
   {
    "no": "B075",
@@ -1061,7 +1061,7 @@
    "group": "vector",
    "groupName": "向量与通道",
    "detail": "基础版",
-   "built": false
+   "built": true
   },
   {
    "no": "B076",
@@ -1071,7 +1071,7 @@
    "group": "vector",
    "groupName": "向量与通道",
    "detail": "基础版",
-   "built": false
+   "built": true
   },
   {
    "no": "B077",
@@ -1087,191 +1087,191 @@
    "no": "B078",
    "cn": "灼烧",
    "en": "Burn",
-   "path": "/Script/Engine.MaterialExpressionBurn",
+   "path": "/Script/InterchangeImport.MaterialExpressionMaterialXBurn",
    "group": "composite",
    "groupName": "混合与合成",
    "detail": "基础版",
-   "built": false
+   "built": true
   },
   {
    "no": "B079",
    "cn": "差值",
    "en": "Difference",
-   "path": "/Script/Engine.MaterialExpressionDifference",
+   "path": "/Script/InterchangeImport.MaterialExpressionMaterialXDifference",
    "group": "composite",
    "groupName": "混合与合成",
    "detail": "基础版",
-   "built": false
+   "built": true
   },
   {
    "no": "B080",
    "cn": "分离覆盖",
    "en": "DisjointOver",
-   "path": "/Script/Engine.MaterialExpressionDisjointOver",
+   "path": "/Script/InterchangeImport.MaterialExpressionMaterialXDisjointOver",
    "group": "composite",
    "groupName": "混合与合成",
    "detail": "基础版",
-   "built": false
+   "built": true
   },
   {
    "no": "B081",
    "cn": "减淡",
    "en": "Dodge",
-   "path": "/Script/Engine.MaterialExpressionDodge",
+   "path": "/Script/InterchangeImport.MaterialExpressionMaterialXDodge",
    "group": "composite",
    "groupName": "混合与合成",
    "detail": "基础版",
-   "built": false
+   "built": true
   },
   {
    "no": "B082",
    "cn": "掩码",
    "en": "Mask",
-   "path": "/Script/Engine.MaterialExpressionMask",
+   "path": "/Script/InterchangeImport.MaterialExpressionMaterialXMask",
    "group": "composite",
    "groupName": "混合与合成",
    "detail": "基础版",
-   "built": false
+   "built": true
   },
   {
    "no": "B083",
    "cn": "遮片",
    "en": "Matte",
-   "path": "/Script/Engine.MaterialExpressionMatte",
+   "path": "/Script/InterchangeImport.MaterialExpressionMaterialXMatte",
    "group": "composite",
    "groupName": "混合与合成",
    "detail": "基础版",
-   "built": false
+   "built": true
   },
   {
    "no": "B084",
    "cn": "减",
    "en": "Minus",
-   "path": "/Script/Engine.MaterialExpressionMinus",
+   "path": "/Script/InterchangeImport.MaterialExpressionMaterialXMinus",
    "group": "composite",
    "groupName": "混合与合成",
    "detail": "基础版",
-   "built": false
+   "built": true
   },
   {
    "no": "B085",
    "cn": "覆盖",
    "en": "Over",
-   "path": "/Script/Engine.MaterialExpressionOver",
+   "path": "/Script/InterchangeImport.MaterialExpressionMaterialXOver",
    "group": "composite",
    "groupName": "混合与合成",
    "detail": "基础版",
-   "built": false
+   "built": true
   },
   {
    "no": "B086",
    "cn": "叠加",
    "en": "Overlay",
-   "path": "/Script/Engine.MaterialExpressionOverlay",
+   "path": "/Script/InterchangeImport.MaterialExpressionMaterialXOverlay",
    "group": "composite",
    "groupName": "混合与合成",
    "detail": "基础版",
-   "built": false
+   "built": true
   },
   {
    "no": "B087",
    "cn": "放置2D",
    "en": "Place2D",
-   "path": "/Script/Engine.MaterialExpressionPlace2D",
+   "path": "/Script/InterchangeImport.MaterialExpressionMaterialXPlace2D",
    "group": "composite",
    "groupName": "混合与合成",
    "detail": "基础版",
-   "built": false
+   "built": true
   },
   {
    "no": "B088",
    "cn": "加亮",
    "en": "Plus",
-   "path": "/Script/Engine.MaterialExpressionPlus",
+   "path": "/Script/InterchangeImport.MaterialExpressionMaterialXPlus",
    "group": "composite",
    "groupName": "混合与合成",
    "detail": "基础版",
-   "built": false
+   "built": true
   },
   {
    "no": "B089",
    "cn": "预乘",
    "en": "Premult",
-   "path": "/Script/Engine.MaterialExpressionPremult",
+   "path": "/Script/InterchangeImport.MaterialExpressionMaterialXPremult",
    "group": "composite",
    "groupName": "混合与合成",
    "detail": "基础版",
-   "built": false
+   "built": true
   },
   {
    "no": "B090",
    "cn": "渐变4",
    "en": "Ramp4",
-   "path": "/Script/Engine.MaterialExpressionRamp4",
+   "path": "/Script/InterchangeImport.MaterialExpressionMaterialXRamp4",
    "group": "composite",
    "groupName": "混合与合成",
    "detail": "基础版",
-   "built": false
+   "built": true
   },
   {
    "no": "B091",
    "cn": "渐变左右",
    "en": "RampLeftRight",
-   "path": "/Script/Engine.MaterialExpressionRampLeftRight",
+   "path": "/Script/InterchangeImport.MaterialExpressionMaterialXRampLeftRight",
    "group": "composite",
    "groupName": "混合与合成",
    "detail": "基础版",
-   "built": false
+   "built": true
   },
   {
    "no": "B092",
    "cn": "渐变上下",
    "en": "RampTopBottom",
-   "path": "/Script/Engine.MaterialExpressionRampTopBottom",
+   "path": "/Script/InterchangeImport.MaterialExpressionMaterialXRampTopBottom",
    "group": "composite",
    "groupName": "混合与合成",
    "detail": "基础版",
-   "built": false
+   "built": true
   },
   {
    "no": "B093",
    "cn": "旋转2D",
    "en": "Rotate2D",
-   "path": "/Script/Engine.MaterialExpressionRotate2D",
+   "path": "/Script/InterchangeImport.MaterialExpressionMaterialXRotate2D",
    "group": "composite",
    "groupName": "混合与合成",
    "detail": "基础版",
-   "built": false
+   "built": true
   },
   {
    "no": "B094",
    "cn": "拆分左右",
    "en": "SplitLeftRight",
-   "path": "/Script/Engine.MaterialExpressionSplitLeftRight",
+   "path": "/Script/InterchangeImport.MaterialExpressionMaterialXSplitLeftRight",
    "group": "composite",
    "groupName": "混合与合成",
    "detail": "基础版",
-   "built": false
+   "built": true
   },
   {
    "no": "B095",
    "cn": "拆分上下",
    "en": "SplitTopBottom",
-   "path": "/Script/Engine.MaterialExpressionSplitTopBottom",
+   "path": "/Script/InterchangeImport.MaterialExpressionMaterialXSplitTopBottom",
    "group": "composite",
    "groupName": "混合与合成",
    "detail": "基础版",
-   "built": false
+   "built": true
   },
   {
    "no": "B096",
    "cn": "去预乘",
    "en": "Unpremult",
-   "path": "/Script/Engine.MaterialExpressionUnpremult",
+   "path": "/Script/InterchangeImport.MaterialExpressionMaterialXUnpremult",
    "group": "composite",
    "groupName": "混合与合成",
    "detail": "基础版",
-   "built": false
+   "built": true
   },
   {
    "no": "B097",
@@ -1281,7 +1281,7 @@
    "group": "texture",
    "groupName": "纹理与采样",
    "detail": "基础版",
-   "built": false
+   "built": true
   },
   {
    "no": "B098",
@@ -1291,7 +1291,7 @@
    "group": "texture",
    "groupName": "纹理与采样",
    "detail": "基础版",
-   "built": false
+   "built": true
   },
   {
    "no": "B099",
@@ -1301,7 +1301,7 @@
    "group": "texture",
    "groupName": "纹理与采样",
    "detail": "基础版",
-   "built": false
+   "built": true
   },
   {
    "no": "B100",
@@ -1311,17 +1311,17 @@
    "group": "texture",
    "groupName": "纹理与采样",
    "detail": "基础版",
-   "built": false
+   "built": true
   },
   {
    "no": "B101",
-   "cn": "精灵纹理Sampler",
+   "cn": "精灵纹理采样器",
    "en": "SpriteTextureSampler",
-   "path": "/Script/Engine.MaterialExpressionSpriteTextureSampler",
+   "path": "/Script/Paper2D.MaterialExpressionSpriteTextureSampler",
    "group": "texture",
    "groupName": "纹理与采样",
    "detail": "基础版",
-   "built": false
+   "built": true
   },
   {
    "no": "B102",
@@ -1331,17 +1331,17 @@
    "group": "texture",
    "groupName": "纹理与采样",
    "detail": "基础版",
-   "built": false
+   "built": true
   },
   {
    "no": "B103",
-   "cn": "纹理对象From集合",
+   "cn": "纹理对象来自集合",
    "en": "TextureObjectFromCollection",
    "path": "/Script/Engine.MaterialExpressionTextureObjectFromCollection",
    "group": "texture",
    "groupName": "纹理与采样",
    "detail": "基础版",
-   "built": false
+   "built": true
   },
   {
    "no": "B104",
@@ -1351,7 +1351,7 @@
    "group": "texture",
    "groupName": "纹理与采样",
    "detail": "基础版",
-   "built": false
+   "built": true
   },
   {
    "no": "B105",
@@ -1361,7 +1361,7 @@
    "group": "texture",
    "groupName": "纹理与采样",
    "detail": "基础版",
-   "built": false
+   "built": true
   },
   {
    "no": "B106",
@@ -1371,17 +1371,17 @@
    "group": "texture",
    "groupName": "纹理与采样",
    "detail": "基础版",
-   "built": false
+   "built": true
   },
   {
    "no": "B107",
    "cn": "纹理采样参数模糊",
    "en": "TextureSampleParameterBlur",
-   "path": "/Script/Engine.MaterialExpressionTextureSampleParameterBlur",
+   "path": "/Script/InterchangeImport.MaterialExpressionMaterialXTextureSampleParameterBlur",
    "group": "texture",
    "groupName": "纹理与采样",
    "detail": "基础版",
-   "built": false
+   "built": true
   },
   {
    "no": "B108",
@@ -1391,7 +1391,7 @@
    "group": "texture",
    "groupName": "纹理与采样",
    "detail": "基础版",
-   "built": false
+   "built": true
   },
   {
    "no": "B109",
@@ -1401,7 +1401,7 @@
    "group": "texture",
    "groupName": "纹理与采样",
    "detail": "基础版",
-   "built": false
+   "built": true
   },
   {
    "no": "B110",
@@ -1411,7 +1411,7 @@
    "group": "texture",
    "groupName": "纹理与采样",
    "detail": "基础版",
-   "built": false
+   "built": true
   },
   {
    "no": "B111",
@@ -1421,7 +1421,7 @@
    "group": "texture",
    "groupName": "纹理与采样",
    "detail": "基础版",
-   "built": false
+   "built": true
   },
   {
    "no": "B112",
@@ -1431,7 +1431,7 @@
    "group": "coord",
    "groupName": "坐标与空间",
    "detail": "基础版",
-   "built": false
+   "built": true
   },
   {
    "no": "B113",
@@ -1441,7 +1441,7 @@
    "group": "coord",
    "groupName": "坐标与空间",
    "detail": "基础版",
-   "built": false
+   "built": true
   },
   {
    "no": "B114",
@@ -1451,7 +1451,7 @@
    "group": "coord",
    "groupName": "坐标与空间",
    "detail": "基础版",
-   "built": false
+   "built": true
   },
   {
    "no": "B115",
@@ -1461,7 +1461,7 @@
    "group": "coord",
    "groupName": "坐标与空间",
    "detail": "基础版",
-   "built": false
+   "built": true
   },
   {
    "no": "B116",
@@ -1471,7 +1471,7 @@
    "group": "coord",
    "groupName": "坐标与空间",
    "detail": "基础版",
-   "built": false
+   "built": true
   },
   {
    "no": "B117",
@@ -1481,7 +1481,7 @@
    "group": "coord",
    "groupName": "坐标与空间",
    "detail": "基础版",
-   "built": false
+   "built": true
   },
   {
    "no": "B118",
@@ -1491,7 +1491,7 @@
    "group": "coord",
    "groupName": "坐标与空间",
    "detail": "基础版",
-   "built": false
+   "built": true
   },
   {
    "no": "B119",
@@ -1501,7 +1501,7 @@
    "group": "coord",
    "groupName": "坐标与空间",
    "detail": "基础版",
-   "built": false
+   "built": true
   },
   {
    "no": "B120",
@@ -1511,7 +1511,7 @@
    "group": "coord",
    "groupName": "坐标与空间",
    "detail": "基础版",
-   "built": false
+   "built": true
   },
   {
    "no": "B121",
@@ -1521,7 +1521,7 @@
    "group": "coord",
    "groupName": "坐标与空间",
    "detail": "基础版",
-   "built": false
+   "built": true
   },
   {
    "no": "B122",
@@ -1531,7 +1531,7 @@
    "group": "coord",
    "groupName": "坐标与空间",
    "detail": "基础版",
-   "built": false
+   "built": true
   },
   {
    "no": "B123",
@@ -1541,7 +1541,7 @@
    "group": "coord",
    "groupName": "坐标与空间",
    "detail": "基础版",
-   "built": false
+   "built": true
   },
   {
    "no": "B124",
@@ -1551,7 +1551,7 @@
    "group": "coord",
    "groupName": "坐标与空间",
    "detail": "基础版",
-   "built": false
+   "built": true
   },
   {
    "no": "B125",
@@ -1561,7 +1561,7 @@
    "group": "coord",
    "groupName": "坐标与空间",
    "detail": "基础版",
-   "built": false
+   "built": true
   },
   {
    "no": "B126",
@@ -1571,7 +1571,7 @@
    "group": "coord",
    "groupName": "坐标与空间",
    "detail": "基础版",
-   "built": false
+   "built": true
   },
   {
    "no": "B127",
@@ -1581,7 +1581,7 @@
    "group": "coord",
    "groupName": "坐标与空间",
    "detail": "基础版",
-   "built": false
+   "built": true
   },
   {
    "no": "B128",
@@ -1591,7 +1591,7 @@
    "group": "coord",
    "groupName": "坐标与空间",
    "detail": "基础版",
-   "built": false
+   "built": true
   },
   {
    "no": "B129",
@@ -1601,7 +1601,7 @@
    "group": "coord",
    "groupName": "坐标与空间",
    "detail": "基础版",
-   "built": false
+   "built": true
   },
   {
    "no": "B130",
@@ -1611,7 +1611,7 @@
    "group": "coord",
    "groupName": "坐标与空间",
    "detail": "基础版",
-   "built": false
+   "built": true
   },
   {
    "no": "B131",
@@ -1621,7 +1621,7 @@
    "group": "coord",
    "groupName": "坐标与空间",
    "detail": "基础版",
-   "built": false
+   "built": true
   },
   {
    "no": "B132",
@@ -1631,7 +1631,7 @@
    "group": "coord",
    "groupName": "坐标与空间",
    "detail": "基础版",
-   "built": false
+   "built": true
   },
   {
    "no": "B133",
@@ -1641,7 +1641,7 @@
    "group": "coord",
    "groupName": "坐标与空间",
    "detail": "基础版",
-   "built": false
+   "built": true
   },
   {
    "no": "B134",
@@ -1651,7 +1651,7 @@
    "group": "color",
    "groupName": "颜色处理",
    "detail": "基础版",
-   "built": false
+   "built": true
   },
   {
    "no": "B135",
@@ -1661,7 +1661,7 @@
    "group": "color",
    "groupName": "颜色处理",
    "detail": "基础版",
-   "built": false
+   "built": true
   },
   {
    "no": "B136",
@@ -1671,7 +1671,7 @@
    "group": "color",
    "groupName": "颜色处理",
    "detail": "基础版",
-   "built": false
+   "built": true
   },
   {
    "no": "B137",
@@ -1681,7 +1681,7 @@
    "group": "color",
    "groupName": "颜色处理",
    "detail": "基础版",
-   "built": false
+   "built": true
   },
   {
    "no": "B138",
@@ -1691,17 +1691,17 @@
    "group": "color",
    "groupName": "颜色处理",
    "detail": "基础版",
-   "built": false
+   "built": true
   },
   {
    "no": "B139",
    "cn": "亮度",
    "en": "Luminance",
-   "path": "/Script/Engine.MaterialExpressionLuminance",
+   "path": "/Script/InterchangeImport.MaterialExpressionMaterialXLuminance",
    "group": "color",
    "groupName": "颜色处理",
    "detail": "基础版",
-   "built": false
+   "built": true
   },
   {
    "no": "B140",
@@ -1711,7 +1711,7 @@
    "group": "color",
    "groupName": "颜色处理",
    "detail": "基础版",
-   "built": false
+   "built": true
   },
   {
    "no": "B141",
@@ -1721,17 +1721,17 @@
    "group": "color",
    "groupName": "颜色处理",
    "detail": "基础版",
-   "built": false
+   "built": true
   },
   {
    "no": "B142",
-   "cn": "D缓冲纹理",
+   "cn": "DBuffer纹理",
    "en": "DBufferTexture",
    "path": "/Script/Engine.MaterialExpressionDBufferTexture",
    "group": "scene",
    "groupName": "场景与深度",
    "detail": "基础版",
-   "built": false
+   "built": true
   },
   {
    "no": "B143",
@@ -1741,7 +1741,7 @@
    "group": "scene",
    "groupName": "场景与深度",
    "detail": "基础版",
-   "built": false
+   "built": true
   },
   {
    "no": "B144",
@@ -1751,7 +1751,7 @@
    "group": "scene",
    "groupName": "场景与深度",
    "detail": "基础版",
-   "built": false
+   "built": true
   },
   {
    "no": "B145",
@@ -1761,17 +1761,17 @@
    "group": "scene",
    "groupName": "场景与深度",
    "detail": "基础版",
-   "built": false
+   "built": true
   },
   {
    "no": "B146",
-   "cn": "距离Cull淡出",
+   "cn": "距离剔除淡出",
    "en": "DistanceCullFade",
    "path": "/Script/Engine.MaterialExpressionDistanceCullFade",
    "group": "scene",
    "groupName": "场景与深度",
    "detail": "基础版",
-   "built": false
+   "built": true
   },
   {
    "no": "B147",
@@ -1781,7 +1781,7 @@
    "group": "scene",
    "groupName": "场景与深度",
    "detail": "基础版",
-   "built": false
+   "built": true
   },
   {
    "no": "B148",
@@ -1791,7 +1791,7 @@
    "group": "scene",
    "groupName": "场景与深度",
    "detail": "基础版",
-   "built": false
+   "built": true
   },
   {
    "no": "B149",
@@ -1801,7 +1801,7 @@
    "group": "scene",
    "groupName": "场景与深度",
    "detail": "基础版",
-   "built": false
+   "built": true
   },
   {
    "no": "B150",
@@ -1811,7 +1811,7 @@
    "group": "scene",
    "groupName": "场景与深度",
    "detail": "基础版",
-   "built": false
+   "built": true
   },
   {
    "no": "B151",
@@ -1821,7 +1821,7 @@
    "group": "scene",
    "groupName": "场景与深度",
    "detail": "基础版",
-   "built": false
+   "built": true
   },
   {
    "no": "B152",
@@ -1831,7 +1831,7 @@
    "group": "scene",
    "groupName": "场景与深度",
    "detail": "基础版",
-   "built": false
+   "built": true
   },
   {
    "no": "B153",
@@ -1841,7 +1841,7 @@
    "group": "scene",
    "groupName": "场景与深度",
    "detail": "基础版",
-   "built": false
+   "built": true
   },
   {
    "no": "B154",
@@ -1851,7 +1851,7 @@
    "group": "scene",
    "groupName": "场景与深度",
    "detail": "基础版",
-   "built": false
+   "built": true
   },
   {
    "no": "B155",
@@ -1861,7 +1861,7 @@
    "group": "scene",
    "groupName": "场景与深度",
    "detail": "基础版",
-   "built": false
+   "built": true
   },
   {
    "no": "B156",
@@ -1871,17 +1871,17 @@
    "group": "scene",
    "groupName": "场景与深度",
    "detail": "基础版",
-   "built": false
+   "built": true
   },
   {
    "no": "B157",
    "cn": "滤色",
    "en": "Screen",
-   "path": "/Script/Engine.MaterialExpressionScreen",
+   "path": "/Script/InterchangeImport.MaterialExpressionMaterialXScreen",
    "group": "scene",
    "groupName": "场景与深度",
    "detail": "基础版",
-   "built": false
+   "built": true
   },
   {
    "no": "B158",
@@ -1891,7 +1891,7 @@
    "group": "scene",
    "groupName": "场景与深度",
    "detail": "基础版",
-   "built": false
+   "built": true
   },
   {
    "no": "B159",
@@ -1901,7 +1901,7 @@
    "group": "scene",
    "groupName": "场景与深度",
    "detail": "基础版",
-   "built": false
+   "built": true
   },
   {
    "no": "B160",
@@ -1911,7 +1911,7 @@
    "group": "light",
    "groupName": "光照与阴影",
    "detail": "基础版",
-   "built": false
+   "built": true
   },
   {
    "no": "B161",
@@ -1921,7 +1921,7 @@
    "group": "light",
    "groupName": "光照与阴影",
    "detail": "基础版",
-   "built": false
+   "built": true
   },
   {
    "no": "B162",
@@ -1931,7 +1931,7 @@
    "group": "light",
    "groupName": "光照与阴影",
    "detail": "基础版",
-   "built": false
+   "built": true
   },
   {
    "no": "B163",
@@ -1941,7 +1941,7 @@
    "group": "light",
    "groupName": "光照与阴影",
    "detail": "基础版",
-   "built": false
+   "built": true
   },
   {
    "no": "B164",
@@ -1951,17 +1951,17 @@
    "group": "light",
    "groupName": "光照与阴影",
    "detail": "基础版",
-   "built": false
+   "built": true
   },
   {
    "no": "B165",
-   "cn": "光照贴图UVs",
+   "cn": "光照贴图UV",
    "en": "LightmapUVs",
    "path": "/Script/Engine.MaterialExpressionLightmapUVs",
    "group": "light",
    "groupName": "光照与阴影",
    "detail": "基础版",
-   "built": false
+   "built": true
   },
   {
    "no": "B166",
@@ -1971,7 +1971,7 @@
    "group": "light",
    "groupName": "光照与阴影",
    "detail": "基础版",
-   "built": false
+   "built": true
   },
   {
    "no": "B167",
@@ -1981,7 +1981,7 @@
    "group": "light",
    "groupName": "光照与阴影",
    "detail": "基础版",
-   "built": false
+   "built": true
   },
   {
    "no": "B168",
@@ -1991,7 +1991,7 @@
    "group": "light",
    "groupName": "光照与阴影",
    "detail": "基础版",
-   "built": false
+   "built": true
   },
   {
    "no": "B169",
@@ -2001,7 +2001,7 @@
    "group": "light",
    "groupName": "光照与阴影",
    "detail": "基础版",
-   "built": false
+   "built": true
   },
   {
    "no": "B170",
@@ -2011,17 +2011,17 @@
    "group": "light",
    "groupName": "光照与阴影",
    "detail": "基础版",
-   "built": false
+   "built": true
   },
   {
    "no": "B171",
-   "cn": "云采样Attribute",
+   "cn": "云采样属性",
    "en": "CloudSampleAttribute",
    "path": "/Script/Engine.MaterialExpressionCloudSampleAttribute",
    "group": "sky",
    "groupName": "大气与体积",
    "detail": "基础版",
-   "built": false
+   "built": true
   },
   {
    "no": "B172",
@@ -2031,7 +2031,7 @@
    "group": "sky",
    "groupName": "大气与体积",
    "detail": "基础版",
-   "built": false
+   "built": true
   },
   {
    "no": "B173",
@@ -2041,7 +2041,7 @@
    "group": "sky",
    "groupName": "大气与体积",
    "detail": "基础版",
-   "built": false
+   "built": true
   },
   {
    "no": "B174",
@@ -2051,7 +2051,7 @@
    "group": "sky",
    "groupName": "大气与体积",
    "detail": "基础版",
-   "built": false
+   "built": true
   },
   {
    "no": "B175",
@@ -2061,7 +2061,7 @@
    "group": "sky",
    "groupName": "大气与体积",
    "detail": "基础版",
-   "built": false
+   "built": true
   },
   {
    "no": "B176",
@@ -2071,17 +2071,17 @@
    "group": "sky",
    "groupName": "大气与体积",
    "detail": "基础版",
-   "built": false
+   "built": true
   },
   {
    "no": "B177",
-   "cn": "天空大气光照照度On地面",
+   "cn": "天空大气光照照度在地面",
    "en": "SkyAtmosphereLightIlluminanceOnGround",
    "path": "/Script/Engine.MaterialExpressionSkyAtmosphereLightIlluminanceOnGround",
    "group": "sky",
    "groupName": "大气与体积",
    "detail": "基础版",
-   "built": false
+   "built": true
   },
   {
    "no": "B178",
@@ -2091,7 +2091,7 @@
    "group": "sky",
    "groupName": "大气与体积",
    "detail": "基础版",
-   "built": false
+   "built": true
   },
   {
    "no": "B179",
@@ -2101,7 +2101,7 @@
    "group": "sky",
    "groupName": "大气与体积",
    "detail": "基础版",
-   "built": false
+   "built": true
   },
   {
    "no": "B180",
@@ -2111,7 +2111,7 @@
    "group": "sky",
    "groupName": "大气与体积",
    "detail": "基础版",
-   "built": false
+   "built": true
   },
   {
    "no": "B181",
@@ -2121,7 +2121,7 @@
    "group": "sky",
    "groupName": "大气与体积",
    "detail": "基础版",
-   "built": false
+   "built": true
   },
   {
    "no": "B182",
@@ -2131,7 +2131,7 @@
    "group": "sky",
    "groupName": "大气与体积",
    "detail": "基础版",
-   "built": false
+   "built": true
   },
   {
    "no": "B183",
@@ -2141,27 +2141,27 @@
    "group": "sky",
    "groupName": "大气与体积",
    "detail": "基础版",
-   "built": false
+   "built": true
   },
   {
    "no": "B184",
-   "cn": "Volumetric高级材质输入",
+   "cn": "体积高级材质输入",
    "en": "VolumetricAdvancedMaterialInput",
    "path": "/Script/Engine.MaterialExpressionVolumetricAdvancedMaterialInput",
    "group": "sky",
    "groupName": "大气与体积",
    "detail": "基础版",
-   "built": false
+   "built": true
   },
   {
    "no": "B185",
-   "cn": "Volumetric云空空间跳过输入",
+   "cn": "体积云空空间跳过输入",
    "en": "VolumetricCloudEmptySpaceSkippingInput",
    "path": "/Script/Engine.MaterialExpressionVolumetricCloudEmptySpaceSkippingInput",
    "group": "sky",
    "groupName": "大气与体积",
    "detail": "基础版",
-   "built": false
+   "built": true
   },
   {
    "no": "B186",
@@ -2171,17 +2171,17 @@
    "group": "particle",
    "groupName": "粒子与特效",
    "detail": "基础版",
-   "built": false
+   "built": true
   },
   {
    "no": "B187",
-   "cn": "贴花Derivative",
+   "cn": "贴花导数",
    "en": "DecalDerivative",
    "path": "/Script/Engine.MaterialExpressionDecalDerivative",
    "group": "particle",
    "groupName": "粒子与特效",
    "detail": "基础版",
-   "built": false
+   "built": true
   },
   {
    "no": "B188",
@@ -2191,7 +2191,7 @@
    "group": "particle",
    "groupName": "粒子与特效",
    "detail": "基础版",
-   "built": false
+   "built": true
   },
   {
    "no": "B189",
@@ -2201,7 +2201,7 @@
    "group": "particle",
    "groupName": "粒子与特效",
    "detail": "基础版",
-   "built": false
+   "built": true
   },
   {
    "no": "B190",
@@ -2211,7 +2211,7 @@
    "group": "particle",
    "groupName": "粒子与特效",
    "detail": "基础版",
-   "built": false
+   "built": true
   },
   {
    "no": "B191",
@@ -2221,7 +2221,7 @@
    "group": "particle",
    "groupName": "粒子与特效",
    "detail": "基础版",
-   "built": false
+   "built": true
   },
   {
    "no": "B192",
@@ -2231,7 +2231,7 @@
    "group": "particle",
    "groupName": "粒子与特效",
    "detail": "基础版",
-   "built": false
+   "built": true
   },
   {
    "no": "B193",
@@ -2241,7 +2241,7 @@
    "group": "particle",
    "groupName": "粒子与特效",
    "detail": "基础版",
-   "built": false
+   "built": true
   },
   {
    "no": "B194",
@@ -2251,7 +2251,7 @@
    "group": "particle",
    "groupName": "粒子与特效",
    "detail": "基础版",
-   "built": false
+   "built": true
   },
   {
    "no": "B195",
@@ -2261,7 +2261,7 @@
    "group": "particle",
    "groupName": "粒子与特效",
    "detail": "基础版",
-   "built": false
+   "built": true
   },
   {
    "no": "B196",
@@ -2271,7 +2271,7 @@
    "group": "particle",
    "groupName": "粒子与特效",
    "detail": "基础版",
-   "built": false
+   "built": true
   },
   {
    "no": "B197",
@@ -2281,7 +2281,7 @@
    "group": "particle",
    "groupName": "粒子与特效",
    "detail": "基础版",
-   "built": false
+   "built": true
   },
   {
    "no": "B198",
@@ -2291,7 +2291,7 @@
    "group": "particle",
    "groupName": "粒子与特效",
    "detail": "基础版",
-   "built": false
+   "built": true
   },
   {
    "no": "B199",
@@ -2301,17 +2301,17 @@
    "group": "particle",
    "groupName": "粒子与特效",
    "detail": "基础版",
-   "built": false
+   "built": true
   },
   {
    "no": "B200",
-   "cn": "粒子Speed",
+   "cn": "粒子速度",
    "en": "ParticleSpeed",
    "path": "/Script/Engine.MaterialExpressionParticleSpeed",
    "group": "particle",
    "groupName": "粒子与特效",
    "detail": "基础版",
-   "built": false
+   "built": true
   },
   {
    "no": "B201",
@@ -2321,7 +2321,7 @@
    "group": "particle",
    "groupName": "粒子与特效",
    "detail": "基础版",
-   "built": false
+   "built": true
   },
   {
    "no": "B202",
@@ -2331,17 +2331,17 @@
    "group": "particle",
    "groupName": "粒子与特效",
    "detail": "基础版",
-   "built": false
+   "built": true
   },
   {
    "no": "B203",
-   "cn": "粒子子UVProperties",
+   "cn": "粒子子UV属性",
    "en": "ParticleSubUVProperties",
    "path": "/Script/Engine.MaterialExpressionParticleSubUVProperties",
    "group": "particle",
    "groupName": "粒子与特效",
    "detail": "基础版",
-   "built": false
+   "built": true
   },
   {
    "no": "B204",
@@ -2351,7 +2351,7 @@
    "group": "particle",
    "groupName": "粒子与特效",
    "detail": "基础版",
-   "built": false
+   "built": true
   },
   {
    "no": "B205",
@@ -2361,7 +2361,7 @@
    "group": "particle",
    "groupName": "粒子与特效",
    "detail": "基础版",
-   "built": false
+   "built": true
   },
   {
    "no": "B206",
@@ -2371,7 +2371,7 @@
    "group": "particle",
    "groupName": "粒子与特效",
    "detail": "基础版",
-   "built": false
+   "built": true
   },
   {
    "no": "B207",
@@ -2381,7 +2381,7 @@
    "group": "particle",
    "groupName": "粒子与特效",
    "detail": "基础版",
-   "built": false
+   "built": true
   },
   {
    "no": "B208",
@@ -2391,7 +2391,7 @@
    "group": "particle",
    "groupName": "粒子与特效",
    "detail": "基础版",
-   "built": false
+   "built": true
   },
   {
    "no": "B209",
@@ -2401,7 +2401,7 @@
    "group": "matattr",
    "groupName": "材质属性",
    "detail": "基础版",
-   "built": false
+   "built": true
   },
   {
    "no": "B210",
@@ -2411,7 +2411,7 @@
    "group": "matattr",
    "groupName": "材质属性",
    "detail": "基础版",
-   "built": false
+   "built": true
   },
   {
    "no": "B211",
@@ -2421,7 +2421,7 @@
    "group": "matattr",
    "groupName": "材质属性",
    "detail": "基础版",
-   "built": false
+   "built": true
   },
   {
    "no": "B212",
@@ -2431,17 +2431,17 @@
    "group": "matattr",
    "groupName": "材质属性",
    "detail": "基础版",
-   "built": false
+   "built": true
   },
   {
    "no": "B213",
-   "cn": "材质AttributeLayers",
+   "cn": "材质属性层",
    "en": "MaterialAttributeLayers",
    "path": "/Script/Engine.MaterialExpressionMaterialAttributeLayers",
    "group": "matattr",
    "groupName": "材质属性",
    "detail": "基础版",
-   "built": false
+   "built": true
   },
   {
    "no": "B214",
@@ -2451,7 +2451,7 @@
    "group": "matattr",
    "groupName": "材质属性",
    "detail": "基础版",
-   "built": false
+   "built": true
   },
   {
    "no": "B215",
@@ -2461,7 +2461,7 @@
    "group": "flow",
    "groupName": "流程控制",
    "detail": "基础版",
-   "built": false
+   "built": true
   },
   {
    "no": "B216",
@@ -2471,7 +2471,7 @@
    "group": "flow",
    "groupName": "流程控制",
    "detail": "基础版",
-   "built": false
+   "built": true
   },
   {
    "no": "B217",
@@ -2481,27 +2481,27 @@
    "group": "flow",
    "groupName": "流程控制",
    "detail": "基础版",
-   "built": false
+   "built": true
   },
   {
    "no": "B218",
-   "cn": "Is第一人称",
+   "cn": "是否为第一人称",
    "en": "IsFirstPerson",
    "path": "/Script/Engine.MaterialExpressionIsFirstPerson",
    "group": "flow",
    "groupName": "流程控制",
    "detail": "基础版",
-   "built": false
+   "built": true
   },
   {
    "no": "B219",
-   "cn": "Is正交",
+   "cn": "是否为正交",
    "en": "IsOrthographic",
    "path": "/Script/Engine.MaterialExpressionIsOrthographic",
    "group": "flow",
    "groupName": "流程控制",
    "detail": "基础版",
-   "built": false
+   "built": true
   },
   {
    "no": "B220",
@@ -2511,7 +2511,7 @@
    "group": "flow",
    "groupName": "流程控制",
    "detail": "基础版",
-   "built": false
+   "built": true
   },
   {
    "no": "B221",
@@ -2521,7 +2521,7 @@
    "group": "flow",
    "groupName": "流程控制",
    "detail": "基础版",
-   "built": false
+   "built": true
   },
   {
    "no": "B222",
@@ -2531,7 +2531,7 @@
    "group": "flow",
    "groupName": "流程控制",
    "detail": "基础版",
-   "built": false
+   "built": true
   },
   {
    "no": "B223",
@@ -2541,7 +2541,7 @@
    "group": "flow",
    "groupName": "流程控制",
    "detail": "基础版",
-   "built": false
+   "built": true
   },
   {
    "no": "B224",
@@ -2551,7 +2551,7 @@
    "group": "flow",
    "groupName": "流程控制",
    "detail": "基础版",
-   "built": false
+   "built": true
   },
   {
    "no": "B225",
@@ -2561,7 +2561,7 @@
    "group": "flow",
    "groupName": "流程控制",
    "detail": "基础版",
-   "built": false
+   "built": true
   },
   {
    "no": "B226",
@@ -2571,7 +2571,7 @@
    "group": "flow",
    "groupName": "流程控制",
    "detail": "基础版",
-   "built": false
+   "built": true
   },
   {
    "no": "B227",
@@ -2581,7 +2581,7 @@
    "group": "flow",
    "groupName": "流程控制",
    "detail": "基础版",
-   "built": false
+   "built": true
   },
   {
    "no": "B228",
@@ -2591,7 +2591,7 @@
    "group": "flow",
    "groupName": "流程控制",
    "detail": "基础版",
-   "built": false
+   "built": true
   },
   {
    "no": "B229",
@@ -2601,7 +2601,7 @@
    "group": "flow",
    "groupName": "流程控制",
    "detail": "基础版",
-   "built": false
+   "built": true
   },
   {
    "no": "B230",
@@ -2611,7 +2611,7 @@
    "group": "flow",
    "groupName": "流程控制",
    "detail": "基础版",
-   "built": false
+   "built": true
   },
   {
    "no": "B231",
@@ -2621,7 +2621,7 @@
    "group": "output",
    "groupName": "输出节点",
    "detail": "基础版",
-   "built": false
+   "built": true
   },
   {
    "no": "B232",
@@ -2631,7 +2631,7 @@
    "group": "output",
    "groupName": "输出节点",
    "detail": "基础版",
-   "built": false
+   "built": true
   },
   {
    "no": "B233",
@@ -2641,7 +2641,7 @@
    "group": "output",
    "groupName": "输出节点",
    "detail": "基础版",
-   "built": false
+   "built": true
   },
   {
    "no": "B234",
@@ -2651,7 +2651,7 @@
    "group": "output",
    "groupName": "输出节点",
    "detail": "基础版",
-   "built": false
+   "built": true
   },
   {
    "no": "B235",
@@ -2661,27 +2661,27 @@
    "group": "output",
    "groupName": "输出节点",
    "detail": "基础版",
-   "built": false
+   "built": true
   },
   {
    "no": "B236",
    "cn": "地形草地输出",
    "en": "LandscapeGrassOutput",
-   "path": "/Script/Engine.MaterialExpressionLandscapeGrassOutput",
+   "path": "/Script/Landscape.MaterialExpressionLandscapeGrassOutput",
    "group": "output",
    "groupName": "输出节点",
    "detail": "基础版",
-   "built": false
+   "built": true
   },
   {
    "no": "B237",
    "cn": "地形物理材质输出",
    "en": "LandscapePhysicalMaterialOutput",
-   "path": "/Script/Engine.MaterialExpressionLandscapePhysicalMaterialOutput",
+   "path": "/Script/Landscape.MaterialExpressionLandscapePhysicalMaterialOutput",
    "group": "output",
    "groupName": "输出节点",
    "detail": "基础版",
-   "built": false
+   "built": true
   },
   {
    "no": "B238",
@@ -2691,17 +2691,17 @@
    "group": "output",
    "groupName": "输出节点",
    "detail": "基础版",
-   "built": false
+   "built": true
   },
   {
    "no": "B239",
-   "cn": "运动向量世界偏移输出",
+   "cn": "运动矢量世界偏移输出",
    "en": "MotionVectorWorldOffsetOutput",
    "path": "/Script/Engine.MaterialExpressionMotionVectorWorldOffsetOutput",
    "group": "output",
    "groupName": "输出节点",
    "detail": "基础版",
-   "built": false
+   "built": true
   },
   {
    "no": "B240",
@@ -2711,7 +2711,7 @@
    "group": "output",
    "groupName": "输出节点",
    "detail": "基础版",
-   "built": false
+   "built": true
   },
   {
    "no": "B241",
@@ -2721,7 +2721,7 @@
    "group": "output",
    "groupName": "输出节点",
    "detail": "基础版",
-   "built": false
+   "built": true
   },
   {
    "no": "B242",
@@ -2731,17 +2731,17 @@
    "group": "output",
    "groupName": "输出节点",
    "detail": "基础版",
-   "built": false
+   "built": true
   },
   {
    "no": "B243",
-   "cn": "Subsurface介质材质输出",
+   "cn": "次表面介质材质输出",
    "en": "SubsurfaceMediumMaterialOutput",
    "path": "/Script/Engine.MaterialExpressionSubsurfaceMediumMaterialOutput",
    "group": "output",
    "groupName": "输出节点",
    "detail": "基础版",
-   "built": false
+   "built": true
   },
   {
    "no": "B244",
@@ -2751,7 +2751,7 @@
    "group": "output",
    "groupName": "输出节点",
    "detail": "基础版",
-   "built": false
+   "built": true
   },
   {
    "no": "B245",
@@ -2761,7 +2761,7 @@
    "group": "output",
    "groupName": "输出节点",
    "detail": "基础版",
-   "built": false
+   "built": true
   },
   {
    "no": "B246",
@@ -2771,227 +2771,227 @@
    "group": "output",
    "groupName": "输出节点",
    "detail": "基础版",
-   "built": false
+   "built": true
   },
   {
    "no": "B247",
-   "cn": "Volumetric高级材质输出",
+   "cn": "体积高级材质输出",
    "en": "VolumetricAdvancedMaterialOutput",
    "path": "/Script/Engine.MaterialExpressionVolumetricAdvancedMaterialOutput",
    "group": "output",
    "groupName": "输出节点",
    "detail": "基础版",
-   "built": false
+   "built": true
   },
   {
    "no": "B248",
-   "cn": "Volumetric云空空间跳过输出",
+   "cn": "体积云空空间跳过输出",
    "en": "VolumetricCloudEmptySpaceSkippingOutput",
    "path": "/Script/Engine.MaterialExpressionVolumetricCloudEmptySpaceSkippingOutput",
    "group": "output",
    "groupName": "输出节点",
    "detail": "基础版",
-   "built": false
+   "built": true
   },
   {
    "no": "B249",
    "cn": "Strata加法",
    "en": "StrataAdd",
-   "path": "/Script/Engine.MaterialExpressionStrataAdd",
+   "path": "/Script/Engine.MaterialExpressionSubstrateAdd",
    "group": "substrate",
    "groupName": "Substrate 分层着色",
    "detail": "基础版",
-   "built": false
+   "built": true
   },
   {
    "no": "B250",
    "cn": "Strata转换转贴花",
    "en": "StrataConvertToDecal",
-   "path": "/Script/Engine.MaterialExpressionStrataConvertToDecal",
+   "path": "/Script/Engine.MaterialExpressionSubstrateConvertToDecal",
    "group": "substrate",
    "groupName": "Substrate 分层着色",
    "detail": "基础版",
-   "built": false
+   "built": true
   },
   {
    "no": "B251",
    "cn": "Strata眼睛BSDF",
    "en": "StrataEyeBSDF",
-   "path": "/Script/Engine.MaterialExpressionStrataEyeBSDF",
+   "path": "/Script/Engine.MaterialExpressionSubstrateEyeBSDF",
    "group": "substrate",
    "groupName": "Substrate 分层着色",
    "detail": "基础版",
-   "built": false
+   "built": true
   },
   {
    "no": "B252",
    "cn": "Strata毛发BSDF",
    "en": "StrataHairBSDF",
-   "path": "/Script/Engine.MaterialExpressionStrataHairBSDF",
+   "path": "/Script/Engine.MaterialExpressionSubstrateHairBSDF",
    "group": "substrate",
    "groupName": "Substrate 分层着色",
    "detail": "基础版",
-   "built": false
+   "built": true
   },
   {
    "no": "B253",
    "cn": "Strata雾度转次级粗糙度",
    "en": "StrataHazinessToSecondaryRoughness",
-   "path": "/Script/Engine.MaterialExpressionStrataHazinessToSecondaryRoughness",
+   "path": "/Script/Engine.MaterialExpressionSubstrateHazinessToSecondaryRoughness",
    "group": "substrate",
    "groupName": "Substrate 分层着色",
    "detail": "基础版",
-   "built": false
+   "built": true
   },
   {
    "no": "B254",
    "cn": "Strata水平混合",
    "en": "StrataHorizontalMixing",
-   "path": "/Script/Engine.MaterialExpressionStrataHorizontalMixing",
+   "path": "/Script/Engine.MaterialExpressionSubstrateHorizontalMixing",
    "group": "substrate",
    "groupName": "Substrate 分层着色",
    "detail": "基础版",
-   "built": false
+   "built": true
   },
   {
    "no": "B255",
-   "cn": "Strata旧版Conversion",
+   "cn": "Strata旧版转换",
    "en": "StrataLegacyConversion",
-   "path": "/Script/Engine.MaterialExpressionStrataLegacyConversion",
+   "path": "/Script/Engine.MaterialExpressionSubstrateShadingModels",
    "group": "substrate",
    "groupName": "Substrate 分层着色",
    "detail": "基础版",
-   "built": false
+   "built": true
   },
   {
    "no": "B256",
    "cn": "Strata光照函数",
    "en": "StrataLightFunction",
-   "path": "/Script/Engine.MaterialExpressionStrataLightFunction",
+   "path": "/Script/Engine.MaterialExpressionSubstrateLightFunction",
    "group": "substrate",
    "groupName": "Substrate 分层着色",
    "detail": "基础版",
-   "built": false
+   "built": true
   },
   {
    "no": "B257",
    "cn": "Strata金属度转漫反射反照率F0",
    "en": "StrataMetalnessToDiffuseAlbedoF0",
-   "path": "/Script/Engine.MaterialExpressionStrataMetalnessToDiffuseAlbedoF0",
+   "path": "/Script/Engine.MaterialExpressionSubstrateMetalnessToDiffuseAlbedoF0",
    "group": "substrate",
    "groupName": "Substrate 分层着色",
    "detail": "基础版",
-   "built": false
+   "built": true
   },
   {
    "no": "B258",
-   "cn": "Strata后Process",
+   "cn": "Strata后处理",
    "en": "StrataPostProcess",
-   "path": "/Script/Engine.MaterialExpressionStrataPostProcess",
+   "path": "/Script/Engine.MaterialExpressionSubstratePostProcess",
    "group": "substrate",
    "groupName": "Substrate 分层着色",
    "detail": "基础版",
-   "built": false
+   "built": true
   },
   {
    "no": "B259",
    "cn": "Strata简单清漆层BSDF",
    "en": "StrataSimpleClearCoatBSDF",
-   "path": "/Script/Engine.MaterialExpressionStrataSimpleClearCoatBSDF",
+   "path": "/Script/Engine.MaterialExpressionSubstrateSimpleClearCoatBSDF",
    "group": "substrate",
    "groupName": "Substrate 分层着色",
    "detail": "基础版",
-   "built": false
+   "built": true
   },
   {
    "no": "B260",
    "cn": "Strata单层水BSDF",
    "en": "StrataSingleLayerWaterBSDF",
-   "path": "/Script/Engine.MaterialExpressionStrataSingleLayerWaterBSDF",
+   "path": "/Script/Engine.MaterialExpressionSubstrateSingleLayerWaterBSDF",
    "group": "substrate",
    "groupName": "Substrate 分层着色",
    "detail": "基础版",
-   "built": false
+   "built": true
   },
   {
    "no": "B261",
    "cn": "Strata平板BSDF",
    "en": "StrataSlabBSDF",
-   "path": "/Script/Engine.MaterialExpressionStrataSlabBSDF",
+   "path": "/Script/Engine.MaterialExpressionSubstrateSlabBSDF",
    "group": "substrate",
    "groupName": "Substrate 分层着色",
    "detail": "基础版",
-   "built": false
+   "built": true
   },
   {
    "no": "B262",
-   "cn": "Strata薄Film",
+   "cn": "Strata薄膜",
    "en": "StrataThinFilm",
-   "path": "/Script/Engine.MaterialExpressionStrataThinFilm",
+   "path": "/Script/Engine.MaterialExpressionSubstrateThinFilm",
    "group": "substrate",
    "groupName": "Substrate 分层着色",
    "detail": "基础版",
-   "built": false
+   "built": true
   },
   {
    "no": "B263",
    "cn": "Strata透射率转平均自由程",
    "en": "StrataTransmittanceToMFP",
-   "path": "/Script/Engine.MaterialExpressionStrataTransmittanceToMFP",
+   "path": "/Script/Engine.MaterialExpressionSubstrateTransmittanceToMFP",
    "group": "substrate",
    "groupName": "Substrate 分层着色",
    "detail": "基础版",
-   "built": false
+   "built": true
   },
   {
    "no": "B264",
    "cn": "StrataUI",
    "en": "StrataUI",
-   "path": "/Script/Engine.MaterialExpressionStrataUI",
+   "path": "/Script/Engine.MaterialExpressionSubstrateUI",
    "group": "substrate",
    "groupName": "Substrate 分层着色",
    "detail": "基础版",
-   "built": false
+   "built": true
   },
   {
    "no": "B265",
    "cn": "Strata无光照BSDF",
    "en": "StrataUnlitBSDF",
-   "path": "/Script/Engine.MaterialExpressionStrataUnlitBSDF",
+   "path": "/Script/Engine.MaterialExpressionSubstrateUnlitBSDF",
    "group": "substrate",
    "groupName": "Substrate 分层着色",
    "detail": "基础版",
-   "built": false
+   "built": true
   },
   {
    "no": "B266",
-   "cn": "Strata垂直Layering",
+   "cn": "Strata垂直分层",
    "en": "StrataVerticalLayering",
-   "path": "/Script/Engine.MaterialExpressionStrataVerticalLayering",
+   "path": "/Script/Engine.MaterialExpressionSubstrateVerticalLayering",
    "group": "substrate",
    "groupName": "Substrate 分层着色",
    "detail": "基础版",
-   "built": false
+   "built": true
   },
   {
    "no": "B267",
-   "cn": "StrataVolumetric雾云BSDF",
+   "cn": "Strata体积雾云BSDF",
    "en": "StrataVolumetricFogCloudBSDF",
-   "path": "/Script/Engine.MaterialExpressionStrataVolumetricFogCloudBSDF",
+   "path": "/Script/Engine.MaterialExpressionSubstrateVolumetricFogCloudBSDF",
    "group": "substrate",
    "groupName": "Substrate 分层着色",
    "detail": "基础版",
-   "built": false
+   "built": true
   },
   {
    "no": "B268",
    "cn": "Strata权重",
    "en": "StrataWeight",
-   "path": "/Script/Engine.MaterialExpressionStrataWeight",
+   "path": "/Script/Engine.MaterialExpressionSubstrateWeight",
    "group": "substrate",
    "groupName": "Substrate 分层着色",
    "detail": "基础版",
-   "built": false
+   "built": true
   },
   {
    "no": "B269",
@@ -3001,7 +3001,7 @@
    "group": "substrate",
    "groupName": "Substrate 分层着色",
    "detail": "基础版",
-   "built": false
+   "built": true
   },
   {
    "no": "B270",
@@ -3011,7 +3011,7 @@
    "group": "substrate",
    "groupName": "Substrate 分层着色",
    "detail": "基础版",
-   "built": false
+   "built": true
   },
   {
    "no": "B271",
@@ -3021,7 +3021,7 @@
    "group": "substrate",
    "groupName": "Substrate 分层着色",
    "detail": "基础版",
-   "built": false
+   "built": true
   },
   {
    "no": "B272",
@@ -3031,7 +3031,7 @@
    "group": "substrate",
    "groupName": "Substrate 分层着色",
    "detail": "基础版",
-   "built": false
+   "built": true
   },
   {
    "no": "B273",
@@ -3041,7 +3041,7 @@
    "group": "substrate",
    "groupName": "Substrate 分层着色",
    "detail": "基础版",
-   "built": false
+   "built": true
   },
   {
    "no": "B274",
@@ -3051,7 +3051,7 @@
    "group": "substrate",
    "groupName": "Substrate 分层着色",
    "detail": "基础版",
-   "built": false
+   "built": true
   },
   {
    "no": "B275",
@@ -3061,7 +3061,7 @@
    "group": "substrate",
    "groupName": "Substrate 分层着色",
    "detail": "基础版",
-   "built": false
+   "built": true
   },
   {
    "no": "B276",
@@ -3071,7 +3071,7 @@
    "group": "substrate",
    "groupName": "Substrate 分层着色",
    "detail": "基础版",
-   "built": false
+   "built": true
   },
   {
    "no": "B277",
@@ -3081,17 +3081,17 @@
    "group": "substrate",
    "groupName": "Substrate 分层着色",
    "detail": "基础版",
-   "built": false
+   "built": true
   },
   {
    "no": "B278",
-   "cn": "Substrate后Process",
+   "cn": "Substrate后处理",
    "en": "SubstratePostProcess",
    "path": "/Script/Engine.MaterialExpressionSubstratePostProcess",
    "group": "substrate",
    "groupName": "Substrate 分层着色",
    "detail": "基础版",
-   "built": false
+   "built": true
   },
   {
    "no": "B279",
@@ -3101,7 +3101,7 @@
    "group": "substrate",
    "groupName": "Substrate 分层着色",
    "detail": "基础版",
-   "built": false
+   "built": true
   },
   {
    "no": "B280",
@@ -3111,7 +3111,7 @@
    "group": "substrate",
    "groupName": "Substrate 分层着色",
    "detail": "基础版",
-   "built": false
+   "built": true
   },
   {
    "no": "B281",
@@ -3121,7 +3121,7 @@
    "group": "substrate",
    "groupName": "Substrate 分层着色",
    "detail": "基础版",
-   "built": false
+   "built": true
   },
   {
    "no": "B282",
@@ -3131,7 +3131,7 @@
    "group": "substrate",
    "groupName": "Substrate 分层着色",
    "detail": "基础版",
-   "built": false
+   "built": true
   },
   {
    "no": "B283",
@@ -3141,17 +3141,17 @@
    "group": "substrate",
    "groupName": "Substrate 分层着色",
    "detail": "基础版",
-   "built": false
+   "built": true
   },
   {
    "no": "B284",
-   "cn": "Substrate薄Film",
+   "cn": "Substrate薄膜",
    "en": "SubstrateThinFilm",
    "path": "/Script/Engine.MaterialExpressionSubstrateThinFilm",
    "group": "substrate",
    "groupName": "Substrate 分层着色",
    "detail": "基础版",
-   "built": false
+   "built": true
   },
   {
    "no": "B285",
@@ -3161,7 +3161,7 @@
    "group": "substrate",
    "groupName": "Substrate 分层着色",
    "detail": "基础版",
-   "built": false
+   "built": true
   },
   {
    "no": "B286",
@@ -3171,7 +3171,7 @@
    "group": "substrate",
    "groupName": "Substrate 分层着色",
    "detail": "基础版",
-   "built": false
+   "built": true
   },
   {
    "no": "B287",
@@ -3181,7 +3181,7 @@
    "group": "substrate",
    "groupName": "Substrate 分层着色",
    "detail": "基础版",
-   "built": false
+   "built": true
   },
   {
    "no": "B288",
@@ -3191,27 +3191,27 @@
    "group": "substrate",
    "groupName": "Substrate 分层着色",
    "detail": "基础版",
-   "built": false
+   "built": true
   },
   {
    "no": "B289",
-   "cn": "Substrate垂直Layering",
+   "cn": "Substrate垂直分层",
    "en": "SubstrateVerticalLayering",
    "path": "/Script/Engine.MaterialExpressionSubstrateVerticalLayering",
    "group": "substrate",
    "groupName": "Substrate 分层着色",
    "detail": "基础版",
-   "built": false
+   "built": true
   },
   {
    "no": "B290",
-   "cn": "SubstrateVolumetric雾云BSDF",
+   "cn": "Substrate体积雾云BSDF",
    "en": "SubstrateVolumetricFogCloudBSDF",
    "path": "/Script/Engine.MaterialExpressionSubstrateVolumetricFogCloudBSDF",
    "group": "substrate",
    "groupName": "Substrate 分层着色",
    "detail": "基础版",
-   "built": false
+   "built": true
   },
   {
    "no": "B291",
@@ -3221,427 +3221,427 @@
    "group": "substrate",
    "groupName": "Substrate 分层着色",
    "detail": "基础版",
-   "built": false
+   "built": true
   },
   {
    "no": "B292",
-   "cn": "材质X拼接3向量",
+   "cn": "MaterialX拼接3向量",
    "en": "MaterialXAppend3Vector",
-   "path": "/Script/Engine.MaterialExpressionMaterialXAppend3Vector",
+   "path": "/Script/InterchangeImport.MaterialExpressionMaterialXAppend3Vector",
    "group": "materialx",
    "groupName": "MaterialX 节点",
    "detail": "基础版",
-   "built": false
+   "built": true
   },
   {
    "no": "B293",
-   "cn": "材质X拼接4向量",
+   "cn": "MaterialX拼接4向量",
    "en": "MaterialXAppend4Vector",
-   "path": "/Script/Engine.MaterialExpressionMaterialXAppend4Vector",
+   "path": "/Script/InterchangeImport.MaterialExpressionMaterialXAppend4Vector",
    "group": "materialx",
    "groupName": "MaterialX 节点",
    "detail": "基础版",
-   "built": false
+   "built": true
   },
   {
    "no": "B294",
-   "cn": "材质X灼烧",
+   "cn": "MaterialX灼烧",
    "en": "MaterialXBurn",
-   "path": "/Script/Engine.MaterialExpressionMaterialXBurn",
+   "path": "/Script/InterchangeImport.MaterialExpressionMaterialXBurn",
    "group": "materialx",
    "groupName": "MaterialX 节点",
    "detail": "基础版",
-   "built": false
+   "built": true
   },
   {
    "no": "B295",
-   "cn": "材质X对比度",
+   "cn": "MaterialX对比度",
    "en": "MaterialXContrast",
-   "path": "/Script/Engine.MaterialExpressionMaterialXContrast",
+   "path": "/Script/InterchangeImport.MaterialExpressionMaterialXContrast",
    "group": "materialx",
    "groupName": "MaterialX 节点",
    "detail": "基础版",
-   "built": false
+   "built": true
   },
   {
    "no": "B296",
-   "cn": "材质X差值",
+   "cn": "MaterialX差值",
    "en": "MaterialXDifference",
-   "path": "/Script/Engine.MaterialExpressionMaterialXDifference",
+   "path": "/Script/InterchangeImport.MaterialExpressionMaterialXDifference",
    "group": "materialx",
    "groupName": "MaterialX 节点",
    "detail": "基础版",
-   "built": false
+   "built": true
   },
   {
    "no": "B297",
-   "cn": "材质X分离覆盖",
+   "cn": "MaterialX分离覆盖",
    "en": "MaterialXDisjointOver",
-   "path": "/Script/Engine.MaterialExpressionMaterialXDisjointOver",
+   "path": "/Script/InterchangeImport.MaterialExpressionMaterialXDisjointOver",
    "group": "materialx",
    "groupName": "MaterialX 节点",
    "detail": "基础版",
-   "built": false
+   "built": true
   },
   {
    "no": "B298",
-   "cn": "材质X减淡",
+   "cn": "MaterialX减淡",
    "en": "MaterialXDodge",
-   "path": "/Script/Engine.MaterialExpressionMaterialXDodge",
+   "path": "/Script/InterchangeImport.MaterialExpressionMaterialXDodge",
    "group": "materialx",
    "groupName": "MaterialX 节点",
    "detail": "基础版",
-   "built": false
+   "built": true
   },
   {
    "no": "B299",
-   "cn": "材质X指数",
+   "cn": "MaterialX指数",
    "en": "MaterialXExponential",
-   "path": "/Script/Engine.MaterialExpressionMaterialXExponential",
+   "path": "/Script/Engine.MaterialExpressionExponential",
    "group": "materialx",
    "groupName": "MaterialX 节点",
    "detail": "基础版",
-   "built": false
+   "built": true
   },
   {
    "no": "B300",
-   "cn": "材质XFractal",
+   "cn": "MaterialX分形",
    "en": "MaterialXFractal",
-   "path": "/Script/Engine.MaterialExpressionMaterialXFractal",
+   "path": "/Script/InterchangeImport.MaterialExpressionMaterialXFractal",
    "group": "materialx",
    "groupName": "MaterialX 节点",
    "detail": "基础版",
-   "built": false
+   "built": true
   },
   {
    "no": "B301",
-   "cn": "材质XFractal3D",
+   "cn": "MaterialX分形3D",
    "en": "MaterialXFractal3D",
-   "path": "/Script/Engine.MaterialExpressionMaterialXFractal3D",
+   "path": "/Script/InterchangeImport.MaterialExpressionMaterialXFractal",
    "group": "materialx",
    "groupName": "MaterialX 节点",
    "detail": "基础版",
-   "built": false
+   "built": true
   },
   {
    "no": "B302",
-   "cn": "材质XHSV转RGB",
+   "cn": "MaterialXHSV转RGB",
    "en": "MaterialXHsvToRgb",
-   "path": "/Script/Engine.MaterialExpressionMaterialXHsvToRgb",
+   "path": "/Script/Engine.MaterialExpressionHsvToRgb",
    "group": "materialx",
    "groupName": "MaterialX 节点",
    "detail": "基础版",
-   "built": false
+   "built": true
   },
   {
    "no": "B303",
-   "cn": "材质X长度",
+   "cn": "MaterialX长度",
    "en": "MaterialXLength",
-   "path": "/Script/Engine.MaterialExpressionMaterialXLength",
+   "path": "/Script/Engine.MaterialExpressionLength",
    "group": "materialx",
    "groupName": "MaterialX 节点",
    "detail": "基础版",
-   "built": false
+   "built": true
   },
   {
    "no": "B304",
-   "cn": "材质X对数",
+   "cn": "MaterialX对数",
    "en": "MaterialXLogarithm",
-   "path": "/Script/Engine.MaterialExpressionMaterialXLogarithm",
+   "path": "/Script/Engine.MaterialExpressionLogarithm",
    "group": "materialx",
    "groupName": "MaterialX 节点",
    "detail": "基础版",
-   "built": false
+   "built": true
   },
   {
    "no": "B305",
-   "cn": "材质X亮度",
+   "cn": "MaterialX亮度",
    "en": "MaterialXLuminance",
-   "path": "/Script/Engine.MaterialExpressionMaterialXLuminance",
+   "path": "/Script/InterchangeImport.MaterialExpressionMaterialXLuminance",
    "group": "materialx",
    "groupName": "MaterialX 节点",
    "detail": "基础版",
-   "built": false
+   "built": true
   },
   {
    "no": "B306",
-   "cn": "材质X掩码",
+   "cn": "MaterialX掩码",
    "en": "MaterialXMask",
-   "path": "/Script/Engine.MaterialExpressionMaterialXMask",
+   "path": "/Script/InterchangeImport.MaterialExpressionMaterialXMask",
    "group": "materialx",
    "groupName": "MaterialX 节点",
    "detail": "基础版",
-   "built": false
+   "built": true
   },
   {
    "no": "B307",
-   "cn": "材质X遮片",
+   "cn": "MaterialX遮片",
    "en": "MaterialXMatte",
-   "path": "/Script/Engine.MaterialExpressionMaterialXMatte",
+   "path": "/Script/InterchangeImport.MaterialExpressionMaterialXMatte",
    "group": "materialx",
    "groupName": "MaterialX 节点",
    "detail": "基础版",
-   "built": false
+   "built": true
   },
   {
    "no": "B308",
-   "cn": "材质X减",
+   "cn": "MaterialX减",
    "en": "MaterialXMinus",
-   "path": "/Script/Engine.MaterialExpressionMaterialXMinus",
+   "path": "/Script/InterchangeImport.MaterialExpressionMaterialXMinus",
    "group": "materialx",
    "groupName": "MaterialX 节点",
    "detail": "基础版",
-   "built": false
+   "built": true
   },
   {
    "no": "B309",
-   "cn": "材质XMod",
+   "cn": "MaterialXMod",
    "en": "MaterialXMod",
-   "path": "/Script/Engine.MaterialExpressionMaterialXMod",
+   "path": "/Script/InterchangeImport.MaterialExpressionMaterialXMod",
    "group": "materialx",
    "groupName": "MaterialX 节点",
    "detail": "基础版",
-   "built": false
+   "built": true
   },
   {
    "no": "B310",
-   "cn": "材质X覆盖",
+   "cn": "MaterialX覆盖",
    "en": "MaterialXOver",
-   "path": "/Script/Engine.MaterialExpressionMaterialXOver",
+   "path": "/Script/InterchangeImport.MaterialExpressionMaterialXOver",
    "group": "materialx",
    "groupName": "MaterialX 节点",
    "detail": "基础版",
-   "built": false
+   "built": true
   },
   {
    "no": "B311",
-   "cn": "材质X叠加",
+   "cn": "MaterialX叠加",
    "en": "MaterialXOverlay",
-   "path": "/Script/Engine.MaterialExpressionMaterialXOverlay",
+   "path": "/Script/InterchangeImport.MaterialExpressionMaterialXOverlay",
    "group": "materialx",
    "groupName": "MaterialX 节点",
    "detail": "基础版",
-   "built": false
+   "built": true
   },
   {
    "no": "B312",
-   "cn": "材质X放置2D",
+   "cn": "MaterialX放置2D",
    "en": "MaterialXPlace2D",
-   "path": "/Script/Engine.MaterialExpressionMaterialXPlace2D",
+   "path": "/Script/InterchangeImport.MaterialExpressionMaterialXPlace2D",
    "group": "materialx",
    "groupName": "MaterialX 节点",
    "detail": "基础版",
-   "built": false
+   "built": true
   },
   {
    "no": "B313",
-   "cn": "材质X加亮",
+   "cn": "MaterialX加亮",
    "en": "MaterialXPlus",
-   "path": "/Script/Engine.MaterialExpressionMaterialXPlus",
+   "path": "/Script/InterchangeImport.MaterialExpressionMaterialXPlus",
    "group": "materialx",
    "groupName": "MaterialX 节点",
    "detail": "基础版",
-   "built": false
+   "built": true
   },
   {
    "no": "B314",
-   "cn": "材质X预乘",
+   "cn": "MaterialX预乘",
    "en": "MaterialXPremult",
-   "path": "/Script/Engine.MaterialExpressionMaterialXPremult",
+   "path": "/Script/InterchangeImport.MaterialExpressionMaterialXPremult",
    "group": "materialx",
    "groupName": "MaterialX 节点",
    "detail": "基础版",
-   "built": false
+   "built": true
   },
   {
    "no": "B315",
-   "cn": "材质X渐变4",
+   "cn": "MaterialX渐变4",
    "en": "MaterialXRamp4",
-   "path": "/Script/Engine.MaterialExpressionMaterialXRamp4",
+   "path": "/Script/InterchangeImport.MaterialExpressionMaterialXRamp4",
    "group": "materialx",
    "groupName": "MaterialX 节点",
    "detail": "基础版",
-   "built": false
+   "built": true
   },
   {
    "no": "B316",
-   "cn": "材质X渐变左右",
+   "cn": "MaterialX渐变左右",
    "en": "MaterialXRampLeftRight",
-   "path": "/Script/Engine.MaterialExpressionMaterialXRampLeftRight",
+   "path": "/Script/InterchangeImport.MaterialExpressionMaterialXRampLeftRight",
    "group": "materialx",
    "groupName": "MaterialX 节点",
    "detail": "基础版",
-   "built": false
+   "built": true
   },
   {
    "no": "B317",
-   "cn": "材质X渐变上下",
+   "cn": "MaterialX渐变上下",
    "en": "MaterialXRampTopBottom",
-   "path": "/Script/Engine.MaterialExpressionMaterialXRampTopBottom",
+   "path": "/Script/InterchangeImport.MaterialExpressionMaterialXRampTopBottom",
    "group": "materialx",
    "groupName": "MaterialX 节点",
    "detail": "基础版",
-   "built": false
+   "built": true
   },
   {
    "no": "B318",
-   "cn": "材质X范围",
+   "cn": "MaterialX范围",
    "en": "MaterialXRange",
-   "path": "/Script/Engine.MaterialExpressionMaterialXRange",
+   "path": "/Script/InterchangeImport.MaterialExpressionMaterialXRange",
    "group": "materialx",
    "groupName": "MaterialX 节点",
    "detail": "基础版",
-   "built": false
+   "built": true
   },
   {
    "no": "B319",
-   "cn": "材质X重映射",
+   "cn": "MaterialX重映射",
    "en": "MaterialXRemap",
-   "path": "/Script/Engine.MaterialExpressionMaterialXRemap",
+   "path": "/Script/InterchangeImport.MaterialExpressionMaterialXRemap",
    "group": "materialx",
    "groupName": "MaterialX 节点",
    "detail": "基础版",
-   "built": false
+   "built": true
   },
   {
    "no": "B320",
-   "cn": "材质XRGB转HSV",
+   "cn": "MaterialXRGB转HSV",
    "en": "MaterialXRgbToHsv",
-   "path": "/Script/Engine.MaterialExpressionMaterialXRgbToHsv",
+   "path": "/Script/Engine.MaterialExpressionRgbToHsv",
    "group": "materialx",
    "groupName": "MaterialX 节点",
    "detail": "基础版",
-   "built": false
+   "built": true
   },
   {
    "no": "B321",
-   "cn": "材质X旋转2D",
+   "cn": "MaterialX旋转2D",
    "en": "MaterialXRotate2D",
-   "path": "/Script/Engine.MaterialExpressionMaterialXRotate2D",
+   "path": "/Script/InterchangeImport.MaterialExpressionMaterialXRotate2D",
    "group": "materialx",
    "groupName": "MaterialX 节点",
    "detail": "基础版",
-   "built": false
+   "built": true
   },
   {
    "no": "B322",
-   "cn": "材质X滤色",
+   "cn": "MaterialX滤色",
    "en": "MaterialXScreen",
-   "path": "/Script/Engine.MaterialExpressionMaterialXScreen",
+   "path": "/Script/InterchangeImport.MaterialExpressionMaterialXScreen",
    "group": "materialx",
    "groupName": "MaterialX 节点",
    "detail": "基础版",
-   "built": false
+   "built": true
   },
   {
    "no": "B323",
-   "cn": "材质X拆分左右",
+   "cn": "MaterialX拆分左右",
    "en": "MaterialXSplitLeftRight",
-   "path": "/Script/Engine.MaterialExpressionMaterialXSplitLeftRight",
+   "path": "/Script/InterchangeImport.MaterialExpressionMaterialXSplitLeftRight",
    "group": "materialx",
    "groupName": "MaterialX 节点",
    "detail": "基础版",
-   "built": false
+   "built": true
   },
   {
    "no": "B324",
-   "cn": "材质X拆分上下",
+   "cn": "MaterialX拆分上下",
    "en": "MaterialXSplitTopBottom",
-   "path": "/Script/Engine.MaterialExpressionMaterialXSplitTopBottom",
+   "path": "/Script/InterchangeImport.MaterialExpressionMaterialXSplitTopBottom",
    "group": "materialx",
    "groupName": "MaterialX 节点",
    "detail": "基础版",
-   "built": false
+   "built": true
   },
   {
    "no": "B325",
-   "cn": "材质X通道重排",
+   "cn": "MaterialX通道重排",
    "en": "MaterialXSwizzle",
-   "path": "/Script/Engine.MaterialExpressionMaterialXSwizzle",
+   "path": "/Script/InterchangeImport.MaterialExpressionMaterialXSwizzle",
    "group": "materialx",
    "groupName": "MaterialX 节点",
    "detail": "基础版",
-   "built": false
+   "built": true
   },
   {
    "no": "B326",
-   "cn": "材质X纹理采样参数模糊",
+   "cn": "MaterialX纹理采样参数模糊",
    "en": "MaterialXTextureSampleParameterBlur",
-   "path": "/Script/Engine.MaterialExpressionMaterialXTextureSampleParameterBlur",
+   "path": "/Script/InterchangeImport.MaterialExpressionMaterialXTextureSampleParameterBlur",
    "group": "materialx",
    "groupName": "MaterialX 节点",
    "detail": "基础版",
-   "built": false
+   "built": true
   },
   {
    "no": "B327",
-   "cn": "材质X去预乘",
+   "cn": "MaterialX去预乘",
    "en": "MaterialXUnpremult",
-   "path": "/Script/Engine.MaterialExpressionMaterialXUnpremult",
+   "path": "/Script/InterchangeImport.MaterialExpressionMaterialXUnpremult",
    "group": "materialx",
    "groupName": "MaterialX 节点",
    "detail": "基础版",
-   "built": false
+   "built": true
   },
   {
    "no": "B328",
    "cn": "地形层混合",
    "en": "LandscapeLayerBlend",
-   "path": "/Script/Engine.MaterialExpressionLandscapeLayerBlend",
+   "path": "/Script/Landscape.MaterialExpressionLandscapeLayerBlend",
    "group": "landscape",
    "groupName": "地形与植被",
    "detail": "基础版",
-   "built": false
+   "built": true
   },
   {
    "no": "B329",
-   "cn": "地形层Coords",
+   "cn": "地形层坐标",
    "en": "LandscapeLayerCoords",
-   "path": "/Script/Engine.MaterialExpressionLandscapeLayerCoords",
+   "path": "/Script/Landscape.MaterialExpressionLandscapeLayerCoords",
    "group": "landscape",
    "groupName": "地形与植被",
    "detail": "基础版",
-   "built": false
+   "built": true
   },
   {
    "no": "B330",
    "cn": "地形层采样",
    "en": "LandscapeLayerSample",
-   "path": "/Script/Engine.MaterialExpressionLandscapeLayerSample",
+   "path": "/Script/Landscape.MaterialExpressionLandscapeLayerSample",
    "group": "landscape",
    "groupName": "地形与植被",
    "detail": "基础版",
-   "built": false
+   "built": true
   },
   {
    "no": "B331",
    "cn": "地形层开关",
    "en": "LandscapeLayerSwitch",
-   "path": "/Script/Engine.MaterialExpressionLandscapeLayerSwitch",
+   "path": "/Script/Landscape.MaterialExpressionLandscapeLayerSwitch",
    "group": "landscape",
    "groupName": "地形与植被",
    "detail": "基础版",
-   "built": false
+   "built": true
   },
   {
    "no": "B332",
    "cn": "地形层权重",
    "en": "LandscapeLayerWeight",
-   "path": "/Script/Engine.MaterialExpressionLandscapeLayerWeight",
+   "path": "/Script/Landscape.MaterialExpressionLandscapeLayerWeight",
    "group": "landscape",
    "groupName": "地形与植被",
    "detail": "基础版",
-   "built": false
+   "built": true
   },
   {
    "no": "B333",
    "cn": "地形可见性掩码",
    "en": "LandscapeVisibilityMask",
-   "path": "/Script/Engine.MaterialExpressionLandscapeVisibilityMask",
+   "path": "/Script/Landscape.MaterialExpressionLandscapeVisibilityMask",
    "group": "landscape",
    "groupName": "地形与植被",
    "detail": "基础版",
-   "built": false
+   "built": true
   },
   {
    "no": "B334",
@@ -3651,47 +3651,47 @@
    "group": "landscape",
    "groupName": "地形与植被",
    "detail": "基础版",
-   "built": false
+   "built": true
   },
   {
    "no": "B335",
-   "cn": "地形层Coords",
+   "cn": "地形层坐标",
    "en": "TerrainLayerCoords",
-   "path": "/Script/Engine.MaterialExpressionTerrainLayerCoords",
+   "path": "/Script/Landscape.MaterialExpressionLandscapeLayerCoords",
    "group": "landscape",
    "groupName": "地形与植被",
    "detail": "基础版",
-   "built": false
+   "built": true
   },
   {
    "no": "B336",
    "cn": "地形层开关",
    "en": "TerrainLayerSwitch",
-   "path": "/Script/Engine.MaterialExpressionTerrainLayerSwitch",
+   "path": "/Script/Landscape.MaterialExpressionLandscapeLayerSwitch",
    "group": "landscape",
    "groupName": "地形与植被",
    "detail": "基础版",
-   "built": false
+   "built": true
   },
   {
    "no": "B337",
    "cn": "地形层权重",
    "en": "TerrainLayerWeight",
-   "path": "/Script/Engine.MaterialExpressionTerrainLayerWeight",
+   "path": "/Script/Landscape.MaterialExpressionLandscapeLayerWeight",
    "group": "landscape",
    "groupName": "地形与植被",
    "detail": "基础版",
-   "built": false
+   "built": true
   },
   {
    "no": "B338",
-   "cn": "网格绘制纹理坐标Index",
+   "cn": "网格绘制纹理坐标索引",
    "en": "MeshPaintTextureCoordinateIndex",
    "path": "/Script/Engine.MaterialExpressionMeshPaintTextureCoordinateIndex",
    "group": "virtualtex",
    "groupName": "虚拟纹理",
    "detail": "基础版",
-   "built": false
+   "built": true
   },
   {
    "no": "B339",
@@ -3701,7 +3701,7 @@
    "group": "virtualtex",
    "groupName": "虚拟纹理",
    "detail": "基础版",
-   "built": false
+   "built": true
   },
   {
    "no": "B340",
@@ -3711,7 +3711,7 @@
    "group": "virtualtex",
    "groupName": "虚拟纹理",
    "detail": "基础版",
-   "built": false
+   "built": true
   },
   {
    "no": "B341",
@@ -3721,7 +3721,7 @@
    "group": "virtualtex",
    "groupName": "虚拟纹理",
    "detail": "基础版",
-   "built": false
+   "built": true
   },
   {
    "no": "B342",
@@ -3731,7 +3731,7 @@
    "group": "virtualtex",
    "groupName": "虚拟纹理",
    "detail": "基础版",
-   "built": false
+   "built": true
   },
   {
    "no": "B343",
@@ -3741,7 +3741,7 @@
    "group": "virtualtex",
    "groupName": "虚拟纹理",
    "detail": "基础版",
-   "built": false
+   "built": true
   },
   {
    "no": "B344",
@@ -3751,7 +3751,7 @@
    "group": "virtualtex",
    "groupName": "虚拟纹理",
    "detail": "基础版",
-   "built": false
+   "built": true
   },
   {
    "no": "B345",
@@ -3761,7 +3761,7 @@
    "group": "virtualtex",
    "groupName": "虚拟纹理",
    "detail": "基础版",
-   "built": false
+   "built": true
   },
   {
    "no": "B346",
@@ -3771,7 +3771,7 @@
    "group": "virtualtex",
    "groupName": "虚拟纹理",
    "detail": "基础版",
-   "built": false
+   "built": true
   },
   {
    "no": "B347",
@@ -3781,7 +3781,7 @@
    "group": "virtualtex",
    "groupName": "虚拟纹理",
    "detail": "基础版",
-   "built": false
+   "built": true
   },
   {
    "no": "B348",
@@ -3791,7 +3791,7 @@
    "group": "physics",
    "groupName": "物理场与神经",
    "detail": "基础版",
-   "built": false
+   "built": true
   },
   {
    "no": "B349",
@@ -3801,7 +3801,7 @@
    "group": "physics",
    "groupName": "物理场与神经",
    "detail": "基础版",
-   "built": false
+   "built": true
   },
   {
    "no": "B350",
@@ -3811,7 +3811,7 @@
    "group": "physics",
    "groupName": "物理场与神经",
    "detail": "基础版",
-   "built": false
+   "built": true
   },
   {
    "no": "B351",
@@ -3821,37 +3821,37 @@
    "group": "physics",
    "groupName": "物理场与神经",
    "detail": "基础版",
-   "built": false
+   "built": true
   },
   {
    "no": "B352",
-   "cn": "采样物理整数场",
+   "cn": "物理场采样整数场",
    "en": "SamplePhysicsIntegerField",
    "path": "/Script/Engine.MaterialExpressionSamplePhysicsIntegerField",
    "group": "physics",
    "groupName": "物理场与神经",
    "detail": "基础版",
-   "built": false
+   "built": true
   },
   {
    "no": "B353",
-   "cn": "采样物理标量场",
+   "cn": "物理场采样标量场",
    "en": "SamplePhysicsScalarField",
    "path": "/Script/Engine.MaterialExpressionSamplePhysicsScalarField",
    "group": "physics",
    "groupName": "物理场与神经",
    "detail": "基础版",
-   "built": false
+   "built": true
   },
   {
    "no": "B354",
-   "cn": "采样物理向量场",
+   "cn": "物理场采样向量场",
    "en": "SamplePhysicsVectorField",
    "path": "/Script/Engine.MaterialExpressionSamplePhysicsVectorField",
    "group": "physics",
    "groupName": "物理场与神经",
    "detail": "基础版",
-   "built": false
+   "built": true
   },
   {
    "no": "B355",
@@ -3861,7 +3861,7 @@
    "group": "util",
    "groupName": "工具与组织",
    "detail": "基础版",
-   "built": false
+   "built": true
   },
   {
    "no": "B356",
@@ -3871,7 +3871,7 @@
    "group": "util",
    "groupName": "工具与组织",
    "detail": "基础版",
-   "built": false
+   "built": true
   },
   {
    "no": "B357",
@@ -3881,7 +3881,7 @@
    "group": "util",
    "groupName": "工具与组织",
    "detail": "基础版",
-   "built": false
+   "built": true
   },
   {
    "no": "B358",
@@ -3891,7 +3891,7 @@
    "group": "util",
    "groupName": "工具与组织",
    "detail": "基础版",
-   "built": false
+   "built": true
   },
   {
    "no": "B359",
@@ -3901,7 +3901,7 @@
    "group": "util",
    "groupName": "工具与组织",
    "detail": "基础版",
-   "built": false
+   "built": true
   },
   {
    "no": "B360",
@@ -3911,7 +3911,7 @@
    "group": "util",
    "groupName": "工具与组织",
    "detail": "基础版",
-   "built": false
+   "built": true
   },
   {
    "no": "B361",
@@ -3921,7 +3921,7 @@
    "group": "util",
    "groupName": "工具与组织",
    "detail": "基础版",
-   "built": false
+   "built": true
   },
   {
    "no": "B362",

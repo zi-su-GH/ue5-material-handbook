@@ -4,6 +4,30 @@
 
 ---
 
+## v0.2 · 2026-12-08 · B 系列全量生成
+
+**规模**
+
+- B001–B362 全部生成，全库 392 篇。A 系列 30 篇手写不变。
+- B 篇内容 = 实读引脚表 + 类路径 + 父类 + 分组 + 元数据；用途解释与坑标注待补。
+
+**数据源扩展**
+
+- 引脚采集改用 `MaterialEditingLibrary.get_material_expression_input_names` / `..._output_names`：需要节点实例，脚本建临时材质把 362 个类一次实例化，几秒跑完。
+- 新增 `_tools/data/b_series_pins.json`（362 类的引脚与路径）与 `_tools/data/aliases.json`（54 别名 + 1 抽象）。
+
+**发现并记录的三个事实**
+
+1. **54 个重定向别名。** 建完节点比对 `node.get_class().get_name()` 与目标类名，54 个不一致：`Strata*`→`Substrate*` 20 个、裸名→`MaterialX*` 25 个、`MaterialX*`→核心 6 个、`TerrainLayer*`→`LandscapeLayer*` 3 个。`GenericConstant` 是唯一抽象类。因此 392 个条目实际只有 337 个独立节点。
+2. **68 个类不在 Engine 模块。** MaterialX 节点全在 `/Script/InterchangeImport.`，此前按 `PATH_PREFIX` 拼接路径的做法是错的，已改为一律用实读路径。
+3. **分组统计被别名污染。** `composite` 组 20 条里 19 条是别名，只有 `Blend` 独立；`substrate` 组 43 条里 20 条是 Strata 别名。
+
+**工具链**
+
+- 新增 `_tools/gen_b_docs.py`：从 pins + aliases + 索引生成 B 篇，两遍写（正文、页脚），自动插入别名/抽象提示。
+- `gen_pages.py` 的 `cn_of` 改为整词优先 + 贪心最长匹配，修掉「材质X」「薄Film」「后Process」这类拆坏的译名；术语表补 40 余条。
+- 改名 82 篇（译名修正导致），同步更新 119 个文件里的链接。
+
 ## v0.1 · 2026-12-08 · 初步建立
 
 **工程骨架**

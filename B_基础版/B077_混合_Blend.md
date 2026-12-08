@@ -1,4 +1,4 @@
-# B077 · 色块 Blend
+# B077 · 混合 Blend
 
 > 路径 `/Script/Engine.MaterialExpressionBlend` · 分组 混合与合成 · 输出 1 个，类型跟随输入
 > 一句话：按 Alpha 把 B 叠在 A 上，混合模式可选（叠加、滤色、正片叠底等）。

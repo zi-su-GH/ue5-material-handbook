@@ -1,0 +1,4387 @@
+{
+"Constant": {
+"group": "const",
+"path": "/Script/Engine.MaterialExpressionConstant",
+"parent": "MaterialExpression",
+"in": [],
+"out": [
+""
+]
+},
+"Constant2Vector": {
+"group": "const",
+"path": "/Script/Engine.MaterialExpressionConstant2Vector",
+"parent": "MaterialExpression",
+"in": [],
+"out": [
+"",
+"R",
+"G"
+]
+},
+"Constant4Vector": {
+"group": "const",
+"path": "/Script/Engine.MaterialExpressionConstant4Vector",
+"parent": "MaterialExpression",
+"in": [],
+"out": [
+"RGBA",
+"R",
+"G",
+"B",
+"A",
+"RGB"
+]
+},
+"ConstantBiasScale": {
+"group": "const",
+"path": "/Script/Engine.MaterialExpressionConstantBiasScale",
+"parent": "MaterialExpression",
+"in": [
+"None"
+],
+"out": [
+""
+]
+},
+"ConstantDouble": {
+"group": "const",
+"path": "/Script/Engine.MaterialExpressionConstantDouble",
+"parent": "MaterialExpressionGenericConstant",
+"in": [],
+"out": [
+""
+]
+},
+"DataDrivenShaderPlatformInfoSwitch": {
+"group": "const",
+"path": "/Script/Engine.MaterialExpressionDataDrivenShaderPlatformInfoSwitch",
+"parent": "MaterialExpression",
+"in": [
+"None",
+"!()"
+],
+"out": [
+""
+]
+},
+"GenericConstant": {
+"group": "const",
+"path": "/Script/Engine.MaterialExpressionGenericConstant",
+"parent": "MaterialExpression",
+"in": [],
+"out": [
+""
+]
+},
+"ShadingModel": {
+"group": "const",
+"path": "/Script/Engine.MaterialExpressionShadingModel",
+"parent": "MaterialExpression",
+"in": [],
+"out": [
+""
+]
+},
+"StaticBool": {
+"group": "const",
+"path": "/Script/Engine.MaterialExpressionStaticBool",
+"parent": "MaterialExpression",
+"in": [],
+"out": [
+""
+]
+},
+"ChannelMaskParameter": {
+"group": "param",
+"path": "/Script/Engine.MaterialExpressionChannelMaskParameter",
+"parent": "MaterialExpressionVectorParameter",
+"in": [
+"None"
+],
+"out": [
+"R"
+]
+},
+"CollectionParameter": {
+"group": "param",
+"path": "/Script/Engine.MaterialExpressionCollectionParameter",
+"parent": "MaterialExpression",
+"in": [],
+"out": [
+""
+]
+},
+"CollectionTransform": {
+"group": "param",
+"path": "/Script/Engine.MaterialExpressionCollectionTransform",
+"parent": "MaterialExpression",
+"in": [
+"None"
+],
+"out": [
+""
+]
+},
+"CurveAtlasRowParameter": {
+"group": "param",
+"path": "/Script/Engine.MaterialExpressionCurveAtlasRowParameter",
+"parent": "MaterialExpressionScalarParameter",
+"in": [
+"CurveTime"
+],
+"out": [
+"",
+"R",
+"G",
+"B",
+"A"
+]
+},
+"DoubleVectorParameter": {
+"group": "param",
+"path": "/Script/Engine.MaterialExpressionDoubleVectorParameter",
+"parent": "MaterialExpressionParameter",
+"in": [],
+"out": [
+"XYZ",
+"X",
+"Y",
+"Z",
+"W"
+]
+},
+"DynamicParameter": {
+"group": "param",
+"path": "/Script/Engine.MaterialExpressionDynamicParameter",
+"parent": "MaterialExpression",
+"in": [],
+"out": [
+"Param1",
+"Param2",
+"Param3",
+"Param4",
+"RGB",
+"RGBA"
+]
+},
+"FontSampleParameter": {
+"group": "param",
+"path": "/Script/Engine.MaterialExpressionFontSampleParameter",
+"parent": "MaterialExpressionFontSample",
+"in": [],
+"out": [
+"",
+"R",
+"G",
+"B",
+"A"
+]
+},
+"StaticBoolParameter": {
+"group": "param",
+"path": "/Script/Engine.MaterialExpressionStaticBoolParameter",
+"parent": "MaterialExpressionParameter",
+"in": [],
+"out": [
+""
+]
+},
+"StaticComponentMaskParameter": {
+"group": "param",
+"path": "/Script/Engine.MaterialExpressionStaticComponentMaskParameter",
+"parent": "MaterialExpressionParameter",
+"in": [
+"None"
+],
+"out": [
+""
+]
+},
+"StaticSwitchParameter": {
+"group": "param",
+"path": "/Script/Engine.MaterialExpressionStaticSwitchParameter",
+"parent": "MaterialExpressionStaticBoolParameter",
+"in": [
+"True",
+"False"
+],
+"out": [
+""
+]
+},
+"Abs": {
+"group": "math",
+"path": "/Script/Engine.MaterialExpressionAbs",
+"parent": "MaterialExpression",
+"in": [
+"None"
+],
+"out": [
+""
+]
+},
+"Ceil": {
+"group": "math",
+"path": "/Script/Engine.MaterialExpressionCeil",
+"parent": "MaterialExpression",
+"in": [
+"None"
+],
+"out": [
+""
+]
+},
+"CrossProduct": {
+"group": "math",
+"path": "/Script/Engine.MaterialExpressionCrossProduct",
+"parent": "MaterialExpression",
+"in": [
+"A",
+"B"
+],
+"out": [
+""
+]
+},
+"DDX": {
+"group": "math",
+"path": "/Script/Engine.MaterialExpressionDDX",
+"parent": "MaterialExpression",
+"in": [
+"Value"
+],
+"out": [
+""
+]
+},
+"DDY": {
+"group": "math",
+"path": "/Script/Engine.MaterialExpressionDDY",
+"parent": "MaterialExpression",
+"in": [
+"Value"
+],
+"out": [
+""
+]
+},
+"DeltaTime": {
+"group": "math",
+"path": "/Script/Engine.MaterialExpressionDeltaTime",
+"parent": "MaterialExpressionExternalCodeBase",
+"in": [],
+"out": [
+""
+]
+},
+"DeriveNormalZ": {
+"group": "math",
+"path": "/Script/Engine.MaterialExpressionDeriveNormalZ",
+"parent": "MaterialExpression",
+"in": [
+"InXY"
+],
+"out": [
+""
+]
+},
+"Divide": {
+"group": "math",
+"path": "/Script/Engine.MaterialExpressionDivide",
+"parent": "MaterialExpression",
+"in": [
+"A",
+"B"
+],
+"out": [
+""
+]
+},
+"Exponential": {
+"group": "math",
+"path": "/Script/Engine.MaterialExpressionExponential",
+"parent": "MaterialExpression",
+"in": [
+"None"
+],
+"out": [
+""
+]
+},
+"Exponential2": {
+"group": "math",
+"path": "/Script/Engine.MaterialExpressionExponential2",
+"parent": "MaterialExpression",
+"in": [
+"None"
+],
+"out": [
+""
+]
+},
+"FloatToUInt": {
+"group": "math",
+"path": "/Script/Engine.MaterialExpressionFloatToUInt",
+"parent": "MaterialExpression",
+"in": [
+"None"
+],
+"out": [
+""
+]
+},
+"Floor": {
+"group": "math",
+"path": "/Script/Engine.MaterialExpressionFloor",
+"parent": "MaterialExpression",
+"in": [
+"None"
+],
+"out": [
+""
+]
+},
+"Fmod": {
+"group": "math",
+"path": "/Script/Engine.MaterialExpressionFmod",
+"parent": "MaterialExpression",
+"in": [
+"A",
+"B"
+],
+"out": [
+""
+]
+},
+"Frac": {
+"group": "math",
+"path": "/Script/Engine.MaterialExpressionFrac",
+"parent": "MaterialExpression",
+"in": [
+"None"
+],
+"out": [
+""
+]
+},
+"InverseLinearInterpolate": {
+"group": "math",
+"path": "/Script/Engine.MaterialExpressionInverseLinearInterpolate",
+"parent": "MaterialExpression",
+"in": [
+"A",
+"B",
+"Value"
+],
+"out": [
+""
+]
+},
+"Length": {
+"group": "math",
+"path": "/Script/Engine.MaterialExpressionLength",
+"parent": "MaterialExpression",
+"in": [
+"None"
+],
+"out": [
+""
+]
+},
+"Logarithm": {
+"group": "math",
+"path": "/Script/Engine.MaterialExpressionLogarithm",
+"parent": "MaterialExpression",
+"in": [
+"None"
+],
+"out": [
+""
+]
+},
+"Logarithm10": {
+"group": "math",
+"path": "/Script/Engine.MaterialExpressionLogarithm10",
+"parent": "MaterialExpression",
+"in": [
+"X"
+],
+"out": [
+""
+]
+},
+"Logarithm2": {
+"group": "math",
+"path": "/Script/Engine.MaterialExpressionLogarithm2",
+"parent": "MaterialExpression",
+"in": [
+"X"
+],
+"out": [
+""
+]
+},
+"Max": {
+"group": "math",
+"path": "/Script/Engine.MaterialExpressionMax",
+"parent": "MaterialExpression",
+"in": [
+"A",
+"B"
+],
+"out": [
+""
+]
+},
+"Min": {
+"group": "math",
+"path": "/Script/Engine.MaterialExpressionMin",
+"parent": "MaterialExpression",
+"in": [
+"A",
+"B"
+],
+"out": [
+""
+]
+},
+"Modulo": {
+"group": "math",
+"path": "/Script/Engine.MaterialExpressionModulo",
+"parent": "MaterialExpression",
+"in": [
+"A",
+"B"
+],
+"out": [
+""
+]
+},
+"Normalize": {
+"group": "math",
+"path": "/Script/Engine.MaterialExpressionNormalize",
+"parent": "MaterialExpression",
+"in": [
+"VectorInput"
+],
+"out": [
+""
+]
+},
+"Remap": {
+"group": "math",
+"path": "/Script/InterchangeImport.MaterialExpressionMaterialXRemap",
+"parent": "MaterialExpressionMaterialXRemap",
+"in": [
+"None",
+"InputLow",
+"InputHigh",
+"TargetLow",
+"TargetHigh"
+],
+"out": [
+""
+]
+},
+"Round": {
+"group": "math",
+"path": "/Script/Engine.MaterialExpressionRound",
+"parent": "MaterialExpression",
+"in": [
+"None"
+],
+"out": [
+""
+]
+},
+"Saturate": {
+"group": "math",
+"path": "/Script/Engine.MaterialExpressionSaturate",
+"parent": "MaterialExpression",
+"in": [
+"None"
+],
+"out": [
+""
+]
+},
+"Sign": {
+"group": "math",
+"path": "/Script/Engine.MaterialExpressionSign",
+"parent": "MaterialExpression",
+"in": [
+"None"
+],
+"out": [
+""
+]
+},
+"SmoothStep": {
+"group": "math",
+"path": "/Script/Engine.MaterialExpressionSmoothStep",
+"parent": "MaterialExpression",
+"in": [
+"Min",
+"Max",
+"Value"
+],
+"out": [
+""
+]
+},
+"SphereMask": {
+"group": "math",
+"path": "/Script/Engine.MaterialExpressionSphereMask",
+"parent": "MaterialExpression",
+"in": [
+"A",
+"B",
+"Radius",
+"Hardness"
+],
+"out": [
+""
+]
+},
+"SphericalParticleOpacity": {
+"group": "math",
+"path": "/Script/Engine.MaterialExpressionSphericalParticleOpacity",
+"parent": "MaterialExpressionExternalCodeBase",
+"in": [
+"Density"
+],
+"out": [
+""
+]
+},
+"SquareRoot": {
+"group": "math",
+"path": "/Script/Engine.MaterialExpressionSquareRoot",
+"parent": "MaterialExpression",
+"in": [
+"None"
+],
+"out": [
+""
+]
+},
+"Step": {
+"group": "math",
+"path": "/Script/Engine.MaterialExpressionStep",
+"parent": "MaterialExpression",
+"in": [
+"Y",
+"X"
+],
+"out": [
+""
+]
+},
+"Subtract": {
+"group": "math",
+"path": "/Script/Engine.MaterialExpressionSubtract",
+"parent": "MaterialExpression",
+"in": [
+"A",
+"B"
+],
+"out": [
+""
+]
+},
+"Truncate": {
+"group": "math",
+"path": "/Script/Engine.MaterialExpressionTruncate",
+"parent": "MaterialExpression",
+"in": [
+"None"
+],
+"out": [
+""
+]
+},
+"TruncateLWC": {
+"group": "math",
+"path": "/Script/Engine.MaterialExpressionTruncateLWC",
+"parent": "MaterialExpression",
+"in": [
+"None"
+],
+"out": [
+""
+]
+},
+"UIntToFloat": {
+"group": "math",
+"path": "/Script/Engine.MaterialExpressionUIntToFloat",
+"parent": "MaterialExpression",
+"in": [
+"None"
+],
+"out": [
+""
+]
+},
+"Arccosine": {
+"group": "trig",
+"path": "/Script/Engine.MaterialExpressionArccosine",
+"parent": "MaterialExpression",
+"in": [
+"None"
+],
+"out": [
+""
+]
+},
+"ArccosineFast": {
+"group": "trig",
+"path": "/Script/Engine.MaterialExpressionArccosineFast",
+"parent": "MaterialExpression",
+"in": [
+"None"
+],
+"out": [
+""
+]
+},
+"Arcsine": {
+"group": "trig",
+"path": "/Script/Engine.MaterialExpressionArcsine",
+"parent": "MaterialExpression",
+"in": [
+"None"
+],
+"out": [
+""
+]
+},
+"ArcsineFast": {
+"group": "trig",
+"path": "/Script/Engine.MaterialExpressionArcsineFast",
+"parent": "MaterialExpression",
+"in": [
+"None"
+],
+"out": [
+""
+]
+},
+"Arctangent": {
+"group": "trig",
+"path": "/Script/Engine.MaterialExpressionArctangent",
+"parent": "MaterialExpression",
+"in": [
+"None"
+],
+"out": [
+""
+]
+},
+"Arctangent2": {
+"group": "trig",
+"path": "/Script/Engine.MaterialExpressionArctangent2",
+"parent": "MaterialExpression",
+"in": [
+"Y",
+"X"
+],
+"out": [
+""
+]
+},
+"Arctangent2Fast": {
+"group": "trig",
+"path": "/Script/Engine.MaterialExpressionArctangent2Fast",
+"parent": "MaterialExpression",
+"in": [
+"Y",
+"X"
+],
+"out": [
+""
+]
+},
+"ArctangentFast": {
+"group": "trig",
+"path": "/Script/Engine.MaterialExpressionArctangentFast",
+"parent": "MaterialExpression",
+"in": [
+"None"
+],
+"out": [
+""
+]
+},
+"Cosine": {
+"group": "trig",
+"path": "/Script/Engine.MaterialExpressionCosine",
+"parent": "MaterialExpression",
+"in": [
+"None"
+],
+"out": [
+""
+]
+},
+"ScalarBlueNoise": {
+"group": "trig",
+"path": "/Script/Engine.MaterialExpressionScalarBlueNoise",
+"parent": "MaterialExpressionExternalCodeBase",
+"in": [],
+"out": [
+""
+]
+},
+"Sine": {
+"group": "trig",
+"path": "/Script/Engine.MaterialExpressionSine",
+"parent": "MaterialExpression",
+"in": [
+"None"
+],
+"out": [
+""
+]
+},
+"Sobol": {
+"group": "trig",
+"path": "/Script/Engine.MaterialExpressionSobol",
+"parent": "MaterialExpression",
+"in": [
+"Cell",
+"Index",
+"Seed"
+],
+"out": [
+""
+]
+},
+"Tangent": {
+"group": "trig",
+"path": "/Script/Engine.MaterialExpressionTangent",
+"parent": "MaterialExpression",
+"in": [
+"None"
+],
+"out": [
+""
+]
+},
+"TemporalSobol": {
+"group": "trig",
+"path": "/Script/Engine.MaterialExpressionTemporalSobol",
+"parent": "MaterialExpression",
+"in": [
+"Index",
+"Seed"
+],
+"out": [
+""
+]
+},
+"VectorNoise": {
+"group": "trig",
+"path": "/Script/Engine.MaterialExpressionVectorNoise",
+"parent": "MaterialExpression",
+"in": [
+"World Position"
+],
+"out": [
+""
+]
+},
+"Append3Vector": {
+"group": "vector",
+"path": "/Script/InterchangeImport.MaterialExpressionMaterialXAppend3Vector",
+"parent": "MaterialExpressionMaterialXAppend3Vector",
+"in": [
+"A",
+"B",
+"C"
+],
+"out": [
+""
+]
+},
+"Append4Vector": {
+"group": "vector",
+"path": "/Script/InterchangeImport.MaterialExpressionMaterialXAppend4Vector",
+"parent": "MaterialExpressionMaterialXAppend4Vector",
+"in": [
+"A",
+"B",
+"C",
+"D"
+],
+"out": [
+""
+]
+},
+"RotateAboutAxis": {
+"group": "vector",
+"path": "/Script/Engine.MaterialExpressionRotateAboutAxis",
+"parent": "MaterialExpression",
+"in": [
+"NormalizedRotationAxis",
+"RotationAngle",
+"PivotPoint",
+"Position"
+],
+"out": [
+""
+]
+},
+"Rotator": {
+"group": "vector",
+"path": "/Script/Engine.MaterialExpressionRotator",
+"parent": "MaterialExpression",
+"in": [
+"Coordinate",
+"Time"
+],
+"out": [
+""
+]
+},
+"Transform": {
+"group": "vector",
+"path": "/Script/Engine.MaterialExpressionTransform",
+"parent": "MaterialExpression",
+"in": [
+"None"
+],
+"out": [
+""
+]
+},
+"TransformPosition": {
+"group": "vector",
+"path": "/Script/Engine.MaterialExpressionTransformPosition",
+"parent": "MaterialExpression",
+"in": [
+"None"
+],
+"out": [
+""
+]
+},
+"Blend": {
+"group": "composite",
+"path": "/Script/Engine.MaterialExpressionBlend",
+"parent": "MaterialExpression",
+"in": [
+"A",
+"B",
+"Alpha"
+],
+"out": [
+""
+]
+},
+"Burn": {
+"group": "composite",
+"path": "/Script/InterchangeImport.MaterialExpressionMaterialXBurn",
+"parent": "MaterialExpressionMaterialXBurn",
+"in": [
+"A",
+"B",
+"Alpha"
+],
+"out": [
+""
+]
+},
+"Difference": {
+"group": "composite",
+"path": "/Script/InterchangeImport.MaterialExpressionMaterialXDifference",
+"parent": "MaterialExpressionMaterialXDifference",
+"in": [
+"A",
+"B",
+"Alpha"
+],
+"out": [
+""
+]
+},
+"DisjointOver": {
+"group": "composite",
+"path": "/Script/InterchangeImport.MaterialExpressionMaterialXDisjointOver",
+"parent": "MaterialExpressionMaterialXDisjointOver",
+"in": [
+"A",
+"B",
+"Alpha"
+],
+"out": [
+""
+]
+},
+"Dodge": {
+"group": "composite",
+"path": "/Script/InterchangeImport.MaterialExpressionMaterialXDodge",
+"parent": "MaterialExpressionMaterialXDodge",
+"in": [
+"A",
+"B",
+"Alpha"
+],
+"out": [
+""
+]
+},
+"Mask": {
+"group": "composite",
+"path": "/Script/InterchangeImport.MaterialExpressionMaterialXMask",
+"parent": "MaterialExpressionMaterialXMask",
+"in": [
+"A",
+"B",
+"Alpha"
+],
+"out": [
+""
+]
+},
+"Matte": {
+"group": "composite",
+"path": "/Script/InterchangeImport.MaterialExpressionMaterialXMatte",
+"parent": "MaterialExpressionMaterialXMatte",
+"in": [
+"A",
+"B",
+"Alpha"
+],
+"out": [
+""
+]
+},
+"Minus": {
+"group": "composite",
+"path": "/Script/InterchangeImport.MaterialExpressionMaterialXMinus",
+"parent": "MaterialExpressionMaterialXMinus",
+"in": [
+"A",
+"B",
+"Alpha"
+],
+"out": [
+""
+]
+},
+"Over": {
+"group": "composite",
+"path": "/Script/InterchangeImport.MaterialExpressionMaterialXOver",
+"parent": "MaterialExpressionMaterialXOver",
+"in": [
+"A",
+"B",
+"Alpha"
+],
+"out": [
+""
+]
+},
+"Overlay": {
+"group": "composite",
+"path": "/Script/InterchangeImport.MaterialExpressionMaterialXOverlay",
+"parent": "MaterialExpressionMaterialXOverlay",
+"in": [
+"A",
+"B",
+"Alpha"
+],
+"out": [
+""
+]
+},
+"Place2D": {
+"group": "composite",
+"path": "/Script/InterchangeImport.MaterialExpressionMaterialXPlace2D",
+"parent": "MaterialExpressionMaterialXPlace2D",
+"in": [
+"UVs",
+"Pivot",
+"Scale",
+"Offset",
+"RotationAngle"
+],
+"out": [
+""
+]
+},
+"Plus": {
+"group": "composite",
+"path": "/Script/InterchangeImport.MaterialExpressionMaterialXPlus",
+"parent": "MaterialExpressionMaterialXPlus",
+"in": [
+"A",
+"B",
+"Alpha"
+],
+"out": [
+""
+]
+},
+"Premult": {
+"group": "composite",
+"path": "/Script/InterchangeImport.MaterialExpressionMaterialXPremult",
+"parent": "MaterialExpressionMaterialXPremult",
+"in": [
+"None"
+],
+"out": [
+""
+]
+},
+"Ramp4": {
+"group": "composite",
+"path": "/Script/InterchangeImport.MaterialExpressionMaterialXRamp4",
+"parent": "MaterialExpressionMaterialXRamp4",
+"in": [
+"UVs",
+"A",
+"B",
+"C",
+"D"
+],
+"out": [
+""
+]
+},
+"RampLeftRight": {
+"group": "composite",
+"path": "/Script/InterchangeImport.MaterialExpressionMaterialXRampLeftRight",
+"parent": "MaterialExpressionMaterialXRampLeftRight",
+"in": [
+"UVs",
+"A",
+"B"
+],
+"out": [
+""
+]
+},
+"RampTopBottom": {
+"group": "composite",
+"path": "/Script/InterchangeImport.MaterialExpressionMaterialXRampTopBottom",
+"parent": "MaterialExpressionMaterialXRampTopBottom",
+"in": [
+"UVs",
+"A",
+"B"
+],
+"out": [
+""
+]
+},
+"Rotate2D": {
+"group": "composite",
+"path": "/Script/InterchangeImport.MaterialExpressionMaterialXRotate2D",
+"parent": "MaterialExpressionMaterialXRotate2D",
+"in": [
+"None",
+"RotationAngle"
+],
+"out": [
+""
+]
+},
+"SplitLeftRight": {
+"group": "composite",
+"path": "/Script/InterchangeImport.MaterialExpressionMaterialXSplitLeftRight",
+"parent": "MaterialExpressionMaterialXSplitLeftRight",
+"in": [
+"UVs",
+"A",
+"B",
+"Center"
+],
+"out": [
+""
+]
+},
+"SplitTopBottom": {
+"group": "composite",
+"path": "/Script/InterchangeImport.MaterialExpressionMaterialXSplitTopBottom",
+"parent": "MaterialExpressionMaterialXSplitTopBottom",
+"in": [
+"UVs",
+"A",
+"B",
+"Center"
+],
+"out": [
+""
+]
+},
+"Unpremult": {
+"group": "composite",
+"path": "/Script/InterchangeImport.MaterialExpressionMaterialXUnpremult",
+"parent": "MaterialExpressionMaterialXUnpremult",
+"in": [
+"None"
+],
+"out": [
+""
+]
+},
+"AntialiasedTextureMask": {
+"group": "texture",
+"path": "/Script/Engine.MaterialExpressionAntialiasedTextureMask",
+"parent": "MaterialExpressionTextureSampleParameter2D",
+"in": [
+"UVs",
+"Apply View MipBias"
+],
+"out": [
+"R"
+]
+},
+"BumpOffset": {
+"group": "texture",
+"path": "/Script/Engine.MaterialExpressionBumpOffset",
+"parent": "MaterialExpression",
+"in": [
+"Coordinate",
+"Height",
+"HeightRatioInput"
+],
+"out": [
+""
+]
+},
+"FontSample": {
+"group": "texture",
+"path": "/Script/Engine.MaterialExpressionFontSample",
+"parent": "MaterialExpression",
+"in": [],
+"out": [
+"",
+"R",
+"G",
+"B",
+"A"
+]
+},
+"RecordTextureStreamingInfo": {
+"group": "texture",
+"path": "/Script/Engine.MaterialExpressionRecordTextureStreamingInfo",
+"parent": "MaterialExpression",
+"in": [
+"Tex",
+"UVs"
+],
+"out": [
+"Tex"
+]
+},
+"SpriteTextureSampler": {
+"group": "texture",
+"path": "/Script/Paper2D.MaterialExpressionSpriteTextureSampler",
+"parent": "MaterialExpressionTextureSampleParameter2D",
+"in": [
+"UVs",
+"Apply View MipBias"
+],
+"out": [
+"RGB",
+"R",
+"G",
+"B",
+"A",
+"RGBA"
+]
+},
+"TextureObject": {
+"group": "texture",
+"path": "/Script/Engine.MaterialExpressionTextureObject",
+"parent": "MaterialExpressionTextureBase",
+"in": [],
+"out": [
+""
+]
+},
+"TextureObjectFromCollection": {
+"group": "texture",
+"path": "/Script/Engine.MaterialExpressionTextureObjectFromCollection",
+"parent": "MaterialExpression",
+"in": [
+"TextureCollection",
+"CollectionIndex"
+],
+"out": [
+""
+]
+},
+"TextureObjectParameter": {
+"group": "texture",
+"path": "/Script/Engine.MaterialExpressionTextureObjectParameter",
+"parent": "MaterialExpressionTextureSampleParameter",
+"in": [
+"UVs",
+"Apply View MipBias"
+],
+"out": [
+""
+]
+},
+"TextureProperty": {
+"group": "texture",
+"path": "/Script/Engine.MaterialExpressionTextureProperty",
+"parent": "MaterialExpression",
+"in": [
+"Tex"
+],
+"out": [
+""
+]
+},
+"TextureSampleParameter2DArray": {
+"group": "texture",
+"path": "/Script/Engine.MaterialExpressionTextureSampleParameter2DArray",
+"parent": "MaterialExpressionTextureSampleParameter",
+"in": [
+"UVs",
+"Apply View MipBias"
+],
+"out": [
+"RGB",
+"R",
+"G",
+"B",
+"A",
+"RGBA"
+]
+},
+"TextureSampleParameterBlur": {
+"group": "texture",
+"path": "/Script/InterchangeImport.MaterialExpressionMaterialXTextureSampleParameterBlur",
+"parent": "MaterialExpressionMaterialXTextureSampleParameterBlur",
+"in": [
+"UVs",
+"Apply View MipBias"
+],
+"out": [
+"RGB",
+"R",
+"G",
+"B",
+"A",
+"RGBA"
+]
+},
+"TextureSampleParameterCube": {
+"group": "texture",
+"path": "/Script/Engine.MaterialExpressionTextureSampleParameterCube",
+"parent": "MaterialExpressionTextureSampleParameter",
+"in": [
+"UVs",
+"Apply View MipBias"
+],
+"out": [
+"RGB",
+"R",
+"G",
+"B",
+"A",
+"RGBA"
+]
+},
+"TextureSampleParameterCubeArray": {
+"group": "texture",
+"path": "/Script/Engine.MaterialExpressionTextureSampleParameterCubeArray",
+"parent": "MaterialExpressionTextureSampleParameter",
+"in": [
+"UVs",
+"Apply View MipBias"
+],
+"out": [
+"RGB",
+"R",
+"G",
+"B",
+"A",
+"RGBA"
+]
+},
+"TextureSampleParameterSubUV": {
+"group": "texture",
+"path": "/Script/Engine.MaterialExpressionTextureSampleParameterSubUV",
+"parent": "MaterialExpressionTextureSampleParameter2D",
+"in": [
+"UVs",
+"Apply View MipBias"
+],
+"out": [
+"RGB",
+"R",
+"G",
+"B",
+"A",
+"RGBA"
+]
+},
+"TextureSampleParameterVolume": {
+"group": "texture",
+"path": "/Script/Engine.MaterialExpressionTextureSampleParameterVolume",
+"parent": "MaterialExpressionTextureSampleParameter",
+"in": [
+"UVs",
+"Apply View MipBias"
+],
+"out": [
+"RGB",
+"R",
+"G",
+"B",
+"A",
+"RGBA"
+]
+},
+"ActorPositionWS": {
+"group": "coord",
+"path": "/Script/Engine.MaterialExpressionActorPositionWS",
+"parent": "MaterialExpression",
+"in": [],
+"out": [
+""
+]
+},
+"Bounds": {
+"group": "coord",
+"path": "/Script/Engine.MaterialExpressionBounds",
+"parent": "MaterialExpressionExternalCodeBase",
+"in": [],
+"out": [
+"Half Extents",
+"Extents",
+"Min",
+"Max"
+]
+},
+"CameraPositionWS": {
+"group": "coord",
+"path": "/Script/Engine.MaterialExpressionCameraPositionWS",
+"parent": "MaterialExpression",
+"in": [],
+"out": [
+""
+]
+},
+"CameraVectorWS": {
+"group": "coord",
+"path": "/Script/Engine.MaterialExpressionCameraVectorWS",
+"parent": "MaterialExpressionExternalCodeBase",
+"in": [],
+"out": [
+""
+]
+},
+"LightVector": {
+"group": "coord",
+"path": "/Script/Engine.MaterialExpressionLightVector",
+"parent": "MaterialExpressionExternalCodeBase",
+"in": [],
+"out": [
+""
+]
+},
+"LocalPosition": {
+"group": "coord",
+"path": "/Script/Engine.MaterialExpressionLocalPosition",
+"parent": "MaterialExpression",
+"in": [],
+"out": [
+"XYZ",
+"XY",
+"Z"
+]
+},
+"MapARPassthroughCameraUV": {
+"group": "coord",
+"path": "/Script/Engine.MaterialExpressionMapARPassthroughCameraUV",
+"parent": "MaterialExpression",
+"in": [
+"UVs"
+],
+"out": [
+""
+]
+},
+"ObjectBounds": {
+"group": "coord",
+"path": "/Script/Engine.MaterialExpressionObjectBounds",
+"parent": "MaterialExpressionExternalCodeBase",
+"in": [],
+"out": [
+""
+]
+},
+"ObjectLocalBounds": {
+"group": "coord",
+"path": "/Script/Engine.MaterialExpressionObjectLocalBounds",
+"parent": "MaterialExpressionExternalCodeBase",
+"in": [],
+"out": [
+"Half Extents",
+"Extents",
+"Min",
+"Max"
+]
+},
+"ObjectOrientation": {
+"group": "coord",
+"path": "/Script/Engine.MaterialExpressionObjectOrientation",
+"parent": "MaterialExpressionExternalCodeBase",
+"in": [],
+"out": [
+""
+]
+},
+"ObjectPositionWS": {
+"group": "coord",
+"path": "/Script/Engine.MaterialExpressionObjectPositionWS",
+"parent": "MaterialExpression",
+"in": [],
+"out": [
+""
+]
+},
+"ObjectRadius": {
+"group": "coord",
+"path": "/Script/Engine.MaterialExpressionObjectRadius",
+"parent": "MaterialExpressionExternalCodeBase",
+"in": [],
+"out": [
+""
+]
+},
+"PixelNormalWS": {
+"group": "coord",
+"path": "/Script/Engine.MaterialExpressionPixelNormalWS",
+"parent": "MaterialExpression",
+"in": [],
+"out": [
+""
+]
+},
+"PreSkinnedLocalBounds": {
+"group": "coord",
+"path": "/Script/Engine.MaterialExpressionPreSkinnedLocalBounds",
+"parent": "MaterialExpression",
+"in": [],
+"out": [
+"Half Extents",
+"Extents",
+"Min",
+"Max"
+]
+},
+"PreSkinnedNormal": {
+"group": "coord",
+"path": "/Script/Engine.MaterialExpressionPreSkinnedNormal",
+"parent": "MaterialExpressionExternalCodeBase",
+"in": [],
+"out": [
+""
+]
+},
+"PreSkinnedPosition": {
+"group": "coord",
+"path": "/Script/Engine.MaterialExpressionPreSkinnedPosition",
+"parent": "MaterialExpressionExternalCodeBase",
+"in": [],
+"out": [
+""
+]
+},
+"ReflectionVectorWS": {
+"group": "coord",
+"path": "/Script/Engine.MaterialExpressionReflectionVectorWS",
+"parent": "MaterialExpression",
+"in": [
+"CustomWorldNormal"
+],
+"out": [
+""
+]
+},
+"TwoSidedSign": {
+"group": "coord",
+"path": "/Script/Engine.MaterialExpressionTwoSidedSign",
+"parent": "MaterialExpressionExternalCodeBase",
+"in": [],
+"out": [
+""
+]
+},
+"VertexColor": {
+"group": "coord",
+"path": "/Script/Engine.MaterialExpressionVertexColor",
+"parent": "MaterialExpressionExternalCodeBase",
+"in": [],
+"out": [
+"",
+"R",
+"G",
+"B",
+"A"
+]
+},
+"VertexTangentWS": {
+"group": "coord",
+"path": "/Script/Engine.MaterialExpressionVertexTangentWS",
+"parent": "MaterialExpressionExternalCodeBase",
+"in": [],
+"out": [
+""
+]
+},
+"ViewProperty": {
+"group": "coord",
+"path": "/Script/Engine.MaterialExpressionViewProperty",
+"parent": "MaterialExpression",
+"in": [],
+"out": [
+"Property",
+"InvProperty"
+]
+},
+"ViewSize": {
+"group": "coord",
+"path": "/Script/Engine.MaterialExpressionViewSize",
+"parent": "MaterialExpression",
+"in": [],
+"out": [
+""
+]
+},
+"AtmosphericFogColor": {
+"group": "color",
+"path": "/Script/Engine.MaterialExpressionAtmosphericFogColor",
+"parent": "MaterialExpressionExternalCodeBase",
+"in": [
+"World Position"
+],
+"out": [
+""
+]
+},
+"BlackBody": {
+"group": "color",
+"path": "/Script/Engine.MaterialExpressionBlackBody",
+"parent": "MaterialExpression",
+"in": [
+"Temp"
+],
+"out": [
+""
+]
+},
+"ColorRamp": {
+"group": "color",
+"path": "/Script/Engine.MaterialExpressionColorRamp",
+"parent": "MaterialExpression",
+"in": [
+"None"
+],
+"out": [
+""
+]
+},
+"HairColor": {
+"group": "color",
+"path": "/Script/Engine.MaterialExpressionHairColor",
+"parent": "MaterialExpression",
+"in": [
+"Melanin",
+"Redness",
+"DyeColor"
+],
+"out": [
+"Color"
+]
+},
+"HsvToRgb": {
+"group": "color",
+"path": "/Script/Engine.MaterialExpressionHsvToRgb",
+"parent": "MaterialExpression",
+"in": [
+"None"
+],
+"out": [
+""
+]
+},
+"Luminance": {
+"group": "color",
+"path": "/Script/InterchangeImport.MaterialExpressionMaterialXLuminance",
+"parent": "MaterialExpressionMaterialXLuminance",
+"in": [
+"None"
+],
+"out": [
+""
+]
+},
+"RgbToHsv": {
+"group": "color",
+"path": "/Script/Engine.MaterialExpressionRgbToHsv",
+"parent": "MaterialExpression",
+"in": [
+"None"
+],
+"out": [
+""
+]
+},
+"SRGBColorToWorkingColorSpace": {
+"group": "color",
+"path": "/Script/Engine.MaterialExpressionSRGBColorToWorkingColorSpace",
+"parent": "MaterialExpression",
+"in": [
+"None"
+],
+"out": [
+""
+]
+},
+"DBufferTexture": {
+"group": "scene",
+"path": "/Script/Engine.MaterialExpressionDBufferTexture",
+"parent": "MaterialExpression",
+"in": [
+"UVs"
+],
+"out": [
+"RGBA",
+"RGB",
+"A"
+]
+},
+"DepthFade": {
+"group": "scene",
+"path": "/Script/Engine.MaterialExpressionDepthFade",
+"parent": "MaterialExpression",
+"in": [
+"Opacity",
+"FadeDistance"
+],
+"out": [
+""
+]
+},
+"DepthOfFieldFunction": {
+"group": "scene",
+"path": "/Script/Engine.MaterialExpressionDepthOfFieldFunction",
+"parent": "MaterialExpressionExternalCodeBase",
+"in": [
+"Depth"
+],
+"out": [
+""
+]
+},
+"Distance": {
+"group": "scene",
+"path": "/Script/Engine.MaterialExpressionDistance",
+"parent": "MaterialExpression",
+"in": [
+"A",
+"B"
+],
+"out": [
+""
+]
+},
+"DistanceCullFade": {
+"group": "scene",
+"path": "/Script/Engine.MaterialExpressionDistanceCullFade",
+"parent": "MaterialExpressionExternalCodeBase",
+"in": [],
+"out": [
+""
+]
+},
+"DistanceFieldApproxAO": {
+"group": "scene",
+"path": "/Script/Engine.MaterialExpressionDistanceFieldApproxAO",
+"parent": "MaterialExpression",
+"in": [
+"World Position",
+"Normal",
+"BaseDistance",
+"Radius"
+],
+"out": [
+""
+]
+},
+"DistanceFieldGradient": {
+"group": "scene",
+"path": "/Script/Engine.MaterialExpressionDistanceFieldGradient",
+"parent": "MaterialExpression",
+"in": [
+"World Position"
+],
+"out": [
+""
+]
+},
+"DistanceFieldsRenderingSwitch": {
+"group": "scene",
+"path": "/Script/Engine.MaterialExpressionDistanceFieldsRenderingSwitch",
+"parent": "MaterialExpression",
+"in": [
+"No",
+"Yes"
+],
+"out": [
+""
+]
+},
+"DistanceToNearestSurface": {
+"group": "scene",
+"path": "/Script/Engine.MaterialExpressionDistanceToNearestSurface",
+"parent": "MaterialExpression",
+"in": [
+"World Position"
+],
+"out": [
+""
+]
+},
+"FontSignedDistance": {
+"group": "scene",
+"path": "/Script/Engine.MaterialExpressionFontSignedDistance",
+"parent": "MaterialExpressionExternalCodeBase",
+"in": [],
+"out": [
+"Signed Distance",
+"Smooth Signed Distance",
+"Pixel Distance Factor",
+"Implicit Opacity"
+]
+},
+"PathTracingBufferTexture": {
+"group": "scene",
+"path": "/Script/Engine.MaterialExpressionPathTracingBufferTexture",
+"parent": "MaterialExpression",
+"in": [
+"UVs"
+],
+"out": [
+"RGBA",
+"RGB",
+"A"
+]
+},
+"SceneColor": {
+"group": "scene",
+"path": "/Script/Engine.MaterialExpressionSceneColor",
+"parent": "MaterialExpression",
+"in": [
+"UVs"
+],
+"out": [
+"RGB",
+"A"
+]
+},
+"SceneDepthWithoutWater": {
+"group": "scene",
+"path": "/Script/Engine.MaterialExpressionSceneDepthWithoutWater",
+"parent": "MaterialExpression",
+"in": [
+"UVs"
+],
+"out": [
+"R"
+]
+},
+"SceneTexelSize": {
+"group": "scene",
+"path": "/Script/Engine.MaterialExpressionSceneTexelSize",
+"parent": "MaterialExpression",
+"in": [],
+"out": [
+""
+]
+},
+"SceneTexture": {
+"group": "scene",
+"path": "/Script/Engine.MaterialExpressionSceneTexture",
+"parent": "MaterialExpression",
+"in": [
+"UVs"
+],
+"out": [
+"Color",
+"Size",
+"InvSize"
+]
+},
+"Screen": {
+"group": "scene",
+"path": "/Script/InterchangeImport.MaterialExpressionMaterialXScreen",
+"parent": "MaterialExpressionMaterialXScreen",
+"in": [
+"A",
+"B",
+"Alpha"
+],
+"out": [
+""
+]
+},
+"ScreenPosition": {
+"group": "scene",
+"path": "/Script/Engine.MaterialExpressionScreenPosition",
+"parent": "MaterialExpressionExternalCodeBase",
+"in": [],
+"out": [
+"ViewportUV",
+"PixelPosition"
+]
+},
+"UserSceneTexture": {
+"group": "scene",
+"path": "/Script/Engine.MaterialExpressionUserSceneTexture",
+"parent": "MaterialExpression",
+"in": [
+"UVs"
+],
+"out": [
+"Color",
+"Size",
+"InvSize"
+]
+},
+"AtmosphericLightColor": {
+"group": "light",
+"path": "/Script/Engine.MaterialExpressionAtmosphericLightColor",
+"parent": "MaterialExpressionExternalCodeBase",
+"in": [],
+"out": [
+""
+]
+},
+"AtmosphericLightVector": {
+"group": "light",
+"path": "/Script/Engine.MaterialExpressionAtmosphericLightVector",
+"parent": "MaterialExpressionExternalCodeBase",
+"in": [],
+"out": [
+""
+]
+},
+"EyeAdaptation": {
+"group": "light",
+"path": "/Script/Engine.MaterialExpressionEyeAdaptation",
+"parent": "MaterialExpressionExternalCodeBase",
+"in": [],
+"out": [
+"EyeAdaptation"
+]
+},
+"EyeAdaptationInverse": {
+"group": "light",
+"path": "/Script/Engine.MaterialExpressionEyeAdaptationInverse",
+"parent": "MaterialExpressionExternalCodeBase",
+"in": [
+"LightValueInput",
+"AlphaInput"
+],
+"out": [
+"EyeAdaptationInverse"
+]
+},
+"GIReplace": {
+"group": "light",
+"path": "/Script/Engine.MaterialExpressionGIReplace",
+"parent": "MaterialExpression",
+"in": [
+"Default",
+"StaticIndirect",
+"DynamicIndirect"
+],
+"out": [
+""
+]
+},
+"LightmapUVs": {
+"group": "light",
+"path": "/Script/Engine.MaterialExpressionLightmapUVs",
+"parent": "MaterialExpressionExternalCodeBase",
+"in": [],
+"out": [
+""
+]
+},
+"LightmassReplace": {
+"group": "light",
+"path": "/Script/Engine.MaterialExpressionLightmassReplace",
+"parent": "MaterialExpression",
+"in": [
+"Realtime",
+"Lightmass"
+],
+"out": [
+""
+]
+},
+"MainDirectionalLight": {
+"group": "light",
+"path": "/Script/Engine.MaterialExpressionMainDirectionalLight",
+"parent": "MaterialExpression",
+"in": [],
+"out": [
+"Illuminance",
+"Direction"
+]
+},
+"PrecomputedAOMask": {
+"group": "light",
+"path": "/Script/Engine.MaterialExpressionPrecomputedAOMask",
+"parent": "MaterialExpressionExternalCodeBase",
+"in": [],
+"out": [
+""
+]
+},
+"ReflectionCapturePassSwitch": {
+"group": "light",
+"path": "/Script/Engine.MaterialExpressionReflectionCapturePassSwitch",
+"parent": "MaterialExpression",
+"in": [
+"Default",
+"Reflection"
+],
+"out": [
+""
+]
+},
+"ShadowReplace": {
+"group": "light",
+"path": "/Script/Engine.MaterialExpressionShadowReplace",
+"parent": "MaterialExpression",
+"in": [
+"Default",
+"Shadow"
+],
+"out": [
+""
+]
+},
+"CloudSampleAttribute": {
+"group": "sky",
+"path": "/Script/Engine.MaterialExpressionCloudSampleAttribute",
+"parent": "MaterialExpressionExternalCodeBase",
+"in": [],
+"out": [
+"Altitude",
+"AltitudeInLayer",
+"NormAltitudeInLayer",
+"ShadowSampleDistance"
+]
+},
+"SkyAtmosphereAerialPerspective": {
+"group": "sky",
+"path": "/Script/Engine.MaterialExpressionSkyAtmosphereAerialPerspective",
+"parent": "MaterialExpressionExternalCodeBase",
+"in": [
+"World Position"
+],
+"out": [
+""
+]
+},
+"SkyAtmosphereDistantLightScatteredLuminance": {
+"group": "sky",
+"path": "/Script/Engine.MaterialExpressionSkyAtmosphereDistantLightScatteredLuminance",
+"parent": "MaterialExpressionExternalCodeBase",
+"in": [],
+"out": [
+""
+]
+},
+"SkyAtmosphereLightDirection": {
+"group": "sky",
+"path": "/Script/Engine.MaterialExpressionSkyAtmosphereLightDirection",
+"parent": "MaterialExpressionExternalCodeBase",
+"in": [],
+"out": [
+""
+]
+},
+"SkyAtmosphereLightDiskLuminance": {
+"group": "sky",
+"path": "/Script/Engine.MaterialExpressionSkyAtmosphereLightDiskLuminance",
+"parent": "MaterialExpressionExternalCodeBase",
+"in": [
+"DiskAngularDiameterOverride"
+],
+"out": [
+""
+]
+},
+"SkyAtmosphereLightIlluminance": {
+"group": "sky",
+"path": "/Script/Engine.MaterialExpressionSkyAtmosphereLightIlluminance",
+"parent": "MaterialExpressionExternalCodeBase",
+"in": [
+"World Position"
+],
+"out": [
+""
+]
+},
+"SkyAtmosphereLightIlluminanceOnGround": {
+"group": "sky",
+"path": "/Script/Engine.MaterialExpressionSkyAtmosphereLightIlluminanceOnGround",
+"parent": "MaterialExpressionExternalCodeBase",
+"in": [],
+"out": [
+""
+]
+},
+"SkyAtmosphereViewLuminance": {
+"group": "sky",
+"path": "/Script/Engine.MaterialExpressionSkyAtmosphereViewLuminance",
+"parent": "MaterialExpressionExternalCodeBase",
+"in": [
+"WorldDirection"
+],
+"out": [
+""
+]
+},
+"SkyLightEnvMapSample": {
+"group": "sky",
+"path": "/Script/Engine.MaterialExpressionSkyLightEnvMapSample",
+"parent": "MaterialExpressionExternalCodeBase",
+"in": [
+"Direction",
+"Roughness"
+],
+"out": [
+""
+]
+},
+"SparseVolumeTextureObject": {
+"group": "sky",
+"path": "/Script/Engine.MaterialExpressionSparseVolumeTextureObject",
+"parent": "MaterialExpressionSparseVolumeTextureBase",
+"in": [],
+"out": [
+""
+]
+},
+"SparseVolumeTextureObjectParameter": {
+"group": "sky",
+"path": "/Script/Engine.MaterialExpressionSparseVolumeTextureObjectParameter",
+"parent": "MaterialExpressionSparseVolumeTextureSampleParameter",
+"in": [
+"UVs",
+"Tex"
+],
+"out": [
+""
+]
+},
+"SparseVolumeTextureSample": {
+"group": "sky",
+"path": "/Script/Engine.MaterialExpressionSparseVolumeTextureSample",
+"parent": "MaterialExpressionSparseVolumeTextureBase",
+"in": [
+"UVs",
+"Tex"
+],
+"out": [
+"Attributes A",
+"Attributes B"
+]
+},
+"SparseVolumeTextureSampleParameter": {
+"group": "sky",
+"path": "/Script/Engine.MaterialExpressionSparseVolumeTextureSampleParameter",
+"parent": "MaterialExpressionSparseVolumeTextureSample",
+"in": [
+"UVs",
+"Tex"
+],
+"out": [
+"Attributes A",
+"Attributes B"
+]
+},
+"VolumetricAdvancedMaterialInput": {
+"group": "sky",
+"path": "/Script/Engine.MaterialExpressionVolumetricAdvancedMaterialInput",
+"parent": "MaterialExpression",
+"in": [],
+"out": [
+"ConservativeDensity as Float3",
+"ConservativeDensity as Float4"
+]
+},
+"VolumetricCloudEmptySpaceSkippingInput": {
+"group": "sky",
+"path": "/Script/Engine.MaterialExpressionVolumetricCloudEmptySpaceSkippingInput",
+"parent": "MaterialExpressionExternalCodeBase",
+"in": [],
+"out": [
+"Sphere Center",
+"Sphere Radius"
+]
+},
+"DecalColor": {
+"group": "particle",
+"path": "/Script/Engine.MaterialExpressionDecalColor",
+"parent": "MaterialExpressionExternalCodeBase",
+"in": [],
+"out": [
+"RGB",
+"R",
+"G",
+"B",
+"A",
+"RGBA"
+]
+},
+"DecalDerivative": {
+"group": "particle",
+"path": "/Script/Engine.MaterialExpressionDecalDerivative",
+"parent": "MaterialExpression",
+"in": [],
+"out": [
+"DDX",
+"DDY"
+]
+},
+"DecalLifetimeOpacity": {
+"group": "particle",
+"path": "/Script/Engine.MaterialExpressionDecalLifetimeOpacity",
+"parent": "MaterialExpressionExternalCodeBase",
+"in": [],
+"out": [
+"Opacity"
+]
+},
+"DecalMipmapLevel": {
+"group": "particle",
+"path": "/Script/Engine.MaterialExpressionDecalMipmapLevel",
+"parent": "MaterialExpressionExternalCodeBase",
+"in": [
+"TextureSize"
+],
+"out": [
+""
+]
+},
+"HairAttributes": {
+"group": "particle",
+"path": "/Script/Engine.MaterialExpressionHairAttributes",
+"parent": "MaterialExpression",
+"in": [],
+"out": [
+"U",
+"V",
+"Length",
+"Radius",
+"Seed",
+"Tangent",
+"Root UV",
+"BaseColor",
+"Roughness",
+"Depth",
+"Coverage",
+"AuxilaryData",
+"AtlasUVs",
+"Group Index",
+"AO",
+"Clump ID"
+]
+},
+"ParticleColor": {
+"group": "particle",
+"path": "/Script/Engine.MaterialExpressionParticleColor",
+"parent": "MaterialExpressionExternalCodeBase",
+"in": [],
+"out": [
+"RGB",
+"R",
+"G",
+"B",
+"A",
+"RGBA"
+]
+},
+"ParticleDirection": {
+"group": "particle",
+"path": "/Script/Engine.MaterialExpressionParticleDirection",
+"parent": "MaterialExpressionExternalCodeBase",
+"in": [],
+"out": [
+""
+]
+},
+"ParticleMacroUV": {
+"group": "particle",
+"path": "/Script/Engine.MaterialExpressionParticleMacroUV",
+"parent": "MaterialExpressionExternalCodeBase",
+"in": [],
+"out": [
+""
+]
+},
+"ParticleMotionBlurFade": {
+"group": "particle",
+"path": "/Script/Engine.MaterialExpressionParticleMotionBlurFade",
+"parent": "MaterialExpressionExternalCodeBase",
+"in": [],
+"out": [
+""
+]
+},
+"ParticlePositionWS": {
+"group": "particle",
+"path": "/Script/Engine.MaterialExpressionParticlePositionWS",
+"parent": "MaterialExpressionExternalCodeBase",
+"in": [],
+"out": [
+""
+]
+},
+"ParticleRadius": {
+"group": "particle",
+"path": "/Script/Engine.MaterialExpressionParticleRadius",
+"parent": "MaterialExpressionExternalCodeBase",
+"in": [],
+"out": [
+""
+]
+},
+"ParticleRandom": {
+"group": "particle",
+"path": "/Script/Engine.MaterialExpressionParticleRandom",
+"parent": "MaterialExpressionExternalCodeBase",
+"in": [],
+"out": [
+""
+]
+},
+"ParticleRelativeTime": {
+"group": "particle",
+"path": "/Script/Engine.MaterialExpressionParticleRelativeTime",
+"parent": "MaterialExpressionExternalCodeBase",
+"in": [],
+"out": [
+""
+]
+},
+"ParticleSize": {
+"group": "particle",
+"path": "/Script/Engine.MaterialExpressionParticleSize",
+"parent": "MaterialExpressionExternalCodeBase",
+"in": [],
+"out": [
+""
+]
+},
+"ParticleSpeed": {
+"group": "particle",
+"path": "/Script/Engine.MaterialExpressionParticleSpeed",
+"parent": "MaterialExpressionExternalCodeBase",
+"in": [],
+"out": [
+""
+]
+},
+"ParticleSpriteRotation": {
+"group": "particle",
+"path": "/Script/Engine.MaterialExpressionParticleSpriteRotation",
+"parent": "MaterialExpressionExternalCodeBase",
+"in": [],
+"out": [
+"Rad",
+"Deg"
+]
+},
+"ParticleSubUV": {
+"group": "particle",
+"path": "/Script/Engine.MaterialExpressionParticleSubUV",
+"parent": "MaterialExpressionTextureSample",
+"in": [
+"UVs",
+"Tex",
+"Apply View MipBias"
+],
+"out": [
+"RGB",
+"R",
+"G",
+"B",
+"A",
+"RGBA"
+]
+},
+"ParticleSubUVProperties": {
+"group": "particle",
+"path": "/Script/Engine.MaterialExpressionParticleSubUVProperties",
+"parent": "MaterialExpressionExternalCodeBase",
+"in": [],
+"out": [
+"TextureCoordinate0",
+"TextureCoordinate1",
+"Blend"
+]
+},
+"PerInstanceCustomData": {
+"group": "particle",
+"path": "/Script/Engine.MaterialExpressionPerInstanceCustomData",
+"parent": "MaterialExpressionExternalCodeBase",
+"in": [
+"DefaultValue"
+],
+"out": [
+""
+]
+},
+"PerInstanceCustomData3Vector": {
+"group": "particle",
+"path": "/Script/Engine.MaterialExpressionPerInstanceCustomData3Vector",
+"parent": "MaterialExpressionExternalCodeBase",
+"in": [
+"DefaultValue"
+],
+"out": [
+""
+]
+},
+"PerInstanceFadeAmount": {
+"group": "particle",
+"path": "/Script/Engine.MaterialExpressionPerInstanceFadeAmount",
+"parent": "MaterialExpressionExternalCodeBase",
+"in": [],
+"out": [
+""
+]
+},
+"PerInstanceRandom": {
+"group": "particle",
+"path": "/Script/Engine.MaterialExpressionPerInstanceRandom",
+"parent": "MaterialExpressionExternalCodeBase",
+"in": [],
+"out": [
+""
+]
+},
+"VertexInterpolator": {
+"group": "particle",
+"path": "/Script/Engine.MaterialExpressionVertexInterpolator",
+"parent": "MaterialExpressionCustomOutput",
+"in": [
+"VS"
+],
+"out": [
+"PS"
+]
+},
+"BlendMaterialAttributes": {
+"group": "matattr",
+"path": "/Script/Engine.MaterialExpressionBlendMaterialAttributes",
+"parent": "MaterialExpression",
+"in": [
+"A",
+"B",
+"Alpha"
+],
+"out": [
+""
+]
+},
+"GetMaterialAttributes": {
+"group": "matattr",
+"path": "/Script/Engine.MaterialExpressionGetMaterialAttributes",
+"parent": "MaterialExpression",
+"in": [
+"None"
+],
+"out": [
+"MaterialAttributes"
+]
+},
+"LayerStack": {
+"group": "matattr",
+"path": "/Script/Engine.MaterialExpressionLayerStack",
+"parent": "MaterialExpressionMaterialAttributeLayers",
+"in": [],
+"out": [
+""
+]
+},
+"LegacyBlendMaterialAttributes": {
+"group": "matattr",
+"path": "/Script/Engine.MaterialExpressionLegacyBlendMaterialAttributes",
+"parent": "MaterialExpressionBlendMaterialAttributes",
+"in": [
+"A",
+"B",
+"Alpha"
+],
+"out": []
+},
+"MaterialAttributeLayers": {
+"group": "matattr",
+"path": "/Script/Engine.MaterialExpressionMaterialAttributeLayers",
+"parent": "MaterialExpression",
+"in": [
+"None"
+],
+"out": [
+""
+]
+},
+"SetMaterialAttributes": {
+"group": "matattr",
+"path": "/Script/Engine.MaterialExpressionSetMaterialAttributes",
+"parent": "MaterialExpression",
+"in": [
+"材质属性"
+],
+"out": [
+""
+]
+},
+"BindlessSwitch": {
+"group": "flow",
+"path": "/Script/Engine.MaterialExpressionBindlessSwitch",
+"parent": "MaterialExpression",
+"in": [
+"Default",
+"Bindless"
+],
+"out": [
+""
+]
+},
+"FeatureLevelSwitch": {
+"group": "flow",
+"path": "/Script/Engine.MaterialExpressionFeatureLevelSwitch",
+"parent": "MaterialExpression",
+"in": [
+"Default",
+"ES2",
+"ES3_1",
+"SM4_REMOVED",
+"SM5",
+"SM6"
+],
+"out": [
+""
+]
+},
+"IfThenElse": {
+"group": "flow",
+"path": "/Script/Engine.MaterialExpressionIfThenElse",
+"parent": "MaterialExpression",
+"in": [
+"Condition",
+"True",
+"False"
+],
+"out": [
+""
+]
+},
+"IsFirstPerson": {
+"group": "flow",
+"path": "/Script/Engine.MaterialExpressionIsFirstPerson",
+"parent": "MaterialExpressionExternalCodeBase",
+"in": [],
+"out": [
+""
+]
+},
+"IsOrthographic": {
+"group": "flow",
+"path": "/Script/Engine.MaterialExpressionIsOrthographic",
+"parent": "MaterialExpressionExternalCodeBase",
+"in": [],
+"out": [
+""
+]
+},
+"NaniteReplace": {
+"group": "flow",
+"path": "/Script/Engine.MaterialExpressionNaniteReplace",
+"parent": "MaterialExpression",
+"in": [
+"Default",
+"Nanite"
+],
+"out": [
+""
+]
+},
+"PathTracingQualitySwitch": {
+"group": "flow",
+"path": "/Script/Engine.MaterialExpressionPathTracingQualitySwitch",
+"parent": "MaterialExpression",
+"in": [
+"Normal",
+"PathTraced"
+],
+"out": [
+""
+]
+},
+"PathTracingRayTypeSwitch": {
+"group": "flow",
+"path": "/Script/Engine.MaterialExpressionPathTracingRayTypeSwitch",
+"parent": "MaterialExpression",
+"in": [
+"Main",
+"Shadow",
+"IndirectDiffuse",
+"IndirectSpecular",
+"IndirectVolume"
+],
+"out": [
+""
+]
+},
+"PostVolumeUserFlagTest": {
+"group": "flow",
+"path": "/Script/Engine.MaterialExpressionPostVolumeUserFlagTest",
+"parent": "MaterialExpression",
+"in": [
+"BitIndex"
+],
+"out": [
+""
+]
+},
+"PreviousFrameSwitch": {
+"group": "flow",
+"path": "/Script/Engine.MaterialExpressionPreviousFrameSwitch",
+"parent": "MaterialExpression",
+"in": [
+"Current Frame",
+"Previous Frame"
+],
+"out": [
+""
+]
+},
+"QualitySwitch": {
+"group": "flow",
+"path": "/Script/Engine.MaterialExpressionQualitySwitch",
+"parent": "MaterialExpression",
+"in": [
+"Default",
+"Low",
+"High",
+"Medium",
+"Epic"
+],
+"out": [
+""
+]
+},
+"RayTracingQualitySwitch": {
+"group": "flow",
+"path": "/Script/Engine.MaterialExpressionRayTracingQualitySwitch",
+"parent": "MaterialExpression",
+"in": [
+"Normal",
+"RayTraced"
+],
+"out": [
+""
+]
+},
+"RequiredSamplersSwitch": {
+"group": "flow",
+"path": "/Script/Engine.MaterialExpressionRequiredSamplersSwitch",
+"parent": "MaterialExpression",
+"in": [
+"Within platform limit",
+"Over platform limit"
+],
+"out": [
+""
+]
+},
+"ShaderStageSwitch": {
+"group": "flow",
+"path": "/Script/Engine.MaterialExpressionShaderStageSwitch",
+"parent": "MaterialExpression",
+"in": [
+"PixelShader",
+"VertexShader"
+],
+"out": [
+""
+]
+},
+"ShadingPathSwitch": {
+"group": "flow",
+"path": "/Script/Engine.MaterialExpressionShadingPathSwitch",
+"parent": "MaterialExpression",
+"in": [
+"Default",
+"Deferred",
+"Forward",
+"Mobile"
+],
+"out": [
+""
+]
+},
+"Switch": {
+"group": "flow",
+"path": "/Script/Engine.MaterialExpressionSwitch",
+"parent": "MaterialExpression",
+"in": [
+"SwitchValue",
+"Default",
+"None"
+],
+"out": [
+""
+]
+},
+"AbsorptionMediumMaterialOutput": {
+"group": "output",
+"path": "/Script/Engine.MaterialExpressionAbsorptionMediumMaterialOutput",
+"parent": "MaterialExpressionCustomOutput",
+"in": [
+"TransmittanceColor"
+],
+"out": []
+},
+"BentNormalCustomOutput": {
+"group": "output",
+"path": "/Script/Engine.MaterialExpressionBentNormalCustomOutput",
+"parent": "MaterialExpressionCustomOutput",
+"in": [
+"None"
+],
+"out": []
+},
+"ClearCoatNormalCustomOutput": {
+"group": "output",
+"path": "/Script/Engine.MaterialExpressionClearCoatNormalCustomOutput",
+"parent": "MaterialExpressionCustomOutput",
+"in": [
+"None"
+],
+"out": []
+},
+"FirstPersonOutput": {
+"group": "output",
+"path": "/Script/Engine.MaterialExpressionFirstPersonOutput",
+"parent": "MaterialExpressionCustomOutput",
+"in": [
+"FirstPersonInterpolationAlpha"
+],
+"out": []
+},
+"FunctionOutput": {
+"group": "output",
+"path": "/Script/Engine.MaterialExpressionFunctionOutput",
+"parent": "MaterialExpression",
+"in": [
+"None"
+],
+"out": [
+""
+]
+},
+"LandscapeGrassOutput": {
+"group": "output",
+"path": "/Script/Landscape.MaterialExpressionLandscapeGrassOutput",
+"parent": "MaterialExpressionCustomOutput",
+"in": [
+"Grass"
+],
+"out": []
+},
+"LandscapePhysicalMaterialOutput": {
+"group": "output",
+"path": "/Script/Landscape.MaterialExpressionLandscapePhysicalMaterialOutput",
+"parent": "MaterialExpressionCustomOutput",
+"in": [],
+"out": []
+},
+"MaterialLayerOutput": {
+"group": "output",
+"path": "/Script/Engine.MaterialExpressionMaterialLayerOutput",
+"parent": "MaterialExpressionFunctionOutput",
+"in": [
+"None"
+],
+"out": [
+""
+]
+},
+"MotionVectorWorldOffsetOutput": {
+"group": "output",
+"path": "/Script/Engine.MaterialExpressionMotionVectorWorldOffsetOutput",
+"parent": "MaterialExpressionCustomOutput",
+"in": [
+"None"
+],
+"out": []
+},
+"NeuralNetworkOutput": {
+"group": "output",
+"path": "/Script/Engine.MaterialExpressionNeuralNetworkOutput",
+"parent": "MaterialExpression",
+"in": [
+"UVs"
+],
+"out": [
+"RGBA"
+]
+},
+"RuntimeVirtualTextureOutput": {
+"group": "output",
+"path": "/Script/Engine.MaterialExpressionRuntimeVirtualTextureOutput",
+"parent": "MaterialExpressionCustomOutput",
+"in": [
+"BaseColor",
+"Specular",
+"Roughness",
+"Normal",
+"WorldHeight",
+"Opacity",
+"Mask",
+"Displacement",
+"Mask4"
+],
+"out": []
+},
+"SingleLayerWaterMaterialOutput": {
+"group": "output",
+"path": "/Script/Engine.MaterialExpressionSingleLayerWaterMaterialOutput",
+"parent": "MaterialExpressionCustomOutput",
+"in": [
+"ScatteringCoefficients",
+"AbsorptionCoefficients",
+"PhaseG",
+"ColorScaleBehindWater"
+],
+"out": []
+},
+"SubsurfaceMediumMaterialOutput": {
+"group": "output",
+"path": "/Script/Engine.MaterialExpressionSubsurfaceMediumMaterialOutput",
+"parent": "MaterialExpressionCustomOutput",
+"in": [
+"MeanFreePath",
+"ScatteringDistribution"
+],
+"out": []
+},
+"TangentOutput": {
+"group": "output",
+"path": "/Script/Engine.MaterialExpressionTangentOutput",
+"parent": "MaterialExpressionCustomOutput",
+"in": [
+"None"
+],
+"out": []
+},
+"TemporalResponsivenessOutput": {
+"group": "output",
+"path": "/Script/Engine.MaterialExpressionTemporalResponsivenessOutput",
+"parent": "MaterialExpressionCustomOutput",
+"in": [
+"None"
+],
+"out": []
+},
+"ThinTranslucentMaterialOutput": {
+"group": "output",
+"path": "/Script/Engine.MaterialExpressionThinTranslucentMaterialOutput",
+"parent": "MaterialExpressionCustomOutput",
+"in": [
+"TransmittanceColor",
+"SurfaceCoverage"
+],
+"out": []
+},
+"VolumetricAdvancedMaterialOutput": {
+"group": "output",
+"path": "/Script/Engine.MaterialExpressionVolumetricAdvancedMaterialOutput",
+"parent": "MaterialExpressionCustomOutput",
+"in": [
+"PhaseG",
+"PhaseG2",
+"PhaseBlend",
+"MultiScatteringContribution",
+"MultiScatteringOcclusion",
+"MultiScatteringEccentricity",
+"ConservativeDensity"
+],
+"out": []
+},
+"VolumetricCloudEmptySpaceSkippingOutput": {
+"group": "output",
+"path": "/Script/Engine.MaterialExpressionVolumetricCloudEmptySpaceSkippingOutput",
+"parent": "MaterialExpressionCustomOutput",
+"in": [
+"ContainsMatter"
+],
+"out": []
+},
+"StrataAdd": {
+"group": "substrate",
+"path": "/Script/Engine.MaterialExpressionSubstrateAdd",
+"parent": "MaterialExpressionSubstrateAdd",
+"in": [
+"A",
+"B"
+],
+"out": [
+""
+]
+},
+"StrataConvertToDecal": {
+"group": "substrate",
+"path": "/Script/Engine.MaterialExpressionSubstrateConvertToDecal",
+"parent": "MaterialExpressionSubstrateConvertToDecal",
+"in": [
+"DecalMaterial",
+"Coverage"
+],
+"out": [
+""
+]
+},
+"StrataEyeBSDF": {
+"group": "substrate",
+"path": "/Script/Engine.MaterialExpressionSubstrateEyeBSDF",
+"parent": "MaterialExpressionSubstrateEyeBSDF",
+"in": [
+"DiffuseColor",
+"Roughness",
+"CorneaNormal",
+"IrisNormal",
+"IrisPlaneNormal",
+"IrisMask",
+"IrisDistance",
+"EmissiveColor"
+],
+"out": [
+""
+]
+},
+"StrataHairBSDF": {
+"group": "substrate",
+"path": "/Script/Engine.MaterialExpressionSubstrateHairBSDF",
+"parent": "MaterialExpressionSubstrateHairBSDF",
+"in": [
+"BaseColor",
+"Scatter",
+"Specular",
+"Roughness",
+"Backlit",
+"Tangent",
+"EmissiveColor"
+],
+"out": [
+""
+]
+},
+"StrataHazinessToSecondaryRoughness": {
+"group": "substrate",
+"path": "/Script/Engine.MaterialExpressionSubstrateHazinessToSecondaryRoughness",
+"parent": "MaterialExpressionSubstrateHazinessToSecondaryRoughness",
+"in": [
+"BaseRoughness",
+"Haziness"
+],
+"out": [
+"Second Roughness",
+"Second Roughness Weight"
+]
+},
+"StrataHorizontalMixing": {
+"group": "substrate",
+"path": "/Script/Engine.MaterialExpressionSubstrateHorizontalMixing",
+"parent": "MaterialExpressionSubstrateHorizontalMixing",
+"in": [
+"Background",
+"Foreground",
+"Mix"
+],
+"out": [
+""
+]
+},
+"StrataLegacyConversion": {
+"group": "substrate",
+"path": "/Script/Engine.MaterialExpressionSubstrateShadingModels",
+"parent": "MaterialExpressionSubstrateShadingModels",
+"in": [
+"BaseColor",
+"Metallic",
+"Specular",
+"Roughness",
+"Anisotropy",
+"Emissive Color",
+"Normal",
+"Tangent",
+"Subsurface Color",
+"Unused",
+"Unused",
+"Opacity",
+"Thin Translucent Transmittance Color",
+"Water Scattering Coefficients",
+"Water Absorption Coefficients",
+"Water Phase G",
+"Color Scale BehindWater",
+"Unused",
+"Custom Tangent",
+"Thin Translucent Surface Coverage",
+"Single Shading Model"
+],
+"out": [
+""
+]
+},
+"StrataLightFunction": {
+"group": "substrate",
+"path": "/Script/Engine.MaterialExpressionSubstrateLightFunction",
+"parent": "MaterialExpressionSubstrateLightFunction",
+"in": [
+"Color"
+],
+"out": [
+""
+]
+},
+"StrataMetalnessToDiffuseAlbedoF0": {
+"group": "substrate",
+"path": "/Script/Engine.MaterialExpressionSubstrateMetalnessToDiffuseAlbedoF0",
+"parent": "MaterialExpressionSubstrateMetalnessToDiffuseAlbedoF0",
+"in": [
+"BaseColor",
+"Metallic",
+"Specular"
+],
+"out": [
+"DiffuseAlbedo",
+"F0"
+]
+},
+"StrataPostProcess": {
+"group": "substrate",
+"path": "/Script/Engine.MaterialExpressionSubstratePostProcess",
+"parent": "MaterialExpressionSubstratePostProcess",
+"in": [
+"Color",
+"Opacity"
+],
+"out": [
+""
+]
+},
+"StrataSimpleClearCoatBSDF": {
+"group": "substrate",
+"path": "/Script/Engine.MaterialExpressionSubstrateSimpleClearCoatBSDF",
+"parent": "MaterialExpressionSubstrateSimpleClearCoatBSDF",
+"in": [
+"Diffuse Albedo",
+"F0",
+"Roughness",
+"Clear Coat Coverage",
+"Clear Coat Roughness",
+"Normal",
+"Emissive Color",
+"Bottom Normal"
+],
+"out": [
+""
+]
+},
+"StrataSingleLayerWaterBSDF": {
+"group": "substrate",
+"path": "/Script/Engine.MaterialExpressionSubstrateSingleLayerWaterBSDF",
+"parent": "MaterialExpressionSubstrateSingleLayerWaterBSDF",
+"in": [
+"BaseColor",
+"Metallic",
+"Specular",
+"Roughness",
+"Normal",
+"EmissiveColor",
+"TopMaterialOpacity",
+"WaterAlbedo",
+"WaterExtinction",
+"WaterPhaseG",
+"ColorScaleBehindWater"
+],
+"out": [
+""
+]
+},
+"StrataSlabBSDF": {
+"group": "substrate",
+"path": "/Script/Engine.MaterialExpressionSubstrateSlabBSDF",
+"parent": "MaterialExpressionSubstrateSlabBSDF",
+"in": [
+"Diffuse Albedo",
+"F0",
+"F90",
+"Roughness",
+"Anisotropy",
+"Normal",
+"Tangent",
+"SSS MFP",
+"SSS MFP Scale",
+"SSS Phase Anisotropy",
+"Emissive Color",
+"Second Roughness",
+"Second Roughness Weight",
+"Fuzz Roughness",
+"Fuzz Amount",
+"Fuzz Color",
+"Glint Density (Disabled)",
+"Glint UVs (Disabled)"
+],
+"out": [
+""
+]
+},
+"StrataThinFilm": {
+"group": "substrate",
+"path": "/Script/Engine.MaterialExpressionSubstrateThinFilm",
+"parent": "MaterialExpressionSubstrateThinFilm",
+"in": [
+"Normal",
+"F0",
+"F90",
+"Thickness",
+"IOR"
+],
+"out": [
+"Specular Color",
+"Edge Specular Color"
+]
+},
+"StrataTransmittanceToMFP": {
+"group": "substrate",
+"path": "/Script/Engine.MaterialExpressionSubstrateTransmittanceToMFP",
+"parent": "MaterialExpressionSubstrateTransmittanceToMFP",
+"in": [
+"TransmittanceColor",
+"Thickness"
+],
+"out": [
+"MFP",
+"Thickness"
+]
+},
+"StrataUI": {
+"group": "substrate",
+"path": "/Script/Engine.MaterialExpressionSubstrateUI",
+"parent": "MaterialExpressionSubstrateUI",
+"in": [
+"Color",
+"Opacity"
+],
+"out": [
+""
+]
+},
+"StrataUnlitBSDF": {
+"group": "substrate",
+"path": "/Script/Engine.MaterialExpressionSubstrateUnlitBSDF",
+"parent": "MaterialExpressionSubstrateUnlitBSDF",
+"in": [
+"EmissiveColor",
+"TransmittanceColor",
+"Normal"
+],
+"out": [
+""
+]
+},
+"StrataVerticalLayering": {
+"group": "substrate",
+"path": "/Script/Engine.MaterialExpressionSubstrateVerticalLayering",
+"parent": "MaterialExpressionSubstrateVerticalLayering",
+"in": [
+"Top",
+"Bottom",
+"Top Thickness"
+],
+"out": [
+""
+]
+},
+"StrataVolumetricFogCloudBSDF": {
+"group": "substrate",
+"path": "/Script/Engine.MaterialExpressionSubstrateVolumetricFogCloudBSDF",
+"parent": "MaterialExpressionSubstrateVolumetricFogCloudBSDF",
+"in": [
+"Albedo",
+"Extinction",
+"EmissiveColor",
+"AmbientOcclusion"
+],
+"out": [
+""
+]
+},
+"StrataWeight": {
+"group": "substrate",
+"path": "/Script/Engine.MaterialExpressionSubstrateWeight",
+"parent": "MaterialExpressionSubstrateWeight",
+"in": [
+"A",
+"Weight"
+],
+"out": [
+""
+]
+},
+"SubstrateAdd": {
+"group": "substrate",
+"path": "/Script/Engine.MaterialExpressionSubstrateAdd",
+"parent": "MaterialExpressionSubstrateBSDF",
+"in": [
+"A",
+"B"
+],
+"out": [
+""
+]
+},
+"SubstrateConvertMaterialAttributes": {
+"group": "substrate",
+"path": "/Script/Engine.MaterialExpressionSubstrateConvertMaterialAttributes",
+"parent": "MaterialExpressionSubstrateBSDF",
+"in": [
+"Attributes",
+"Water Scattering Coefficients (Water)",
+"Water Absorption Coefficients (Water)",
+"Water Phase G (Water)",
+"Color Scale BehindWater (Water)"
+],
+"out": [
+""
+]
+},
+"SubstrateConvertToDecal": {
+"group": "substrate",
+"path": "/Script/Engine.MaterialExpressionSubstrateConvertToDecal",
+"parent": "MaterialExpressionSubstrateBSDF",
+"in": [
+"DecalMaterial",
+"Coverage"
+],
+"out": [
+""
+]
+},
+"SubstrateEyeBSDF": {
+"group": "substrate",
+"path": "/Script/Engine.MaterialExpressionSubstrateEyeBSDF",
+"parent": "MaterialExpressionSubstrateBSDF",
+"in": [
+"DiffuseColor",
+"Roughness",
+"CorneaNormal",
+"IrisNormal",
+"IrisPlaneNormal",
+"IrisMask",
+"IrisDistance",
+"EmissiveColor"
+],
+"out": [
+""
+]
+},
+"SubstrateHairBSDF": {
+"group": "substrate",
+"path": "/Script/Engine.MaterialExpressionSubstrateHairBSDF",
+"parent": "MaterialExpressionSubstrateBSDF",
+"in": [
+"BaseColor",
+"Scatter",
+"Specular",
+"Roughness",
+"Backlit",
+"Tangent",
+"EmissiveColor"
+],
+"out": [
+""
+]
+},
+"SubstrateHazinessToSecondaryRoughness": {
+"group": "substrate",
+"path": "/Script/Engine.MaterialExpressionSubstrateHazinessToSecondaryRoughness",
+"parent": "MaterialExpressionSubstrateUtilityBase",
+"in": [
+"BaseRoughness",
+"Haziness"
+],
+"out": [
+"Second Roughness",
+"Second Roughness Weight"
+]
+},
+"SubstrateHorizontalMixing": {
+"group": "substrate",
+"path": "/Script/Engine.MaterialExpressionSubstrateHorizontalMixing",
+"parent": "MaterialExpressionSubstrateBSDF",
+"in": [
+"Background",
+"Foreground",
+"Mix"
+],
+"out": [
+""
+]
+},
+"SubstrateLightFunction": {
+"group": "substrate",
+"path": "/Script/Engine.MaterialExpressionSubstrateLightFunction",
+"parent": "MaterialExpressionSubstrateBSDF",
+"in": [
+"Color"
+],
+"out": [
+""
+]
+},
+"SubstrateMetalnessToDiffuseAlbedoF0": {
+"group": "substrate",
+"path": "/Script/Engine.MaterialExpressionSubstrateMetalnessToDiffuseAlbedoF0",
+"parent": "MaterialExpressionSubstrateUtilityBase",
+"in": [
+"BaseColor",
+"Metallic",
+"Specular"
+],
+"out": [
+"DiffuseAlbedo",
+"F0"
+]
+},
+"SubstratePostProcess": {
+"group": "substrate",
+"path": "/Script/Engine.MaterialExpressionSubstratePostProcess",
+"parent": "MaterialExpressionSubstrateBSDF",
+"in": [
+"Color",
+"Opacity"
+],
+"out": [
+""
+]
+},
+"SubstrateSelect": {
+"group": "substrate",
+"path": "/Script/Engine.MaterialExpressionSubstrateSelect",
+"parent": "MaterialExpressionSubstrateBSDF",
+"in": [
+"A",
+"B",
+"SelectValue"
+],
+"out": [
+""
+]
+},
+"SubstrateShadingModels": {
+"group": "substrate",
+"path": "/Script/Engine.MaterialExpressionSubstrateShadingModels",
+"parent": "MaterialExpressionSubstrateBSDF",
+"in": [
+"BaseColor",
+"Metallic",
+"Specular",
+"Roughness",
+"Anisotropy",
+"Emissive Color",
+"Normal",
+"Tangent",
+"Subsurface Color",
+"Unused",
+"Unused",
+"Opacity",
+"Thin Translucent Transmittance Color",
+"Water Scattering Coefficients",
+"Water Absorption Coefficients",
+"Water Phase G",
+"Color Scale BehindWater",
+"Unused",
+"Custom Tangent",
+"Thin Translucent Surface Coverage",
+"Single Shading Model"
+],
+"out": [
+""
+]
+},
+"SubstrateSimpleClearCoatBSDF": {
+"group": "substrate",
+"path": "/Script/Engine.MaterialExpressionSubstrateSimpleClearCoatBSDF",
+"parent": "MaterialExpressionSubstrateBSDF",
+"in": [
+"Diffuse Albedo",
+"F0",
+"Roughness",
+"Clear Coat Coverage",
+"Clear Coat Roughness",
+"Normal",
+"Emissive Color",
+"Bottom Normal"
+],
+"out": [
+""
+]
+},
+"SubstrateSingleLayerWaterBSDF": {
+"group": "substrate",
+"path": "/Script/Engine.MaterialExpressionSubstrateSingleLayerWaterBSDF",
+"parent": "MaterialExpressionSubstrateBSDF",
+"in": [
+"BaseColor",
+"Metallic",
+"Specular",
+"Roughness",
+"Normal",
+"EmissiveColor",
+"TopMaterialOpacity",
+"WaterAlbedo",
+"WaterExtinction",
+"WaterPhaseG",
+"ColorScaleBehindWater"
+],
+"out": [
+""
+]
+},
+"SubstrateSlabBSDF": {
+"group": "substrate",
+"path": "/Script/Engine.MaterialExpressionSubstrateSlabBSDF",
+"parent": "MaterialExpressionSubstrateBSDF",
+"in": [
+"Diffuse Albedo",
+"F0",
+"F90",
+"Roughness",
+"Anisotropy",
+"Normal",
+"Tangent",
+"SSS MFP",
+"SSS MFP Scale",
+"SSS Phase Anisotropy",
+"Emissive Color",
+"Second Roughness",
+"Second Roughness Weight",
+"Fuzz Roughness",
+"Fuzz Amount",
+"Fuzz Color",
+"Glint Density (Disabled)",
+"Glint UVs (Disabled)"
+],
+"out": [
+""
+]
+},
+"SubstrateThinFilm": {
+"group": "substrate",
+"path": "/Script/Engine.MaterialExpressionSubstrateThinFilm",
+"parent": "MaterialExpressionSubstrateUtilityBase",
+"in": [
+"Normal",
+"F0",
+"F90",
+"Thickness",
+"IOR"
+],
+"out": [
+"Specular Color",
+"Edge Specular Color"
+]
+},
+"SubstrateToonBSDF": {
+"group": "substrate",
+"path": "/Script/Engine.MaterialExpressionSubstrateToonBSDF",
+"parent": "MaterialExpressionSubstrateBSDF",
+"in": [
+"BaseColor",
+"Metallic",
+"Specular",
+"Roughness",
+"Normal",
+"EmissiveColor",
+"PatternUVs",
+"Anisotropy",
+"Tangent"
+],
+"out": [
+""
+]
+},
+"SubstrateTransmittanceToMFP": {
+"group": "substrate",
+"path": "/Script/Engine.MaterialExpressionSubstrateTransmittanceToMFP",
+"parent": "MaterialExpressionSubstrateUtilityBase",
+"in": [
+"TransmittanceColor",
+"Thickness"
+],
+"out": [
+"MFP",
+"Thickness"
+]
+},
+"SubstrateUI": {
+"group": "substrate",
+"path": "/Script/Engine.MaterialExpressionSubstrateUI",
+"parent": "MaterialExpressionSubstrateBSDF",
+"in": [
+"Color",
+"Opacity"
+],
+"out": [
+""
+]
+},
+"SubstrateUnlitBSDF": {
+"group": "substrate",
+"path": "/Script/Engine.MaterialExpressionSubstrateUnlitBSDF",
+"parent": "MaterialExpressionSubstrateBSDF",
+"in": [
+"EmissiveColor",
+"TransmittanceColor",
+"Normal"
+],
+"out": [
+""
+]
+},
+"SubstrateVerticalLayering": {
+"group": "substrate",
+"path": "/Script/Engine.MaterialExpressionSubstrateVerticalLayering",
+"parent": "MaterialExpressionSubstrateBSDF",
+"in": [
+"Top",
+"Bottom",
+"Top Thickness"
+],
+"out": [
+""
+]
+},
+"SubstrateVolumetricFogCloudBSDF": {
+"group": "substrate",
+"path": "/Script/Engine.MaterialExpressionSubstrateVolumetricFogCloudBSDF",
+"parent": "MaterialExpressionSubstrateBSDF",
+"in": [
+"Albedo",
+"Extinction",
+"EmissiveColor",
+"AmbientOcclusion"
+],
+"out": [
+""
+]
+},
+"SubstrateWeight": {
+"group": "substrate",
+"path": "/Script/Engine.MaterialExpressionSubstrateWeight",
+"parent": "MaterialExpressionSubstrateBSDF",
+"in": [
+"A",
+"Weight"
+],
+"out": [
+""
+]
+},
+"MaterialXAppend3Vector": {
+"group": "materialx",
+"path": "/Script/InterchangeImport.MaterialExpressionMaterialXAppend3Vector",
+"parent": "MaterialExpression",
+"in": [
+"A",
+"B",
+"C"
+],
+"out": [
+""
+]
+},
+"MaterialXAppend4Vector": {
+"group": "materialx",
+"path": "/Script/InterchangeImport.MaterialExpressionMaterialXAppend4Vector",
+"parent": "MaterialExpression",
+"in": [
+"A",
+"B",
+"C",
+"D"
+],
+"out": [
+""
+]
+},
+"MaterialXBurn": {
+"group": "materialx",
+"path": "/Script/InterchangeImport.MaterialExpressionMaterialXBurn",
+"parent": "MaterialExpression",
+"in": [
+"A",
+"B",
+"Alpha"
+],
+"out": [
+""
+]
+},
+"MaterialXContrast": {
+"group": "materialx",
+"path": "/Script/InterchangeImport.MaterialExpressionMaterialXContrast",
+"parent": "MaterialExpression",
+"in": [
+"None",
+"Amount",
+"Pivot"
+],
+"out": [
+""
+]
+},
+"MaterialXDifference": {
+"group": "materialx",
+"path": "/Script/InterchangeImport.MaterialExpressionMaterialXDifference",
+"parent": "MaterialExpression",
+"in": [
+"A",
+"B",
+"Alpha"
+],
+"out": [
+""
+]
+},
+"MaterialXDisjointOver": {
+"group": "materialx",
+"path": "/Script/InterchangeImport.MaterialExpressionMaterialXDisjointOver",
+"parent": "MaterialExpression",
+"in": [
+"A",
+"B",
+"Alpha"
+],
+"out": [
+""
+]
+},
+"MaterialXDodge": {
+"group": "materialx",
+"path": "/Script/InterchangeImport.MaterialExpressionMaterialXDodge",
+"parent": "MaterialExpression",
+"in": [
+"A",
+"B",
+"Alpha"
+],
+"out": [
+""
+]
+},
+"MaterialXExponential": {
+"group": "materialx",
+"path": "/Script/Engine.MaterialExpressionExponential",
+"parent": "MaterialExpressionExponential",
+"in": [
+"None"
+],
+"out": [
+""
+]
+},
+"MaterialXFractal": {
+"group": "materialx",
+"path": "/Script/InterchangeImport.MaterialExpressionMaterialXFractal",
+"parent": "MaterialExpression",
+"in": [
+"Position",
+"Amplitude",
+"Octaves",
+"Lacunarity",
+"Diminish"
+],
+"out": [
+"R",
+"RG",
+"RGB",
+"RGBA"
+]
+},
+"MaterialXFractal3D": {
+"group": "materialx",
+"path": "/Script/InterchangeImport.MaterialExpressionMaterialXFractal",
+"parent": "MaterialExpressionMaterialXFractal",
+"in": [
+"Position",
+"Amplitude",
+"Octaves",
+"Lacunarity",
+"Diminish"
+],
+"out": [
+"R",
+"RG",
+"RGB",
+"RGBA"
+]
+},
+"MaterialXHsvToRgb": {
+"group": "materialx",
+"path": "/Script/Engine.MaterialExpressionHsvToRgb",
+"parent": "MaterialExpressionHsvToRgb",
+"in": [
+"None"
+],
+"out": [
+""
+]
+},
+"MaterialXLength": {
+"group": "materialx",
+"path": "/Script/Engine.MaterialExpressionLength",
+"parent": "MaterialExpressionLength",
+"in": [
+"None"
+],
+"out": [
+""
+]
+},
+"MaterialXLogarithm": {
+"group": "materialx",
+"path": "/Script/Engine.MaterialExpressionLogarithm",
+"parent": "MaterialExpressionLogarithm",
+"in": [
+"None"
+],
+"out": [
+""
+]
+},
+"MaterialXLuminance": {
+"group": "materialx",
+"path": "/Script/InterchangeImport.MaterialExpressionMaterialXLuminance",
+"parent": "MaterialExpression",
+"in": [
+"None"
+],
+"out": [
+""
+]
+},
+"MaterialXMask": {
+"group": "materialx",
+"path": "/Script/InterchangeImport.MaterialExpressionMaterialXMask",
+"parent": "MaterialExpression",
+"in": [
+"A",
+"B",
+"Alpha"
+],
+"out": [
+""
+]
+},
+"MaterialXMatte": {
+"group": "materialx",
+"path": "/Script/InterchangeImport.MaterialExpressionMaterialXMatte",
+"parent": "MaterialExpression",
+"in": [
+"A",
+"B",
+"Alpha"
+],
+"out": [
+""
+]
+},
+"MaterialXMinus": {
+"group": "materialx",
+"path": "/Script/InterchangeImport.MaterialExpressionMaterialXMinus",
+"parent": "MaterialExpression",
+"in": [
+"A",
+"B",
+"Alpha"
+],
+"out": [
+""
+]
+},
+"MaterialXMod": {
+"group": "materialx",
+"path": "/Script/InterchangeImport.MaterialExpressionMaterialXMod",
+"parent": "MaterialExpression",
+"in": [
+"A",
+"B"
+],
+"out": [
+""
+]
+},
+"MaterialXOver": {
+"group": "materialx",
+"path": "/Script/InterchangeImport.MaterialExpressionMaterialXOver",
+"parent": "MaterialExpression",
+"in": [
+"A",
+"B",
+"Alpha"
+],
+"out": [
+""
+]
+},
+"MaterialXOverlay": {
+"group": "materialx",
+"path": "/Script/InterchangeImport.MaterialExpressionMaterialXOverlay",
+"parent": "MaterialExpression",
+"in": [
+"A",
+"B",
+"Alpha"
+],
+"out": [
+""
+]
+},
+"MaterialXPlace2D": {
+"group": "materialx",
+"path": "/Script/InterchangeImport.MaterialExpressionMaterialXPlace2D",
+"parent": "MaterialExpression",
+"in": [
+"UVs",
+"Pivot",
+"Scale",
+"Offset",
+"RotationAngle"
+],
+"out": [
+""
+]
+},
+"MaterialXPlus": {
+"group": "materialx",
+"path": "/Script/InterchangeImport.MaterialExpressionMaterialXPlus",
+"parent": "MaterialExpression",
+"in": [
+"A",
+"B",
+"Alpha"
+],
+"out": [
+""
+]
+},
+"MaterialXPremult": {
+"group": "materialx",
+"path": "/Script/InterchangeImport.MaterialExpressionMaterialXPremult",
+"parent": "MaterialExpression",
+"in": [
+"None"
+],
+"out": [
+""
+]
+},
+"MaterialXRamp4": {
+"group": "materialx",
+"path": "/Script/InterchangeImport.MaterialExpressionMaterialXRamp4",
+"parent": "MaterialExpression",
+"in": [
+"UVs",
+"A",
+"B",
+"C",
+"D"
+],
+"out": [
+""
+]
+},
+"MaterialXRampLeftRight": {
+"group": "materialx",
+"path": "/Script/InterchangeImport.MaterialExpressionMaterialXRampLeftRight",
+"parent": "MaterialExpression",
+"in": [
+"UVs",
+"A",
+"B"
+],
+"out": [
+""
+]
+},
+"MaterialXRampTopBottom": {
+"group": "materialx",
+"path": "/Script/InterchangeImport.MaterialExpressionMaterialXRampTopBottom",
+"parent": "MaterialExpression",
+"in": [
+"UVs",
+"A",
+"B"
+],
+"out": [
+""
+]
+},
+"MaterialXRange": {
+"group": "materialx",
+"path": "/Script/InterchangeImport.MaterialExpressionMaterialXRange",
+"parent": "MaterialExpression",
+"in": [
+"None",
+"InputLow",
+"InputHigh",
+"TargetLow",
+"TargetHigh",
+"Gamma",
+"Clamp"
+],
+"out": [
+""
+]
+},
+"MaterialXRemap": {
+"group": "materialx",
+"path": "/Script/InterchangeImport.MaterialExpressionMaterialXRemap",
+"parent": "MaterialExpression",
+"in": [
+"None",
+"InputLow",
+"InputHigh",
+"TargetLow",
+"TargetHigh"
+],
+"out": [
+""
+]
+},
+"MaterialXRgbToHsv": {
+"group": "materialx",
+"path": "/Script/Engine.MaterialExpressionRgbToHsv",
+"parent": "MaterialExpressionRgbToHsv",
+"in": [
+"None"
+],
+"out": [
+""
+]
+},
+"MaterialXRotate2D": {
+"group": "materialx",
+"path": "/Script/InterchangeImport.MaterialExpressionMaterialXRotate2D",
+"parent": "MaterialExpression",
+"in": [
+"None",
+"RotationAngle"
+],
+"out": [
+""
+]
+},
+"MaterialXScreen": {
+"group": "materialx",
+"path": "/Script/InterchangeImport.MaterialExpressionMaterialXScreen",
+"parent": "MaterialExpression",
+"in": [
+"A",
+"B",
+"Alpha"
+],
+"out": [
+""
+]
+},
+"MaterialXSplitLeftRight": {
+"group": "materialx",
+"path": "/Script/InterchangeImport.MaterialExpressionMaterialXSplitLeftRight",
+"parent": "MaterialExpression",
+"in": [
+"UVs",
+"A",
+"B",
+"Center"
+],
+"out": [
+""
+]
+},
+"MaterialXSplitTopBottom": {
+"group": "materialx",
+"path": "/Script/InterchangeImport.MaterialExpressionMaterialXSplitTopBottom",
+"parent": "MaterialExpression",
+"in": [
+"UVs",
+"A",
+"B",
+"Center"
+],
+"out": [
+""
+]
+},
+"MaterialXSwizzle": {
+"group": "materialx",
+"path": "/Script/InterchangeImport.MaterialExpressionMaterialXSwizzle",
+"parent": "MaterialExpression",
+"in": [
+"None"
+],
+"out": [
+""
+]
+},
+"MaterialXTextureSampleParameterBlur": {
+"group": "materialx",
+"path": "/Script/InterchangeImport.MaterialExpressionMaterialXTextureSampleParameterBlur",
+"parent": "MaterialExpressionTextureSampleParameter2D",
+"in": [
+"UVs",
+"Apply View MipBias"
+],
+"out": [
+"RGB",
+"R",
+"G",
+"B",
+"A",
+"RGBA"
+]
+},
+"MaterialXUnpremult": {
+"group": "materialx",
+"path": "/Script/InterchangeImport.MaterialExpressionMaterialXUnpremult",
+"parent": "MaterialExpression",
+"in": [
+"None"
+],
+"out": [
+""
+]
+},
+"LandscapeLayerBlend": {
+"group": "landscape",
+"path": "/Script/Landscape.MaterialExpressionLandscapeLayerBlend",
+"parent": "MaterialExpression",
+"in": [],
+"out": [
+""
+]
+},
+"LandscapeLayerCoords": {
+"group": "landscape",
+"path": "/Script/Landscape.MaterialExpressionLandscapeLayerCoords",
+"parent": "MaterialExpression",
+"in": [],
+"out": [
+""
+]
+},
+"LandscapeLayerSample": {
+"group": "landscape",
+"path": "/Script/Landscape.MaterialExpressionLandscapeLayerSample",
+"parent": "MaterialExpression",
+"in": [],
+"out": [
+""
+]
+},
+"LandscapeLayerSwitch": {
+"group": "landscape",
+"path": "/Script/Landscape.MaterialExpressionLandscapeLayerSwitch",
+"parent": "MaterialExpression",
+"in": [
+"LayerUsed",
+"LayerNotUsed"
+],
+"out": [
+""
+]
+},
+"LandscapeLayerWeight": {
+"group": "landscape",
+"path": "/Script/Landscape.MaterialExpressionLandscapeLayerWeight",
+"parent": "MaterialExpression",
+"in": [
+"Base",
+"Layer"
+],
+"out": [
+""
+]
+},
+"LandscapeVisibilityMask": {
+"group": "landscape",
+"path": "/Script/Landscape.MaterialExpressionLandscapeVisibilityMask",
+"parent": "MaterialExpression",
+"in": [],
+"out": [
+""
+]
+},
+"SpeedTree": {
+"group": "landscape",
+"path": "/Script/Engine.MaterialExpressionSpeedTree",
+"parent": "MaterialExpression",
+"in": [
+"GeometryInput",
+"WindInput",
+"LODInput",
+"ExtraBendWS"
+],
+"out": [
+""
+]
+},
+"TerrainLayerCoords": {
+"group": "landscape",
+"path": "/Script/Landscape.MaterialExpressionLandscapeLayerCoords",
+"parent": "MaterialExpressionLandscapeLayerCoords",
+"in": [],
+"out": [
+""
+]
+},
+"TerrainLayerSwitch": {
+"group": "landscape",
+"path": "/Script/Landscape.MaterialExpressionLandscapeLayerSwitch",
+"parent": "MaterialExpressionLandscapeLayerSwitch",
+"in": [
+"LayerUsed",
+"LayerNotUsed"
+],
+"out": [
+""
+]
+},
+"TerrainLayerWeight": {
+"group": "landscape",
+"path": "/Script/Landscape.MaterialExpressionLandscapeLayerWeight",
+"parent": "MaterialExpressionLandscapeLayerWeight",
+"in": [
+"Base",
+"Layer"
+],
+"out": [
+""
+]
+},
+"MeshPaintTextureCoordinateIndex": {
+"group": "virtualtex",
+"path": "/Script/Engine.MaterialExpressionMeshPaintTextureCoordinateIndex",
+"parent": "MaterialExpressionExternalCodeBase",
+"in": [],
+"out": [
+""
+]
+},
+"MeshPaintTextureObject": {
+"group": "virtualtex",
+"path": "/Script/Engine.MaterialExpressionMeshPaintTextureObject",
+"parent": "MaterialExpressionExternalCodeBase",
+"in": [],
+"out": [
+""
+]
+},
+"MeshPaintTextureReplace": {
+"group": "virtualtex",
+"path": "/Script/Engine.MaterialExpressionMeshPaintTextureReplace",
+"parent": "MaterialExpression",
+"in": [
+"Default",
+"MeshPaintTexture"
+],
+"out": [
+""
+]
+},
+"RuntimeVirtualTextureCustomData": {
+"group": "virtualtex",
+"path": "/Script/Engine.MaterialExpressionRuntimeVirtualTextureCustomData",
+"parent": "MaterialExpression",
+"in": [],
+"out": [
+""
+]
+},
+"RuntimeVirtualTextureReplace": {
+"group": "virtualtex",
+"path": "/Script/Engine.MaterialExpressionRuntimeVirtualTextureReplace",
+"parent": "MaterialExpression",
+"in": [
+"Default",
+"VirtualTextureOutput"
+],
+"out": [
+""
+]
+},
+"RuntimeVirtualTextureSample": {
+"group": "virtualtex",
+"path": "/Script/Engine.MaterialExpressionRuntimeVirtualTextureSample",
+"parent": "MaterialExpression",
+"in": [
+"UVs",
+"World Position"
+],
+"out": [
+"BaseColor",
+"Specular",
+"Roughness",
+"Normal",
+"WorldHeight",
+"Mask",
+"Displacement",
+"Mask4"
+]
+},
+"RuntimeVirtualTextureSampleParameter": {
+"group": "virtualtex",
+"path": "/Script/Engine.MaterialExpressionRuntimeVirtualTextureSampleParameter",
+"parent": "MaterialExpressionRuntimeVirtualTextureSample",
+"in": [
+"UVs",
+"World Position"
+],
+"out": [
+"BaseColor",
+"Specular",
+"Roughness",
+"Normal",
+"WorldHeight",
+"Mask",
+"Displacement",
+"Mask4"
+]
+},
+"TextureCollection": {
+"group": "virtualtex",
+"path": "/Script/Engine.MaterialExpressionTextureCollection",
+"parent": "MaterialExpression",
+"in": [],
+"out": [
+"TextureCollection",
+"TextureCount"
+]
+},
+"TextureCollectionParameter": {
+"group": "virtualtex",
+"path": "/Script/Engine.MaterialExpressionTextureCollectionParameter",
+"parent": "MaterialExpressionTextureCollection",
+"in": [],
+"out": [
+"TextureCollection",
+"TextureCount"
+]
+},
+"VirtualTextureFeatureSwitch": {
+"group": "virtualtex",
+"path": "/Script/Engine.MaterialExpressionVirtualTextureFeatureSwitch",
+"parent": "MaterialExpression",
+"in": [
+"No",
+"Yes"
+],
+"out": [
+""
+]
+},
+"EvalPhysicsIntegerField": {
+"group": "physics",
+"path": "/Script/Engine.MaterialExpressionEvalPhysicsIntegerField",
+"parent": "MaterialExpressionSamplePhysicsIntegerField",
+"in": [
+"World Position"
+],
+"out": [
+""
+]
+},
+"EvalPhysicsScalarField": {
+"group": "physics",
+"path": "/Script/Engine.MaterialExpressionEvalPhysicsScalarField",
+"parent": "MaterialExpressionSamplePhysicsScalarField",
+"in": [
+"World Position"
+],
+"out": [
+""
+]
+},
+"EvalPhysicsVectorField": {
+"group": "physics",
+"path": "/Script/Engine.MaterialExpressionEvalPhysicsVectorField",
+"parent": "MaterialExpressionSamplePhysicsVectorField",
+"in": [
+"World Position"
+],
+"out": [
+""
+]
+},
+"NeuralNetworkInput": {
+"group": "physics",
+"path": "/Script/Engine.MaterialExpressionNeuralNetworkInput",
+"parent": "MaterialExpressionCustomOutput",
+"in": [
+"UVs",
+"Input0",
+"Mask"
+],
+"out": []
+},
+"SamplePhysicsIntegerField": {
+"group": "physics",
+"path": "/Script/Engine.MaterialExpressionSamplePhysicsIntegerField",
+"parent": "MaterialExpression",
+"in": [
+"World Position"
+],
+"out": [
+""
+]
+},
+"SamplePhysicsScalarField": {
+"group": "physics",
+"path": "/Script/Engine.MaterialExpressionSamplePhysicsScalarField",
+"parent": "MaterialExpression",
+"in": [
+"World Position"
+],
+"out": [
+""
+]
+},
+"SamplePhysicsVectorField": {
+"group": "physics",
+"path": "/Script/Engine.MaterialExpressionSamplePhysicsVectorField",
+"parent": "MaterialExpression",
+"in": [
+"World Position"
+],
+"out": [
+""
+]
+},
+"FunctionInput": {
+"group": "util",
+"path": "/Script/Engine.MaterialExpressionFunctionInput",
+"parent": "MaterialExpression",
+"in": [
+"Preview"
+],
+"out": [
+""
+]
+},
+"MaterialCache": {
+"group": "util",
+"path": "/Script/Engine.MaterialExpressionMaterialCache",
+"parent": "MaterialExpressionCustomOutput",
+"in": [
+"BaseColor",
+"Roughness",
+"Normal",
+"Specular",
+"Metallic",
+"Opacity"
+],
+"out": [
+"BaseColor",
+"Roughness",
+"Normal",
+"Specular",
+"Metallic",
+"Opacity"
+]
+},
+"MaterialFunctionCall": {
+"group": "util",
+"path": "/Script/Engine.MaterialExpressionMaterialFunctionCall",
+"parent": "MaterialExpression",
+"in": [],
+"out": []
+},
+"MaterialProxyReplace": {
+"group": "util",
+"path": "/Script/Engine.MaterialExpressionMaterialProxyReplace",
+"parent": "MaterialExpression",
+"in": [
+"Realtime",
+"MaterialProxy"
+],
+"out": [
+""
+]
+},
+"MaterialSample": {
+"group": "util",
+"path": "/Script/Engine.MaterialExpressionMaterialSample",
+"parent": "MaterialExpression",
+"in": [],
+"out": [
+""
+]
+},
+"NamedRerouteDeclaration": {
+"group": "util",
+"path": "/Script/Engine.MaterialExpressionNamedRerouteDeclaration",
+"parent": "MaterialExpressionNamedRerouteBase",
+"in": [
+"None"
+],
+"out": [
+""
+]
+},
+"NamedRerouteUsage": {
+"group": "util",
+"path": "/Script/Engine.MaterialExpressionNamedRerouteUsage",
+"parent": "MaterialExpressionNamedRerouteBase",
+"in": [],
+"out": [
+""
+]
+},
+"Reroute": {
+"group": "util",
+"path": "/Script/Engine.MaterialExpressionReroute",
+"parent": "MaterialExpressionRerouteBase",
+"in": [
+"None"
+],
+"out": [
+""
+]
+}
+}
