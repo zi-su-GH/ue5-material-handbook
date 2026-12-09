@@ -2,16 +2,16 @@
 # -*- coding: utf-8 -*-
 """材质函数分册生成器。
 
-D 系列（D_材质函数/）：手写，编号与文件名在此硬编码，脚本不覆盖已存在的 D 篇。
-E 系列（E_材质函数/）：自动生成，只含路径与目录，正文待补。
+数据源：
+  _tools/data/mf_full.json      —— 481 个函数的实读数据（引脚、默认值、描述、内部调用）
+  _tools/data/mf_d_select.json  —— D 名单与入选依据（按规则算出，可复现）
+  cache/mf_cn.py                —— D 篇的中文名与用途句
 
-产出：
-  E_材质函数/E001_*.md ...
-  00_总纲/0I_材质函数索引.md 的 D/E 两张表（auto 块）
+D_常用函数（83 篇）：引脚表 + 引擎描述 + 用途句
+E_函数清单（398 篇）：路径 + 引脚名，用途待补
 
 用法:
-  python _tools/gen_mf.py           生成缺的 E 篇 + 刷新 0I 表
-  python _tools/gen_mf.py --dry     只报数量
+  python _tools/gen_mf.py
 """
 import json
 import os
@@ -19,42 +19,69 @@ import re
 import sys
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-SCAN = os.path.join(ROOT, "_tools", "data", "mf_scan.json")
-D_DIR = os.path.join(ROOT, "D_材质函数")
-E_DIR = os.path.join(ROOT, "E_材质函数")
+DATA = os.path.join(ROOT, "_tools", "data")
+D_DIR = os.path.join(ROOT, "D_常用函数")
+E_DIR = os.path.join(ROOT, "E_函数清单")
 IDX = os.path.join(ROOT, "00_总纲", "0I_材质函数索引.md")
 
-# D 系列：常用函数，手写。name, 中文名, 所在目录（不含 .uasset）
-D_LIST = [
-    ("WorldAlignedTexture", "世界对齐纹理", "Engine_MaterialFunctions01/Texturing"),
-    ("WorldAlignedNormal", "世界对齐法线", "Engine_MaterialFunctions01/Texturing"),
-    ("ParallaxOcclusionMapping", "视差遮蔽映射", "Engine_MaterialFunctions01/Texturing"),
-    ("DetailTexturing", "细节纹理", "Engine_MaterialFunctions01/Texturing"),
-    ("TriplanarCameraVector", "三平面相机向量", "Engine_MaterialFunctions01/Texturing"),
-    ("TextureCropping", "纹理裁剪", "Engine_MaterialFunctions01/Texturing"),
-    ("FlattenNormal", "压平法线", "Engine_MaterialFunctions01/Texturing"),
-    ("LinearGradient", "线性渐变", "Engine_MaterialFunctions01/Gradient"),
-    ("RadialGradientExponential", "指数径向渐变", "Engine_MaterialFunctions01/Gradient"),
-    ("CheapContrast", "廉价对比度", "Engine_MaterialFunctions01/ImageAdjustment"),
-]
+TYPE_MAP = {"VECTOR3": "Vector3", "VECTOR2": "Vector2", "VECTOR4": "Vector4",
+            "SCALAR": "Scalar", "TEXTURE2D": "Texture2D", "STATICBOOL": "StaticBool",
+            "MATERIALATTRIBUTES": "MaterialAttributes", "TEXTURE2DARRAY": "Texture2DArray",
+            "TEXTURECUBE": "TextureCube", "TEXTUREEXTERNAL": "TextureExternal",
+            "VOLUMETEXTURE": "VolumeTexture", "SPARSEVOLUMETEXTURE": "SparseVolumeTexture"}
 
-E_BODY = """# {no} · {name}
+D_BODY = """# {no} · {cn} {en}
 
-> 路径 `/Engine/Functions/{rel}`
-> 目录 `{dir}`
-> 一句话：自动生成条目，用途待补。
+> 路径 `{pkg}`
+> 目录 `{dir}` · {nin} 入 {nout} 出 · {nodes} 个内部节点
+> 引擎描述：{desc}
+> 入选依据：{why}
+
+---
 
 ## 1. 用途
 
-> 自动生成条目。这是引擎自带的材质函数，本页只有路径与所在目录，用途、输入输出待补。
+{purpose}
 
-## 2. 输入输出
+## 2. 输入引脚（实读）
 
-> 待实读（`get_material_info info=function`）。
+{inputs}
 
-## 3. 坑与自检
+## 3. 输出引脚（实读）
 
-> 调参经验待补。
+{outputs}
+
+## 4. 备注
+
+说明列为空表示引擎没有填那条引脚说明，不是抓漏。配法与坑待补。
+
+---
+
+*引脚、默认值、描述、节点数实读于 UE 5.8.4 · 配法与坑待补*
+"""
+
+E_BODY = """# {no} · {name}
+
+> 路径 `{pkg}`
+> 目录 `{dir}` · {nin} 入 {nout} 出 · {nodes} 个内部节点
+
+## 1. 用途
+
+> 自动生成条目。引脚名已有，用途解读待补。
+
+## 2. 引脚
+
+### 输入
+
+| 引脚 | 类型 |
+|---|---|
+{inputs}
+
+### 输出
+
+| 引脚 |
+|---|
+{outputs}
 
 ---
 
@@ -62,36 +89,52 @@ E_BODY = """# {no} · {name}
 """
 
 
-def scan():
-    rows = json.load(open(SCAN, encoding="utf-8"))
-    return rows
+def load(name):
+    return json.load(open(os.path.join(DATA, name), encoding="utf-8"))
 
 
-def build_e(rows):
-    """排除 D 名单与同名副本，按 目录 → 函数名 排序编号。"""
-    d_names = {n for n, _, _ in D_LIST}
-    seen = set()
-    out = []
-    for r in sorted(rows, key=lambda x: (x["dir"], x["name"])):
-        if r["name"] in d_names or r["name"] in seen:
-            continue
-        seen.add(r["name"])
-        out.append(r)
-    return out
+def dir_of(pkg):
+    return pkg.replace("/Engine/Functions/", "").rsplit("/", 1)[0]
 
 
-def names_table_d():
-    rows = ["| 编号 | 函数 | 中文名 | 目录 |", "|---|---|---|---|"]
-    for i, (name, cn, d) in enumerate(D_LIST, 1):
-        rows.append(f"| [{i:03d}](../D_材质函数/D{i:03d}_{cn}_{name}.md) | `{name}` | {cn} | `{d}` |")
-    return "\n".join(rows)
+def real_inputs(r):
+    return [x for x in r["inputs"] if not x["n"].startswith("---")]
 
 
-def names_table_e(entries):
-    rows = ["| 编号 | 函数 | 目录 |", "|---|---|---|"]
-    for i, r in enumerate(entries, 1):
-        rows.append(f"| E{i:03d} | `{r['name']}` | `{r['dir']}` |")
-    return "\n".join(rows)
+def fmt_default(d):
+    if not d:
+        return "—"
+    vals = d[:4]
+    if len(set(vals)) == 1:
+        return f"`{vals[0]:g}`"
+    return "`(" + ", ".join(f"{v:g}" for v in vals) + ")`"
+
+
+def escape(s):
+    return (s or "").replace("|", "\\|").replace("\n", " ").strip()
+
+
+def inputs_table(ins):
+    rows = [r for r in ins if not r["n"].startswith("---")]
+    if not rows:
+        return "无输入引脚。"
+    out = ["| 引脚 | 类型 | 默认 | 说明 |", "|---|---|---|---|"]
+    for r in rows:
+        t = TYPE_MAP.get(r["t"], r["t"].title())
+        no_default = t in ("Texture2D", "Texture2DArray", "TextureCube", "VolumeTexture",
+                           "MaterialAttributes", "SparseVolumeTexture")
+        d = "—" if no_default else fmt_default(r["d"])
+        out.append(f"| `{r['n']}` | {t} | {d} | {escape(r['x']) or '—'} |")
+    return "\n".join(out)
+
+
+def outputs_table(outs):
+    if not outs:
+        return "无输出引脚。"
+    out = ["| 引脚 | 说明 |", "|---|---|"]
+    for r in outs:
+        out.append(f"| `{r['n']}` | {escape(r['x']) or '—'} |")
+    return "\n".join(out)
 
 
 def fill_auto(path, mapping):
@@ -108,26 +151,64 @@ def fill_auto(path, mapping):
 
 
 def main():
-    dry = "--dry" in sys.argv
-    rows = scan()
-    entries = build_e(rows)
-    if dry:
-        print(f"扫描 {len(rows)}，D {len(D_LIST)}，E 待生成 {len(entries)}")
-        return 0
+    rows = {r["name"]: r for r in load("mf_full.json")}
+    sel = load("mf_d_select.json")
+    d_names = sorted(sel["names"], key=lambda n: (dir_of(rows[n]["pkg"]), n))
+    dset = set(d_names)
+    e_names = sorted([n for n in rows if n not in dset],
+                     key=lambda n: (dir_of(rows[n]["pkg"]), n))
 
+    try:
+        sys.path.insert(0, DATA)
+        from mf_cn import CN
+    except Exception as e:
+        print("  [WARN] 中文名表加载失败:", e)
+        CN = {}
+
+    os.makedirs(D_DIR, exist_ok=True)
     os.makedirs(E_DIR, exist_ok=True)
-    written = 0
-    for i, r in enumerate(entries, 1):
-        no = f"E{i:03d}"
-        fname = f"{no}_{r['name']}.md"
-        path = os.path.join(E_DIR, fname)
-        if os.path.exists(path):
-            continue
-        with open(path, "w", encoding="utf-8", newline="") as f:
-            f.write(E_BODY.format(no=no, name=r["name"], rel=r["rel"], dir=r["dir"]))
-        written += 1
 
-    new_idx = fill_auto(IDX, {"d": names_table_d(), "e": names_table_e(entries)})
+    written_d = written_e = 0
+    d_rows = ["| 编号 | 函数 | 中文名 | 入/出 | 节点 | 目录 |", "|---|---|---|---|---|---|"]
+    for i, n in enumerate(d_names, 1):
+        r = rows[n]
+        no = f"D{i:03d}"
+        cn, purpose = CN.get(n, (n, "待补"))
+        why = sel["why"].get(n, "人工判断")
+        fname = f"{no}_{cn}_{n}.md"
+        path = os.path.join(D_DIR, fname)
+        ins = real_inputs(r)
+        if not os.path.exists(path):
+            body = D_BODY.format(
+                no=no, cn=cn, en=n, pkg=r["pkg"], dir=dir_of(r["pkg"]),
+                nin=len(ins), nout=len(r["outputs"]), nodes=r["nodes"],
+                desc=escape(r["desc"]) or "（引擎未填）", why=why,
+                purpose=purpose, inputs=inputs_table(r["inputs"]),
+                outputs=outputs_table(r["outputs"]))
+            open(path, "w", encoding="utf-8", newline="").write(body)
+            written_d += 1
+        d_rows.append(f"| [{no}](../D_常用函数/{fname}) | `{n}` | {cn} | "
+                      f"{len(ins)}/{len(r['outputs'])} | {r['nodes']} | `{dir_of(r['pkg'])}` |")
+
+    e_rows = ["| 编号 | 函数 | 入/出 | 目录 |", "|---|---|---|---|"]
+    for i, n in enumerate(e_names, 1):
+        r = rows[n]
+        no = f"E{i:03d}"
+        fname = f"{no}_{n}.md"
+        path = os.path.join(E_DIR, fname)
+        ins = real_inputs(r)
+        if not os.path.exists(path):
+            it = "\n".join(f"| `{x['n']}` | {TYPE_MAP.get(x['t'], x['t'].title())} |" for x in ins) or "| 无 | — |"
+            ot = "\n".join(f"| `{x['n']}` |" for x in r["outputs"]) or "| 无 |"
+            body = E_BODY.format(no=no, name=n, pkg=r["pkg"], dir=dir_of(r["pkg"]),
+                                 nin=len(ins), nout=len(r["outputs"]), nodes=r["nodes"],
+                                 inputs=it, outputs=ot)
+            open(path, "w", encoding="utf-8", newline="").write(body)
+            written_e += 1
+        e_rows.append(f"| [{no}](../E_函数清单/{fname}) | `{n}` | "
+                      f"{len(ins)}/{len(r['outputs'])} | `{dir_of(r['pkg'])}` |")
+
+    new_idx = fill_auto(IDX, {"d": "\n".join(d_rows), "e": "\n".join(e_rows)})
     changed = False
     if new_idx is not None:
         old = open(IDX, encoding="utf-8").read()
@@ -135,9 +216,9 @@ def main():
             open(IDX, "w", encoding="utf-8", newline="").write(new_idx)
             changed = True
 
-    print(f"E 新生成 {written} 篇（共 {len(entries)}），0I 表{'已刷新' if changed else '无变化'}")
-    return 0
+    print(f"D 新写 {written_d}（共 {len(d_names)} = {len(d_names)/len(rows)*100:.1f}%），"
+          f"E 新写 {written_e}（共 {len(e_names)}），0I 表{'已刷新' if changed else '无变化'}")
 
 
 if __name__ == "__main__":
-    sys.exit(main())
+    main()

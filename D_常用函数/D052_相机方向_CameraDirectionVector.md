@@ -1,0 +1,30 @@
+# D052 · 相机方向 CameraDirectionVector
+
+> 路径 `/Engine/Functions/Engine_MaterialFunctions02/Utility/CameraDirectionVector`
+> 目录 `Engine_MaterialFunctions02/Utility` · 0 入 1 出 · 3 个内部节点
+> 引擎描述：World space vector of the camera direction.
+> 入选依据：入度 10
+
+---
+
+## 1. 用途
+
+世界空间的相机朝向。与视线相关的所有效果都要它。
+
+## 2. 输入引脚（实读）
+
+无输入引脚。
+
+## 3. 输出引脚（实读）
+
+| 引脚 | 说明 |
+|---|---|
+| `Result` | — |
+
+## 4. 备注
+
+说明列为空表示引擎没有填那条引脚说明，不是抓漏。配法与坑待补。
+
+---
+
+*引脚、默认值、描述、节点数实读于 UE 5.8.4 · 配法与坑待补*

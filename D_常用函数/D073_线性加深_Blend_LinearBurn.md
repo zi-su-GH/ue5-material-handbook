@@ -1,0 +1,33 @@
+# D073 · 线性加深 Blend_LinearBurn
+
+> 路径 `/Engine/Functions/Engine_MaterialFunctions03/Blends/Blend_LinearBurn`
+> 目录 `Engine_MaterialFunctions03/Blends` · 2 入 1 出 · 8 个内部节点
+> 引擎描述：Adds the two textures then subtracts one from the result
+> 入选依据：目录 Blends 全收
+
+---
+
+## 1. 用途
+
+两值相加后减 1。整体压暗但保留细节。
+
+## 2. 输入引脚（实读）
+
+| 引脚 | 类型 | 默认 | 说明 |
+|---|---|---|---|
+| `Base` | Vector3 | — | Base texture input |
+| `Blend` | Vector3 | — | Blend texture input |
+
+## 3. 输出引脚（实读）
+
+| 引脚 | 说明 |
+|---|---|
+| `Result` | Adds the two textures then subtracts one from the result |
+
+## 4. 备注
+
+说明列为空表示引擎没有填那条引脚说明，不是抓漏。配法与坑待补。
+
+---
+
+*引脚、默认值、描述、节点数实读于 UE 5.8.4 · 配法与坑待补*

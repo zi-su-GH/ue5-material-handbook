@@ -1,0 +1,4740 @@
+[
+{
+"name": "CameraDepthFade",
+"pkg": "/Engine/Functions/Engine_MaterialFunctions01/Opacity/CameraDepthFade",
+"expose": true,
+"desc": "Creates a gradient of 0 near the camera to white at Fade Length. Useful for preventing particles from camera clipping.0",
+"nodes": 21,
+"calls": []
+},
+{
+"name": "BreakOutFloat2Components",
+"pkg": "/Engine/Functions/Engine_MaterialFunctions02/Utility/BreakOutFloat2Components",
+"expose": false,
+"desc": "Enter a float 2 vector into the function and retrieve individual channels back through the scalar outputs.",
+"nodes": 5,
+"calls": []
+},
+{
+"name": "ComputeMipLevel",
+"pkg": "/Engine/Functions/Engine_MaterialFunctions01/Texturing/ComputeMipLevel",
+"expose": true,
+"desc": "",
+"nodes": 15,
+"calls": []
+},
+{
+"name": "TextureCropping",
+"pkg": "/Engine/Functions/Engine_MaterialFunctions01/Texturing/TextureCropping",
+"expose": true,
+"desc": "Crops a texture, useful for Emissives.  Supply the top left and bottom right corners of the crop  in 0-1 range.",
+"nodes": 27,
+"calls": []
+},
+{
+"name": "DebugScalarValues",
+"pkg": "/Engine/Functions/Engine_MaterialFunctions02/Utility/DebugScalarValues",
+"expose": true,
+"desc": "Enter a value into the material function and read its return value as a number in uv space.",
+"nodes": 127,
+"calls": [
+"TextureCropping",
+"ComputeMipLevel"
+]
+},
+{
+"name": "DebugFloat2Values",
+"pkg": "/Engine/Functions/Engine_MaterialFunctions02/Utility/DebugFloat2Values",
+"expose": true,
+"desc": "Plug a vector into the function and then preview the output to view the numeric values of the input vector.",
+"nodes": 21,
+"calls": [
+"DebugScalarValues",
+"DebugScalarValues",
+"TextureCropping",
+"BreakOutFloat2Components"
+]
+},
+{
+"name": "FlipBook",
+"pkg": "/Engine/Functions/Engine_MaterialFunctions02/Texturing/FlipBook",
+"expose": true,
+"desc": "Animates a texture in a flipbook like fashion. ",
+"nodes": 38,
+"calls": [
+"DebugFloat2Values"
+]
+},
+{
+"name": "ScaleUVsByCenter",
+"pkg": "/Engine/Functions/Engine_MaterialFunctions01/Texturing/ScaleUVsByCenter",
+"expose": true,
+"desc": "",
+"nodes": 16,
+"calls": [
+"BreakOutFloat2Components"
+]
+},
+{
+"name": "ScreenResolution",
+"pkg": "/Engine/Functions/Engine_MaterialFunctions02/ScreenResolution",
+"expose": true,
+"desc": "Retrieves the visible screen resolution and the render target size.",
+"nodes": 4,
+"calls": []
+},
+{
+"name": "ScreenAlignedUVs",
+"pkg": "/Engine/Functions/Engine_MaterialFunctions02/Texturing/ScreenAlignedUVs",
+"expose": true,
+"desc": "Maps the 0-1 uv range to the screen. Don't use as UV for SceneTexture material expression",
+"nodes": 26,
+"calls": [
+"ScaleUVsByCenter",
+"BreakOutFloat2Components",
+"ScreenResolution",
+"BreakOutFloat2Components",
+"BreakOutFloat2Components",
+"ScaleUVsByCenter",
+"BreakOutFloat2Components",
+"ScreenResolution",
+"BreakOutFloat2Components"
+]
+},
+{
+"name": "CameraDirectionVector",
+"pkg": "/Engine/Functions/Engine_MaterialFunctions02/Utility/CameraDirectionVector",
+"expose": true,
+"desc": "World space vector of the camera direction. ",
+"nodes": 3,
+"calls": []
+},
+{
+"name": "MakeFloat2",
+"pkg": "/Engine/Functions/Engine_MaterialFunctions02/Utility/MakeFloat2",
+"expose": false,
+"desc": "Creates a float 2 vector from a series of scalar inputs.",
+"nodes": 4,
+"calls": []
+},
+{
+"name": "MakeFloat3",
+"pkg": "/Engine/Functions/Engine_MaterialFunctions02/Utility/MakeFloat3",
+"expose": false,
+"desc": "Creates a float 3 vector from a series of scalar inputs.",
+"nodes": 6,
+"calls": []
+},
+{
+"name": "SplitComponents",
+"pkg": "/Engine/Functions/Engine_MaterialFunctions02/SplitComponents",
+"expose": true,
+"desc": "",
+"nodes": 8,
+"calls": []
+},
+{
+"name": "BreakOutFloat3Components",
+"pkg": "/Engine/Functions/Engine_MaterialFunctions02/Utility/BreakOutFloat3Components",
+"expose": false,
+"desc": "Enter a float 3 vector into the function and retrieve individual channels back through the scalar outputs.",
+"nodes": 7,
+"calls": []
+},
+{
+"name": "Transform3x3Matrix",
+"pkg": "/Engine/Functions/Engine_MaterialFunctions02/Math/Transform3x3Matrix",
+"expose": true,
+"desc": "Transform a vector into a new basis",
+"nodes": 13,
+"calls": [
+"BreakOutFloat3Components"
+]
+},
+{
+"name": "VectorLength",
+"pkg": "/Engine/Functions/Engine_MaterialFunctions02/Utility/VectorLength",
+"expose": true,
+"desc": "Returns a vectors length.",
+"nodes": 7,
+"calls": []
+},
+{
+"name": "MakeFloat4",
+"pkg": "/Engine/Functions/Engine_MaterialFunctions02/Utility/MakeFloat4",
+"expose": false,
+"desc": "Creates a float 4 vector from a series of scalar inputs.",
+"nodes": 8,
+"calls": []
+},
+{
+"name": "MulM4V4",
+"pkg": "/Engine/Functions/Engine_MaterialFunctions02/Math/MulM4V4",
+"expose": true,
+"desc": "",
+"nodes": 16,
+"calls": [
+"MakeFloat4"
+]
+},
+{
+"name": "CameraOffset",
+"pkg": "/Engine/Functions/Engine_MaterialFunctions02/WorldPositionOffset/CameraOffset",
+"expose": true,
+"desc": "Offset objects in the direction of the camera to either make them appear in front or behind other objects. ",
+"nodes": 15,
+"calls": []
+},
+{
+"name": "AppendMany",
+"pkg": "/Engine/Functions/Engine_MaterialFunctions02/Utility/AppendMany",
+"expose": true,
+"desc": "Allows you to quickly append up to 4 scalars in one function",
+"nodes": 10,
+"calls": []
+},
+{
+"name": "LinearGradient",
+"pkg": "/Engine/Functions/Engine_MaterialFunctions01/Gradient/LinearGradient",
+"expose": true,
+"desc": "Uses UV Channel 0 to generate a linear gradient along the U or V axis",
+"nodes": 6,
+"calls": []
+},
+{
+"name": "CheapContrast",
+"pkg": "/Engine/Functions/Engine_MaterialFunctions01/ImageAdjustment/CheapContrast",
+"expose": true,
+"desc": "Cheaply adds contrast similar to pulling in edges in Photoshops Levels tool",
+"nodes": 10,
+"calls": [
+"LinearGradient"
+]
+},
+{
+"name": "WorldAlignedTexture",
+"pkg": "/Engine/Functions/Engine_MaterialFunctions01/Texturing/WorldAlignedTexture",
+"expose": true,
+"desc": "Tiles a texture in worldspace",
+"nodes": 38,
+"calls": [
+"CheapContrast",
+"CheapContrast"
+]
+},
+{
+"name": "ObjectScale",
+"pkg": "/Engine/Functions/Engine_MaterialFunctions02/WorldPositionOffset/ObjectScale",
+"expose": false,
+"desc": "Returns the object's XYZ scale together and seperately.This is not compatible with the pixel shader.",
+"nodes": 15,
+"calls": [
+"VectorLength",
+"VectorLength",
+"VectorLength"
+]
+},
+{
+"name": "ObjectLocalBounds",
+"pkg": "/Engine/Functions/Engine_MaterialFunctions02/ObjectLocalBounds",
+"expose": false,
+"desc": "",
+"nodes": 6,
+"calls": []
+},
+{
+"name": "SafeNormalize",
+"pkg": "/Engine/Functions/Engine_MaterialFunctions02/SafeNormalize",
+"expose": true,
+"desc": "If the input vectors length == 0 then return 0 else return the normalized vector by default. This avoids returning NAN or NULL. Optionally, one can pass in a default vector that should be used when the vector ",
+"nodes": 14,
+"calls": []
+},
+{
+"name": "BoundingBoxBased_0-1_UVW",
+"pkg": "/Engine/Functions/Engine_MaterialFunctions02/UVs/BoundingBoxBased_0-1_UVW",
+"expose": true,
+"desc": "Creates a locally aligned 0-1 value on XY and Z.",
+"nodes": 10,
+"calls": [
+"ObjectLocalBounds",
+"BreakOutFloat3Components"
+]
+},
+{
+"name": "FOV",
+"pkg": "/Engine/Functions/Engine_MaterialFunctions02/Utility/FOV",
+"expose": true,
+"desc": "Returns the current cameras FOV setting",
+"nodes": 10,
+"calls": []
+},
+{
+"name": "ObjectScale",
+"pkg": "/Engine/Functions/Engine_MaterialFunctions02/WorldPositionOffset/V2/ObjectScale",
+"expose": true,
+"desc": "Returns the object's XYZ scale together and seperately.This is not compatible with the pixel shader. ",
+"nodes": 15,
+"calls": [
+"VectorLength",
+"VectorLength",
+"VectorLength"
+]
+},
+{
+"name": "MF_OrthoWidth",
+"pkg": "/Engine/Functions/Engine_MaterialFunctions03/Viewport/MF_OrthoWidth",
+"expose": true,
+"desc": "",
+"nodes": 8,
+"calls": []
+},
+{
+"name": "ProjectVectorOntoPlane",
+"pkg": "/Engine/Functions/Engine_MaterialFunctions02/Math/ProjectVectorOntoPlane",
+"expose": true,
+"desc": "Projects a vector onto a plane by removing it's deviation along the plane's normal. ",
+"nodes": 6,
+"calls": []
+},
+{
+"name": "SCurve",
+"pkg": "/Engine/Functions/Engine_MaterialFunctions01/ImageAdjustment/SCurve",
+"expose": true,
+"desc": "Applies an S curve image adjustment",
+"nodes": 27,
+"calls": []
+},
+{
+"name": "ComputeFilterWidth",
+"pkg": "/Engine/Functions/Engine_MaterialFunctions03/Procedurals/ComputeFilterWidth",
+"expose": true,
+"desc": "",
+"nodes": 8,
+"calls": []
+},
+{
+"name": "Blend_Screen",
+"pkg": "/Engine/Functions/Engine_MaterialFunctions03/Blends/Blend_Screen",
+"expose": true,
+"desc": "Inverts each texture, multiplies them together, then re-inverts the results.",
+"nodes": 9,
+"calls": []
+},
+{
+"name": "ComponentPivotLocation",
+"pkg": "/Engine/Functions/Engine_MaterialFunctions02/WorldPositionOffset/ComponentPivotLocation",
+"expose": true,
+"desc": "Returns the world position of the components origin.",
+"nodes": 3,
+"calls": []
+},
+{
+"name": "Sprite",
+"pkg": "/Engine/Functions/Engine_MaterialFunctions02/WorldPositionOffset/Sprite",
+"expose": true,
+"desc": "Use this function within the world position offset input to align plane meshes with the screen at any location.",
+"nodes": 31,
+"calls": [
+"BreakOutFloat2Components",
+"BreakOutFloat2Components",
+"ComponentPivotLocation"
+]
+},
+{
+"name": "WithinRangeFloat2",
+"pkg": "/Engine/Functions/Engine_MaterialFunctions03/Math/WithinRangeFloat2",
+"expose": true,
+"desc": "Returns 1 if a value is within the provided range limits. 0 otherwise.",
+"nodes": 13,
+"calls": []
+},
+{
+"name": "DebugIntValues",
+"pkg": "/Engine/Functions/Engine_MaterialFunctions01/Debug/DebugIntValues",
+"expose": false,
+"desc": "Enter a value into the material function and read its return value as a number in uv space.",
+"nodes": 65,
+"calls": [
+"TextureCropping"
+]
+},
+{
+"name": "LocalPosition",
+"pkg": "/Engine/Functions/Engine_MaterialFunctions02/WorldPositionOffset/LocalPosition",
+"expose": false,
+"desc": "Replace this material function with the built-in LocalPosition node",
+"nodes": 8,
+"calls": []
+},
+{
+"name": "ConvertFromDiffSpec",
+"pkg": "/Engine/Functions/Engine_MaterialFunctions01/Shading/ConvertFromDiffSpec",
+"expose": false,
+"desc": "",
+"nodes": 21,
+"calls": []
+},
+{
+"name": "Blend_Overlay",
+"pkg": "/Engine/Functions/Engine_MaterialFunctions03/Blends/Blend_Overlay",
+"expose": true,
+"desc": "Emulates Photoshop's overlay blend mode.  Lighter pixels will become lighter, darker will become darker.",
+"nodes": 29,
+"calls": []
+},
+{
+"name": "Substrate-StandardSurface-Translucent",
+"pkg": "/Engine/Functions/Substrate/Substrate-StandardSurface-Translucent",
+"expose": true,
+"desc": "Translucent Standard Surface",
+"nodes": 227,
+"calls": [
+"MF_SchlickInternal",
+"Substrate-IOR-To-F0",
+"MF_TransmittanceToMeanFreePath"
+]
+},
+{
+"name": "Substrate-StandardSurface-Opaque",
+"pkg": "/Engine/Functions/Substrate/Substrate-StandardSurface-Opaque",
+"expose": true,
+"desc": "Opaque Standard Surface",
+"nodes": 229,
+"calls": [
+"MF_SchlickInternal",
+"Substrate-IOR-To-F0"
+]
+},
+{
+"name": "MF_SchlickInternal",
+"pkg": "/Engine/Functions/Substrate/MF_SchlickInternal",
+"expose": false,
+"desc": "",
+"nodes": 7,
+"calls": []
+},
+{
+"name": "Substrate-ConductorIOR-To-F0",
+"pkg": "/Engine/Functions/Substrate/Substrate-ConductorIOR-To-F0",
+"expose": true,
+"desc": "Convert a conductor IOR into a F0 value.",
+"nodes": 4,
+"calls": []
+},
+{
+"name": "MF_Substrate_UsdPreviewSurface",
+"pkg": "/Engine/Functions/Substrate/MF_Substrate_UsdPreviewSurface",
+"expose": true,
+"desc": "",
+"nodes": 109,
+"calls": [
+"Substrate-IOR-To-F0"
+]
+},
+{
+"name": "MF_Substrate_OpenPBR_Translucent",
+"pkg": "/Engine/Functions/Substrate/MF_Substrate_OpenPBR_Translucent",
+"expose": true,
+"desc": "",
+"nodes": 247,
+"calls": [
+"MF_TransmittanceToMeanFreePath",
+"MF_OpenPBR_IOR",
+"MF_OpenPBR_CoatDarkening",
+"MF_OpenPBR_CoatDarkening",
+"Substrate-IOR-To-F0"
+]
+},
+{
+"name": "MF_TransmittanceToMeanFreePath",
+"pkg": "/Engine/Functions/Substrate/MF_TransmittanceToMeanFreePath",
+"expose": true,
+"desc": "Compute extinction coefficient and convert to mean free path according to OpenPBR spec. https://academysoftwarefoundation.github.io/OpenPBR/#model/dielectricbase/translucentbase",
+"nodes": 49,
+"calls": [
+"BreakOutFloat3Components"
+]
+},
+{
+"name": "MF_Substrate_OpenPBR_Opaque",
+"pkg": "/Engine/Functions/Substrate/MF_Substrate_OpenPBR_Opaque",
+"expose": true,
+"desc": "",
+"nodes": 234,
+"calls": [
+"MF_OpenPBR_IOR",
+"MF_OpenPBR_CoatDarkening",
+"MF_OpenPBR_CoatDarkening",
+"Substrate-IOR-To-F0"
+]
+},
+{
+"name": "MF_OpenPBR_CoatDarkening",
+"pkg": "/Engine/Functions/Substrate/MF_OpenPBR_CoatDarkening",
+"expose": false,
+"desc": "",
+"nodes": 18,
+"calls": [
+"MF_SchlickApprox",
+"MF_AverageAlbedo"
+]
+},
+{
+"name": "MF_SchlickApprox",
+"pkg": "/Engine/Functions/Substrate/MF_SchlickApprox",
+"expose": false,
+"desc": "",
+"nodes": 7,
+"calls": []
+},
+{
+"name": "MF_AverageAlbedo",
+"pkg": "/Engine/Functions/Substrate/MF_AverageAlbedo",
+"expose": false,
+"desc": "",
+"nodes": 15,
+"calls": []
+},
+{
+"name": "MF_OpenPBR_IOR",
+"pkg": "/Engine/Functions/Substrate/MF_OpenPBR_IOR",
+"expose": false,
+"desc": "Modulate F0 factor according to OpenPBR spec (https://academysoftwarefoundation.github.io/OpenPBR/#mjx-eqn-effective_coat_ior)",
+"nodes": 42,
+"calls": [
+"Substrate-IOR-To-F0",
+"Substrate-IOR-To-F0"
+]
+},
+{
+"name": "Substrate-IOR-To-F0",
+"pkg": "/Engine/Functions/Substrate/Substrate-IOR-To-F0",
+"expose": true,
+"desc": "Convert a dieletric IOR into a F0 value.",
+"nodes": 3,
+"calls": []
+},
+{
+"name": "AddComponents",
+"pkg": "/Engine/Functions/Engine_MaterialFunctions02/Math/AddComponents",
+"expose": true,
+"desc": "Input a float 2, 3 or 4 and retrieve the sum of the component values.",
+"nodes": 21,
+"calls": []
+},
+{
+"name": "HeightToNormalSmooth",
+"pkg": "/Engine/Functions/Engine_MaterialFunctions03/Procedurals/HeightToNormalSmooth",
+"expose": true,
+"desc": "Provide perpixel height data and return a partially smooth normal (requires AA for smooth details)",
+"nodes": 20,
+"calls": []
+},
+{
+"name": "BlendAngleCorrectedNormals",
+"pkg": "/Engine/Functions/Engine_MaterialFunctions02/Utility/BlendAngleCorrectedNormals",
+"expose": true,
+"desc": "Corrects the normal direction of normal map that is overlayed on other normal maps. (Typically this would be a detail map.) ",
+"nodes": 16,
+"calls": []
+},
+{
+"name": "Km-to-Cm",
+"pkg": "/Engine/Functions/Engine_MaterialFunctions01/Units/Km-to-Cm",
+"expose": true,
+"desc": "Converts between Kilometers and Centimeters.",
+"nodes": 3,
+"calls": []
+},
+{
+"name": "BreakOutFloat4Components",
+"pkg": "/Engine/Functions/Engine_MaterialFunctions02/Utility/BreakOutFloat4Components",
+"expose": false,
+"desc": "Enter a float 4 vector into the function and retrieve individual channels back through the scalar outputs.",
+"nodes": 9,
+"calls": []
+},
+{
+"name": "BlinnPhongSpecular",
+"pkg": "/Engine/Functions/Engine_MaterialFunctions01/Lighting/BlinnPhongSpecular",
+"expose": true,
+"desc": "Returns a specular lobe using GGX.",
+"nodes": 12,
+"calls": []
+},
+{
+"name": "Pi",
+"pkg": "/Engine/Functions/Engine_MaterialFunctions02/Math/Pi",
+"expose": true,
+"desc": "Pi multiplied by an input value.",
+"nodes": 4,
+"calls": []
+},
+{
+"name": "InverseTransformMatrix",
+"pkg": "/Engine/Functions/Engine_MaterialFunctions02/Math/InverseTransformMatrix",
+"expose": true,
+"desc": "Transform a vector into a new basis",
+"nodes": 10,
+"calls": []
+},
+{
+"name": "ValueStep",
+"pkg": "/Engine/Functions/Engine_MaterialFunctions02/ValueStep",
+"expose": true,
+"desc": "Takes a gradient with values over one and masks out a portion of the gradient based on input variables.",
+"nodes": 17,
+"calls": [
+"LinearGradient"
+]
+},
+{
+"name": "BoxMask-2D",
+"pkg": "/Engine/Functions/Engine_MaterialFunctions01/Gradient/BoxMask-2D",
+"expose": true,
+"desc": "Draws a box in 2D Space. Controls for size and falloff.",
+"nodes": 15,
+"calls": [
+"VectorLength"
+]
+},
+{
+"name": "AlphaOffset",
+"pkg": "/Engine/Functions/Engine_MaterialFunctions01/Opacity/AlphaOffset",
+"expose": true,
+"desc": "Applies an offset to alpha while keeping the range 0 to 1. Useful for blurred alphas that need to shrink.",
+"nodes": 7,
+"calls": []
+},
+{
+"name": "TimeWithSpeedVariable",
+"pkg": "/Engine/Functions/Engine_MaterialFunctions02/Math/TimeWithSpeedVariable",
+"expose": true,
+"desc": "Time multiplied by speed with an option to use the remainder or time itself.",
+"nodes": 7,
+"calls": []
+},
+{
+"name": "HeightLerp",
+"pkg": "/Engine/Functions/Engine_MaterialFunctions02/Texturing/HeightLerp",
+"expose": true,
+"desc": "Lerp between two values or textures based off of a height map and a transition value.",
+"nodes": 18,
+"calls": [
+"CheapContrast"
+]
+},
+{
+"name": "MakeVectorsOrthogonal",
+"pkg": "/Engine/Functions/Engine_MaterialFunctions02/Math/MakeVectorsOrthogonal",
+"expose": true,
+"desc": "Makes vectors orthagonal by using the cross product of the vectors.",
+"nodes": 14,
+"calls": []
+},
+{
+"name": "LinearSine",
+"pkg": "/Engine/Functions/Engine_MaterialFunctions02/Utility/LinearSine",
+"expose": true,
+"desc": "A sine-like function that transitions linearly in the 0-1 range using a period of 1.",
+"nodes": 34,
+"calls": []
+},
+{
+"name": "FlowMaps",
+"pkg": "/Engine/Functions/Engine_MaterialFunctions02/Texturing/Flowmaps",
+"expose": true,
+"desc": "Pushes the Diffuse and Normal textures along the flow map vectors. See Material'/Engine/Functions/Engine_MaterialFunctions02/ExampleContent/FlowMaps.FlowMaps' for setting suggestions or additional techniques.",
+"nodes": 93,
+"calls": [
+"LinearSine",
+"AddComponents",
+"AddComponents",
+"BlendAngleCorrectedNormals",
+"Transform3x3Matrix",
+"MakeVectorsOrthogonal",
+"ComputeMipLevel",
+"TimeWithSpeedVariable"
+]
+},
+{
+"name": "ScreenAlignedPixelToPixelUVs",
+"pkg": "/Engine/Functions/Engine_MaterialFunctions02/Texturing/ScreenAlignedPixelToPixelUVs",
+"expose": true,
+"desc": "Maps a texture to the screen without stretching any of the pixels. Each pixel on the screen will line up with a pixel from the sampled texture. Note that this will preview incorrectly in the material editor.",
+"nodes": 4,
+"calls": []
+},
+{
+"name": "SpiralBlur-SceneTexture",
+"pkg": "/Engine/Functions/Engine_MaterialFunctions01/Texturing/SpiralBlur-SceneTexture",
+"expose": true,
+"desc": "Performs a Spiral Blur with controllable number of steps and offests.",
+"nodes": 13,
+"calls": []
+},
+{
+"name": "SpiralBlur_DDX_DDY_Texture",
+"pkg": "/Engine/Functions/Engine_MaterialFunctions01/Texturing/SpiralBlur_DDX_DDY_Texture",
+"expose": true,
+"desc": "Performs a Spiral Blur with controllable number of steps and offests.",
+"nodes": 13,
+"calls": []
+},
+{
+"name": "TransformToZVector",
+"pkg": "/Engine/Functions/Engine_MaterialFunctions02/Math/TransformToZVector",
+"expose": true,
+"desc": "This transforms a vector based on a Z vector and generated orthogonal X and Y vectors. Useful for transforming worldposition based on Hit normals etc.",
+"nodes": 10,
+"calls": [
+"InverseTransformMatrix",
+"CreateThirdOrthogonalVector"
+]
+},
+{
+"name": "FlattenNormal",
+"pkg": "/Engine/Functions/Engine_MaterialFunctions01/Texturing/FlattenNormal",
+"expose": true,
+"desc": "Lerps a NormalMap with 0,0,1",
+"nodes": 5,
+"calls": []
+},
+{
+"name": "TriplanarCameraVector",
+"pkg": "/Engine/Functions/Engine_MaterialFunctions01/Texturing/TriplanarCameraVector",
+"expose": true,
+"desc": "Applies a texture to the background, similar to a cubemap but uses the same 2d texture for all sides",
+"nodes": 26,
+"calls": [
+"SCurve",
+"SCurve"
+]
+},
+{
+"name": "DetailTexturing",
+"pkg": "/Engine/Functions/Engine_MaterialFunctions01/Texturing/DetailTexturing",
+"expose": true,
+"desc": "",
+"nodes": 26,
+"calls": []
+},
+{
+"name": "WorldAlignedNormal",
+"pkg": "/Engine/Functions/Engine_MaterialFunctions01/Texturing/WorldAlignedNormal",
+"expose": true,
+"desc": "Tiles a texture in worldspace",
+"nodes": 72,
+"calls": [
+"CheapContrast",
+"CheapContrast",
+"WorldAlignedNormals_HighQuality"
+]
+},
+{
+"name": "WorldAlignedNormals_HighQuality",
+"pkg": "/Engine/Functions/Engine_MaterialFunctions02/WorldAlignedNormals_HighQuality",
+"expose": false,
+"desc": "Applies normal maps to objects and correctly orients them. See WorldAlignedTexture_Complex for a more thorough implementation.  This version of world aligned normals is ~20 instructions more. The Normals are in worldspace by default. Transform them from world to tangent. ",
+"nodes": 82,
+"calls": [
+"Transform3x3Matrix",
+"CreateThirdOrthogonalVector",
+"MakeFloat3",
+"CheapContrast",
+"BreakOutFloat3Components",
+"CheapContrast",
+"Transform3x3Matrix",
+"CreateThirdOrthogonalVector",
+"MakeFloat3",
+"MakeFloat3",
+"BreakOutFloat2Components",
+"MakeFloat3",
+"BreakOutFloat2Components",
+"MakeFloat3",
+"BreakOutFloat2Components"
+]
+},
+{
+"name": "CreateThirdOrthogonalVector",
+"pkg": "/Engine/Functions/Engine_MaterialFunctions02/Math/CreateThirdOrthogonalVector",
+"expose": true,
+"desc": "Takes two vectors and generates a third orthogonal vector from them. It also ensures that all of the vectors are orthogonal to each other.  The first vectors directon is favored over the second.",
+"nodes": 13,
+"calls": [
+"SafeNormalize",
+"SafeNormalize"
+]
+},
+{
+"name": "RadialGradientExponential",
+"pkg": "/Engine/Functions/Engine_MaterialFunctions01/Gradient/RadialGradientExponential",
+"expose": true,
+"desc": "Creates a radial gradient using the input UV coordinates and applies exponential density with specified density.",
+"nodes": 24,
+"calls": [
+"ExponentialDensity",
+"ExponentialDensity"
+]
+},
+{
+"name": "ExponentialDensity",
+"pkg": "/Engine/Functions/Engine_MaterialFunctions01/Density/ExponentialDensity",
+"expose": true,
+"desc": "Uses the D3DFOG_EXP function to map exponential density. The result is inverted so that 0 is returned when depth = 0 and approaches 1 as depth increases.",
+"nodes": 15,
+"calls": []
+},
+{
+"name": "ParallaxOcclusionMapping",
+"pkg": "/Engine/Functions/Engine_MaterialFunctions01/Texturing/ParallaxOcclusionMapping",
+"expose": true,
+"desc": "Parallax Occlusion Mapping uses Ray Tracing to find the correct offsets at each point. Keep in mind that the material cost will not be easily trackable using the instruction count or shader complexity view due to the nature of the loops involved. Use the debug emissive colors to get an idea of expense based on your specified Min and Max Step sizes.",
+"nodes": 127,
+"calls": [
+"VectorLength",
+"VectorLength",
+"VectorLength",
+"VectorLength",
+"CameraDirectionVector",
+"TransformToZVector"
+]
+},
+{
+"name": "DistanceField_Intersection",
+"pkg": "/Engine/Functions/DistanceFields/Combiners/DistanceField_Intersection",
+"expose": true,
+"desc": "Returns the intersection of two distance field functions.",
+"nodes": 4,
+"calls": []
+},
+{
+"name": "DistanceField_Subtract",
+"pkg": "/Engine/Functions/DistanceFields/Combiners/DistanceField_Subtract",
+"expose": true,
+"desc": "Subtracts Distance Field 2 from Distance Field 1",
+"nodes": 5,
+"calls": []
+},
+{
+"name": "DistanceField_Union",
+"pkg": "/Engine/Functions/DistanceFields/Combiners/DistanceField_Union",
+"expose": true,
+"desc": "Returns the Union of two distance field shapes.",
+"nodes": 4,
+"calls": []
+},
+{
+"name": "DistanceField_Capsule",
+"pkg": "/Engine/Functions/DistanceFields/Shapes/DistanceField_Capsule",
+"expose": true,
+"desc": "Draws a line between 2 points using supplied 3D coordinates. ",
+"nodes": 19,
+"calls": []
+},
+{
+"name": "DistanceField_Cylinder",
+"pkg": "/Engine/Functions/DistanceFields/Shapes/DistanceField_Cylinder",
+"expose": true,
+"desc": "Generates a distance field shape for a capped cylinder.",
+"nodes": 23,
+"calls": []
+},
+{
+"name": "DistanceField_Sphere",
+"pkg": "/Engine/Functions/DistanceFields/Shapes/DistanceField_Sphere",
+"expose": true,
+"desc": "Draws a line between 2 points using supplied 3D coordinates. ",
+"nodes": 11,
+"calls": []
+},
+{
+"name": "WorldAlignedBlend",
+"pkg": "/Engine/Functions/Engine_MaterialFunctions01/AlphaBlend/WorldAlignedBlend",
+"expose": true,
+"desc": "",
+"nodes": 55,
+"calls": []
+},
+{
+"name": "DespillByAvg",
+"pkg": "/Engine/Functions/Engine_MaterialFunctions01/Chromakeying/DespillByAvg",
+"expose": false,
+"desc": "Despill using average color of input",
+"nodes": 7,
+"calls": [
+"SplitComponents",
+"MakeFloat3"
+]
+},
+{
+"name": "DespillByHue",
+"pkg": "/Engine/Functions/Engine_MaterialFunctions01/Chromakeying/DespillByHue",
+"expose": false,
+"desc": "",
+"nodes": 15,
+"calls": [
+"SmoothStep",
+"RGBtoHSV",
+"RGBtoHSV"
+]
+},
+{
+"name": "DespillManual",
+"pkg": "/Engine/Functions/Engine_MaterialFunctions01/Chromakeying/DespillManual",
+"expose": false,
+"desc": "Manual despill function",
+"nodes": 29,
+"calls": []
+},
+{
+"name": "DiffColorKeyer",
+"pkg": "/Engine/Functions/Engine_MaterialFunctions01/Chromakeying/DiffColorKeyer",
+"expose": false,
+"desc": "",
+"nodes": 8,
+"calls": []
+},
+{
+"name": "DiffColorKeyerErodeSinglePass",
+"pkg": "/Engine/Functions/Engine_MaterialFunctions01/Chromakeying/DiffColorKeyerErodeSinglePass",
+"expose": true,
+"desc": "Color difference based keyer",
+"nodes": 32,
+"calls": [
+"DiffColorKeyer"
+]
+},
+{
+"name": "RGBtoHSV",
+"pkg": "/Engine/Functions/Engine_MaterialFunctions01/Chromakeying/RGBtoHSV",
+"expose": true,
+"desc": "",
+"nodes": 3,
+"calls": []
+},
+{
+"name": "1Dto2DIndex",
+"pkg": "/Engine/Functions/Engine_MaterialFunctions01/Coordinates/1Dto2DIndex",
+"expose": true,
+"desc": "Converts a 2D index into a 1D index based on a given total X,Y size. For example an 8x8 grid would return cells 0-63.",
+"nodes": 14,
+"calls": [
+"MakeFloat2"
+]
+},
+{
+"name": "1Dto3DIndex",
+"pkg": "/Engine/Functions/Engine_MaterialFunctions01/Coordinates/1Dto3DIndex",
+"expose": true,
+"desc": "Converts a 2D index into a 1D index based on a given total X,Y size. For example an 8x8 grid would return cells 0-63.",
+"nodes": 19,
+"calls": [
+"BreakOutFloat3Components",
+"MakeFloat3"
+]
+},
+{
+"name": "2Dto1DIndex",
+"pkg": "/Engine/Functions/Engine_MaterialFunctions01/Coordinates/2Dto1DIndex",
+"expose": true,
+"desc": "Converts a 2D index into a 1D index based on a given total X,Y size. For example an 8x8 grid would return cells 0-63.",
+"nodes": 12,
+"calls": [
+"BreakOutFloat2Components"
+]
+},
+{
+"name": "3Dto1DIndex",
+"pkg": "/Engine/Functions/Engine_MaterialFunctions01/Coordinates/3Dto1DIndex",
+"expose": true,
+"desc": "Converts a 3D index into a 1D index based on a given total X,Y,Z size. For example an 3x3x3 grid would return cells 0-26.",
+"nodes": 15,
+"calls": [
+"BreakOutFloat3Components",
+"BreakOutFloat3Components"
+]
+},
+{
+"name": "DrawLine-2D",
+"pkg": "/Engine/Functions/Engine_MaterialFunctions01/Coordinates/DrawLine-2D",
+"expose": true,
+"desc": "Draws a line between 2 points using supplied 2D coordinates. ",
+"nodes": 57,
+"calls": [
+"VectorLength",
+"Swizzle"
+]
+},
+{
+"name": "DrawLine-3D",
+"pkg": "/Engine/Functions/Engine_MaterialFunctions01/Coordinates/DrawLine-3D",
+"expose": true,
+"desc": "Draws a line between 2 points using supplied 3D coordinates. ",
+"nodes": 62,
+"calls": [
+"VectorLength",
+"CreateThirdOrthogonalVector"
+]
+},
+{
+"name": "LongLatToUV",
+"pkg": "/Engine/Functions/Engine_MaterialFunctions01/Coordinates/LongLatToUV",
+"expose": true,
+"desc": "This node transforms a directional vector into a UV value for use in Long/Lat coordinates",
+"nodes": 4,
+"calls": []
+},
+{
+"name": "PixelInWorldUnits",
+"pkg": "/Engine/Functions/Engine_MaterialFunctions01/Coordinates/PixelInWorldUnits",
+"expose": true,
+"desc": "",
+"nodes": 14,
+"calls": []
+},
+{
+"name": "UVRemap_0-1_ToRange",
+"pkg": "/Engine/Functions/Engine_MaterialFunctions01/Coordinates/UVRemap_0-1_ToRange",
+"expose": true,
+"desc": "Remaps UVs from 0-1 to the specified range. Useful for when you want control of range rather than tiling.",
+"nodes": 20,
+"calls": []
+},
+{
+"name": "UVToLongLat",
+"pkg": "/Engine/Functions/Engine_MaterialFunctions01/Coordinates/UVToLongLat",
+"expose": true,
+"desc": "This node transforms a UV value into a directional vector which can be used to sample a Cubemap texture as a regular 2D texture.",
+"nodes": 8,
+"calls": [
+"Pi",
+"BreakOutFloat2Components"
+]
+},
+{
+"name": "VirtualPlaneCoordinates",
+"pkg": "/Engine/Functions/Engine_MaterialFunctions01/Coordinates/VirtualPlaneCoordinates",
+"expose": true,
+"desc": "Virtual coordinates for a raytraced plane, in world units",
+"nodes": 34,
+"calls": [
+"CreateThirdOrthogonalVector"
+]
+},
+{
+"name": "WorldPosition-XY",
+"pkg": "/Engine/Functions/Engine_MaterialFunctions01/Coordinates/WorldPosition-XY",
+"expose": true,
+"desc": "WorldPosition XY Coordinates with Scale input.",
+"nodes": 5,
+"calls": []
+},
+{
+"name": "WorldUnitsInPixel",
+"pkg": "/Engine/Functions/Engine_MaterialFunctions01/Coordinates/WorldUnitsInPixel",
+"expose": true,
+"desc": "",
+"nodes": 11,
+"calls": []
+},
+{
+"name": "InteriorCubemap",
+"pkg": "/Engine/Functions/Engine_MaterialFunctions01/Cubemaps/InteriorCubemap",
+"expose": true,
+"desc": "Interior Cubemap conforms a cubemap to be in the form of a box shape inset from the surface UVs. It is useful for giving parallax to rooms visible through windows on city buildings.",
+"nodes": 50,
+"calls": [
+"MakeFloat3",
+"BreakOutFloat3Components",
+"BreakOutFloat3Components",
+"BreakOutFloat2Components",
+"Swizzle",
+"Swizzle"
+]
+},
+{
+"name": "DebugBinaryValues-Float",
+"pkg": "/Engine/Functions/Engine_MaterialFunctions01/Debug/DebugBinaryValues-Float",
+"expose": true,
+"desc": "Displays the bit pattern of the input value as a floating point number.",
+"nodes": 59,
+"calls": [
+"BreakOutFloat2Components",
+"AlphaOffset",
+"DebugIntValues",
+"BreakOutFloat2Components"
+]
+},
+{
+"name": "DebugBinaryValues-Int",
+"pkg": "/Engine/Functions/Engine_MaterialFunctions01/Debug/DebugBinaryValues-Int",
+"expose": true,
+"desc": "Displays the bit pattern of the input value as a floating point number.",
+"nodes": 60,
+"calls": [
+"BreakOutFloat2Components",
+"AlphaOffset",
+"DebugIntValues",
+"BreakOutFloat2Components"
+]
+},
+{
+"name": "FunctionGraphSetup",
+"pkg": "/Engine/Functions/Engine_MaterialFunctions01/Debug/FunctionGraphSetup",
+"expose": false,
+"desc": "",
+"nodes": 35,
+"calls": []
+},
+{
+"name": "PlotFunctionOnGraph",
+"pkg": "/Engine/Functions/Engine_MaterialFunctions01/Debug/PlotFunctionOnGraph",
+"expose": true,
+"desc": "Plots f(x) = y to visualize the output of another function.",
+"nodes": 100,
+"calls": []
+},
+{
+"name": "PlotFunctionOnGraph_Derivative",
+"pkg": "/Engine/Functions/Engine_MaterialFunctions01/Debug/PlotFunctionOnGraph_Derivative",
+"expose": true,
+"desc": "Plots f(x) = y to visualize the output of another function. This version includes the derivative which requires running the function twice, once with  x + Δx as the input.",
+"nodes": 142,
+"calls": [
+"DebugScalarValues",
+"CameraDepthFade",
+"AlphaOffset",
+"CameraDepthFade"
+]
+},
+{
+"name": "PlotFunctionOnGraph_Setup_Input",
+"pkg": "/Engine/Functions/Engine_MaterialFunctions01/Debug/PlotFunctionOnGraph_Setup_Input",
+"expose": true,
+"desc": "Plots f(x) = y to visualize the output of another function.",
+"nodes": 99,
+"calls": []
+},
+{
+"name": "ApplyDBuffer",
+"pkg": "/Engine/Functions/Engine_MaterialFunctions01/Decal/ApplyDBuffer",
+"expose": true,
+"desc": "Apply DBuffer directly to material attributes. This replicates the logic automatically applied by the Dbuffer Decal Response material setting. Material normal should be in world space.",
+"nodes": 27,
+"calls": [
+"BreakOutFloat4Components"
+]
+},
+{
+"name": "RayMarchHeightMap",
+"pkg": "/Engine/Functions/Engine_MaterialFunctions01/Density/RayMarchHeightMap",
+"expose": true,
+"desc": "This function Ray Marches a heightmap to return shadow density.",
+"nodes": 67,
+"calls": [
+"BoxIntersection",
+"1Dto2DIndex",
+"BreakOutFloat2Components",
+"MakeFloat3",
+"BeersLaw"
+]
+},
+{
+"name": "BellCurve",
+"pkg": "/Engine/Functions/Engine_MaterialFunctions01/Gradient/BellCurve",
+"expose": true,
+"desc": "Gives a Bell Curve also known as a Normal Distribution",
+"nodes": 16,
+"calls": [
+"Pi",
+"Pi"
+]
+},
+{
+"name": "BoxMask-3D",
+"pkg": "/Engine/Functions/Engine_MaterialFunctions01/Gradient/BoxMask-3D",
+"expose": true,
+"desc": "Draws a box in 3D Space. Controls for size and falloff.",
+"nodes": 15,
+"calls": [
+"VectorLength"
+]
+},
+{
+"name": "DiamondGradient",
+"pkg": "/Engine/Functions/Engine_MaterialFunctions01/Gradient/DiamondGradient",
+"expose": true,
+"desc": "Uses UV Channel 0 to generate a Diamond Gradient",
+"nodes": 15,
+"calls": [
+"LinearGradient"
+]
+},
+{
+"name": "GeneratedRoundRect",
+"pkg": "/Engine/Functions/Engine_MaterialFunctions01/Gradient/GeneratedRoundRect",
+"expose": true,
+"desc": "Draws a box in 2D Space. Controls for size and falloff.",
+"nodes": 20,
+"calls": [
+"VectorLength"
+]
+},
+{
+"name": "RadialGradient",
+"pkg": "/Engine/Functions/Engine_MaterialFunctions01/Gradient/RadialGradient",
+"expose": false,
+"desc": "Uses UV Channel 0 to create a radial gradient",
+"nodes": 5,
+"calls": []
+},
+{
+"name": "SphereGradient-2D",
+"pkg": "/Engine/Functions/Engine_MaterialFunctions01/Gradient/SphereGradient-2D",
+"expose": true,
+"desc": "Generates a gradient representing the depth of a shere centered on the desired point. ",
+"nodes": 21,
+"calls": []
+},
+{
+"name": "SphereGradient-3D",
+"pkg": "/Engine/Functions/Engine_MaterialFunctions01/Gradient/SphereGradient-3D",
+"expose": true,
+"desc": "Generates a gradient representing the depth of a shere centered on the desired point. ",
+"nodes": 82,
+"calls": [
+"CameraDirectionVector",
+"WorldPositionBehindTranslucency"
+]
+},
+{
+"name": "3ColorBlend",
+"pkg": "/Engine/Functions/Engine_MaterialFunctions01/ImageAdjustment/3ColorBlend",
+"expose": true,
+"desc": "Blends between 3 colors based on a greyscale input",
+"nodes": 14,
+"calls": [
+"LinearGradient"
+]
+},
+{
+"name": "BlurSampleOffsets",
+"pkg": "/Engine/Functions/Engine_MaterialFunctions01/ImageAdjustment/BlurSampleOffsets",
+"expose": true,
+"desc": "Multiplies an input offset by a number of 2d vectors.",
+"nodes": 25,
+"calls": []
+},
+{
+"name": "CheapContrast_RGB",
+"pkg": "/Engine/Functions/Engine_MaterialFunctions01/ImageAdjustment/CheapContrast_RGB",
+"expose": true,
+"desc": "Cheaply adds contrast similar to pulling in edges in Photoshops Levels tool",
+"nodes": 10,
+"calls": []
+},
+{
+"name": "ColorCorrection",
+"pkg": "/Engine/Functions/Engine_MaterialFunctions01/ImageAdjustment/ColorCorrection",
+"expose": false,
+"desc": "Color correction",
+"nodes": 21,
+"calls": [
+"HueShift",
+"SCurve"
+]
+},
+{
+"name": "Contrast_Preserve_Color",
+"pkg": "/Engine/Functions/Engine_MaterialFunctions01/ImageAdjustment/Contrast_Preserve_Color",
+"expose": true,
+"desc": "This function allows you to modify the contrast of an image without affecting the relative color values.",
+"nodes": 8,
+"calls": []
+},
+{
+"name": "DeriveHDRfromLDR",
+"pkg": "/Engine/Functions/Engine_MaterialFunctions01/ImageAdjustment/DeriveHDRfromLDR",
+"expose": true,
+"desc": "Derive an HDR range from an LDR texture while maintaining chroma and minimizing artifacts",
+"nodes": 22,
+"calls": []
+},
+{
+"name": "HighPassFunction",
+"pkg": "/Engine/Functions/Engine_MaterialFunctions01/ImageAdjustment/HighPassFunction",
+"expose": true,
+"desc": "Performs a high pass type operation on the input functions. This filters out low frequency information. Note that you do do not have to hook up all 6 offset function inputs if you do not want full 3d sampling. If you exclude the two Z samples and set the \"Number of Samples\" to 4, it will be a 2D highpass on the XY plane.",
+"nodes": 48,
+"calls": [
+"BlurSampleOffsets"
+]
+},
+{
+"name": "HighPassTexture",
+"pkg": "/Engine/Functions/Engine_MaterialFunctions01/ImageAdjustment/HighPassTexture",
+"expose": true,
+"desc": "Performs a high pass type operation on an input texture object. This filters out low frequency information.",
+"nodes": 43,
+"calls": [
+"BlurSampleOffsets"
+]
+},
+{
+"name": "LinearTosRGB",
+"pkg": "/Engine/Functions/Engine_MaterialFunctions01/ImageAdjustment/LinearTosRGB",
+"expose": true,
+"desc": "Convert Linear to sRGB",
+"nodes": 12,
+"calls": []
+},
+{
+"name": "Luminosity_And_Color",
+"pkg": "/Engine/Functions/Engine_MaterialFunctions01/ImageAdjustment/Luminosity_And_Color",
+"expose": true,
+"desc": "This function takes an input color and an input luminosity and merges them.",
+"nodes": 5,
+"calls": []
+},
+{
+"name": "SceneTextureAverage",
+"pkg": "/Engine/Functions/Engine_MaterialFunctions01/ImageAdjustment/SceneTextureAverage",
+"expose": true,
+"desc": "Samples and averages the scene texture 8 times in a circular pattern.",
+"nodes": 19,
+"calls": [
+"BlurSampleOffsets"
+]
+},
+{
+"name": "sRGBToLinear",
+"pkg": "/Engine/Functions/Engine_MaterialFunctions01/ImageAdjustment/sRGBToLinear",
+"expose": true,
+"desc": "Convert sRGB to Linear",
+"nodes": 12,
+"calls": []
+},
+{
+"name": "UnSharpMaskFunction",
+"pkg": "/Engine/Functions/Engine_MaterialFunctions01/ImageAdjustment/UnSharpMaskFunction",
+"expose": true,
+"desc": "Performs a high pass type operation on the input functions. This filters out low frequency information.",
+"nodes": 48,
+"calls": [
+"BlurSampleOffsets"
+]
+},
+{
+"name": "UnSharpMaskTexture",
+"pkg": "/Engine/Functions/Engine_MaterialFunctions01/ImageAdjustment/UnSharpMaskTexture",
+"expose": true,
+"desc": "Performs a high pass type operation on an input texture object. This filters out low frequency information.",
+"nodes": 43,
+"calls": [
+"BlurSampleOffsets"
+]
+},
+{
+"name": "Landscape_Manual_UVW",
+"pkg": "/Engine/Functions/Engine_MaterialFunctions01/Landscape/Landscape_Manual_UVW",
+"expose": true,
+"desc": "Landscape Manual UVW Defined by Min and Max positions",
+"nodes": 9,
+"calls": []
+},
+{
+"name": "GGXSpecular",
+"pkg": "/Engine/Functions/Engine_MaterialFunctions01/Lighting/GGXSpecular",
+"expose": true,
+"desc": "Returns a specular lobe using GGX.",
+"nodes": 5,
+"calls": []
+},
+{
+"name": "PixelDepthOffset_Foliage",
+"pkg": "/Engine/Functions/Engine_MaterialFunctions01/Lighting/PixelDepthOffset_Foliage",
+"expose": true,
+"desc": "This function helps set up PixelDepthOffset for foliage meshes.",
+"nodes": 28,
+"calls": [
+"CameraDepthFade",
+"FoliageScaleFactor"
+]
+},
+{
+"name": "BoxIntersection",
+"pkg": "/Engine/Functions/Engine_MaterialFunctions01/Math/BoxIntersection",
+"expose": true,
+"desc": "Returns Entry and Exit points for a Ray intersecting an Axis Aligned Bounding Box. If you need it to be non axis aligned then you will have to Inverse Transform the Ray Origin and Ray End into the local space of the box.",
+"nodes": 32,
+"calls": [
+"BreakOutFloat3Components",
+"BreakOutFloat3Components"
+]
+},
+{
+"name": "CylinderIntersection",
+"pkg": "/Engine/Functions/Engine_MaterialFunctions01/Math/CylinderIntersection",
+"expose": true,
+"desc": "Returns an analytical intersection for a cylinder of the specified coordinates.",
+"nodes": 145,
+"calls": [
+"CreateThirdOrthogonalVector",
+"InverseTransformMatrix",
+"CreateThirdOrthogonalVector",
+"InverseTransformMatrix",
+"MakeFloat3",
+"QuadraticFormula",
+"MakeFloat3",
+"BreakOutFloat2Components",
+"BreakOutFloat2Components",
+"BreakOutFloat2Components",
+"BreakOutFloat2Components",
+"Transform3x3Matrix",
+"BreakOutFloat2Components",
+"BreakOutFloat2Components"
+]
+},
+{
+"name": "DegreesToRadians",
+"pkg": "/Engine/Functions/Engine_MaterialFunctions01/Math/DegreesToRadians",
+"expose": true,
+"desc": "Converts from Degrees to Radians.",
+"nodes": 3,
+"calls": []
+},
+{
+"name": "QuadraticFormula",
+"pkg": "/Engine/Functions/Engine_MaterialFunctions01/Math/QuadraticFormula",
+"expose": true,
+"desc": "Solved a quadratic equation of the form ax^2 + bx + c = 0.",
+"nodes": 17,
+"calls": []
+},
+{
+"name": "RadiansToDegrees",
+"pkg": "/Engine/Functions/Engine_MaterialFunctions01/Math/RadiansToDegrees",
+"expose": true,
+"desc": "Converts from Radians to Degrees.",
+"nodes": 3,
+"calls": []
+},
+{
+"name": "SmoothCeil",
+"pkg": "/Engine/Functions/Engine_MaterialFunctions01/Math/SmoothCeil",
+"expose": true,
+"desc": "Smooth ceil is like ceil but gives a smooth ramp before each integer value.",
+"nodes": 18,
+"calls": []
+},
+{
+"name": "Chroma_Key_Alpha",
+"pkg": "/Engine/Functions/Engine_MaterialFunctions01/Opacity/Chroma_Key_Alpha",
+"expose": true,
+"desc": "Extracts an alpha mask from a chroma key aka green screen input image.",
+"nodes": 29,
+"calls": [
+"VectorLength"
+]
+},
+{
+"name": "SoftOpacity",
+"pkg": "/Engine/Functions/Engine_MaterialFunctions01/Opacity/SoftOpacity",
+"expose": true,
+"desc": "Softens the Opacity input by multiplying against Fresnel, DepthBiasedAlpha and Pixel Depth",
+"nodes": 15,
+"calls": []
+},
+{
+"name": "DistanceLimitedReflections",
+"pkg": "/Engine/Functions/Engine_MaterialFunctions01/Reflections/DistanceLimitedReflections",
+"expose": true,
+"desc": "Distance Limited Reflections give some parallax to cubemaps by fixing them in a point in space and performing a ray sphere intersection. Can be used to help anchor manually placed cubemaps in the world.",
+"nodes": 36,
+"calls": []
+},
+{
+"name": "ReflectionVectorSoft",
+"pkg": "/Engine/Functions/Engine_MaterialFunctions01/Reflections/ReflectionVectorSoft",
+"expose": false,
+"desc": "Softens the normal for a smoother reflection",
+"nodes": 6,
+"calls": [
+"CustomReflectionVector"
+]
+},
+{
+"name": "ViewAlignedReflection",
+"pkg": "/Engine/Functions/Engine_MaterialFunctions01/Reflections/ViewAlignedReflection",
+"expose": true,
+"desc": "Alignes a Reflection texture to your view.  Reflection should be a sphere.",
+"nodes": 14,
+"calls": [
+"BreakOutFloat3Components"
+]
+},
+{
+"name": "WorldAlignedReflection",
+"pkg": "/Engine/Functions/Engine_MaterialFunctions01/Reflections/WorldAlignedReflection",
+"expose": true,
+"desc": "Alignes a Reflection texture to your view.  Reflection should be a sphere.",
+"nodes": 17,
+"calls": [
+"CheapContrast"
+]
+},
+{
+"name": "AxisAlignedFresnel",
+"pkg": "/Engine/Functions/Engine_MaterialFunctions01/Shading/AxisAlignedFresnel",
+"expose": true,
+"desc": "Gives a fresnel type falloff that is only perpendicular to the specified axis. Useful for fading the edges of a cylinder even when looking straight down along the axis of the cylinder.",
+"nodes": 29,
+"calls": []
+},
+{
+"name": "CalcLightsourceAngle",
+"pkg": "/Engine/Functions/Engine_MaterialFunctions01/Shading/CalcLightsourceAngle",
+"expose": true,
+"desc": "This function can be used to calculate the light source angle of a pointlight given a certain radius in world space.",
+"nodes": 11,
+"calls": []
+},
+{
+"name": "Ellipsoid-ConeShadow-Texture",
+"pkg": "/Engine/Functions/Engine_MaterialFunctions01/Shading/Ellipsoid-ConeShadow-Texture",
+"expose": true,
+"desc": "Returns the occlusion value for a pixel given a sphere at a specified position and of a specified radius. The occlusion values are read from a pre-calculated texture so this function is designed to run in realtime.",
+"nodes": 86,
+"calls": [
+"Spherical-Cap-Intersection",
+"InverseTransformMatrix",
+"InverseTransformMatrix"
+]
+},
+{
+"name": "FuzzyShading",
+"pkg": "/Engine/Functions/Engine_MaterialFunctions01/Shading/FuzzyShading",
+"expose": true,
+"desc": "This function emulates shading simmilar to velvet or moss",
+"nodes": 24,
+"calls": []
+},
+{
+"name": "FuzzyShadingGrass",
+"pkg": "/Engine/Functions/Engine_MaterialFunctions01/Shading/FuzzyShadingGrass",
+"expose": true,
+"desc": "This function is the diffuse portion of grass shading.",
+"nodes": 30,
+"calls": []
+},
+{
+"name": "MetallicShading",
+"pkg": "/Engine/Functions/Engine_MaterialFunctions01/Shading/MetallicShading",
+"expose": true,
+"desc": "Apply to base color of metals for more interesting shading",
+"nodes": 12,
+"calls": []
+},
+{
+"name": "PowerToRoughness",
+"pkg": "/Engine/Functions/Engine_MaterialFunctions01/Shading/PowerToRoughness",
+"expose": false,
+"desc": "",
+"nodes": 8,
+"calls": []
+},
+{
+"name": "Sphere-ConeShadow-Texture",
+"pkg": "/Engine/Functions/Engine_MaterialFunctions01/Shading/Sphere-ConeShadow-Texture",
+"expose": true,
+"desc": "Returns the occlusion value for a pixel given a sphere at a specified position and of a specified radius. The occlusion values are read from a pre-calculated texture so this function is designed to run in realtime.",
+"nodes": 73,
+"calls": [
+"Spherical-Cap-Intersection"
+]
+},
+{
+"name": "Sphere_AO",
+"pkg": "/Engine/Functions/Engine_MaterialFunctions01/Shading/Sphere_AO",
+"expose": true,
+"desc": "This function can be used to calculate the Ambient Occlusion for a sphere affecting the world at any point. It is computed by getting the area of the hemisphere occluded by the occluder.",
+"nodes": 15,
+"calls": [
+"Pi",
+"pythagoreanTheorum"
+]
+},
+{
+"name": "Spherical-Cap-Intersection",
+"pkg": "/Engine/Functions/Engine_MaterialFunctions01/Shading/Spherical-Cap-Intersection",
+"expose": true,
+"desc": "Mathematically computes the area of two spherecap intersections. This will return the occlusion ratio given a sphere occluder and a light angle. Returns the inverse, so it returns 1 when there was no occlusion of the light cone and 0 when there is full occlusion of the light cone. Units are specified in degrees. Note that this function is used to generate static textures for use in final shading, not meant to be used in realtime.",
+"nodes": 36,
+"calls": [
+"Pi",
+"Pi"
+]
+},
+{
+"name": "TextureDefinedSpecularShape",
+"pkg": "/Engine/Functions/Engine_MaterialFunctions01/Shading/TextureDefinedSpecularShape",
+"expose": false,
+"desc": "Aligns the Highlight shape to the reflected light",
+"nodes": 28,
+"calls": []
+},
+{
+"name": "SpeedTreeBillboardNormals",
+"pkg": "/Engine/Functions/Engine_MaterialFunctions01/SpeedTree/SpeedTreeBillboardNormals",
+"expose": true,
+"desc": "Move normals into screen space for smoother billboard lighting",
+"nodes": 12,
+"calls": []
+},
+{
+"name": "SpeedTreeColorVariation",
+"pkg": "/Engine/Functions/Engine_MaterialFunctions01/SpeedTree/SpeedTreeColorVariation",
+"expose": true,
+"desc": "Adds a color variation per object/instance to break up instances in a large forest",
+"nodes": 19,
+"calls": []
+},
+{
+"name": "SpeedTreeCrossfadeBillboard",
+"pkg": "/Engine/Functions/Engine_MaterialFunctions01/SpeedTree/SpeedTreeCrossfadeBillboard",
+"expose": true,
+"desc": "Handles crossfading between billboard faces",
+"nodes": 25,
+"calls": []
+},
+{
+"name": "AbberatedBlur-Texture",
+"pkg": "/Engine/Functions/Engine_MaterialFunctions01/Texturing/AbberatedBlur-Texture",
+"expose": true,
+"desc": "Blurs a Texture along a specified 2D Axis with chromatic abberation.",
+"nodes": 8,
+"calls": []
+},
+{
+"name": "BakedDisplacement",
+"pkg": "/Engine/Functions/Engine_MaterialFunctions01/Texturing/BakedDisplacement",
+"expose": true,
+"desc": "Set up a baked scalar displacement map to be used with WorldDispalcement",
+"nodes": 7,
+"calls": []
+},
+{
+"name": "BitMask",
+"pkg": "/Engine/Functions/Engine_MaterialFunctions01/Texturing/BitMask",
+"expose": true,
+"desc": "Provides a 1bit mask from a supplied Grayscale image and a value between 0-255",
+"nodes": 8,
+"calls": []
+},
+{
+"name": "BrickAndTileUVs",
+"pkg": "/Engine/Functions/Engine_MaterialFunctions01/Texturing/BrickAndTileUVs",
+"expose": true,
+"desc": "Bricks and Tile UVs create a semi procedural UV offset pattern useful for the creation of patterned textures.",
+"nodes": 58,
+"calls": [
+"Swizzle"
+]
+},
+{
+"name": "CameraVectorToLatLongUV",
+"pkg": "/Engine/Functions/Engine_MaterialFunctions01/Texturing/CameraVectorToLatLongUV",
+"expose": true,
+"desc": "Converts camera vector to latlong UVs. Helpful for skybox textures",
+"nodes": 9,
+"calls": [
+"VectorToRadialValue"
+]
+},
+{
+"name": "CylindricalUVs",
+"pkg": "/Engine/Functions/Engine_MaterialFunctions01/Texturing/CylindricalUVs",
+"expose": true,
+"desc": "Tiles a texture using Cylindrical UVS centered around Object Center",
+"nodes": 23,
+"calls": [
+"CheapContrast",
+"VectorToRadialValue"
+]
+},
+{
+"name": "DeriveTangentBasis",
+"pkg": "/Engine/Functions/Engine_MaterialFunctions01/Texturing/DeriveTangentBasis",
+"expose": true,
+"desc": "Derive a secondary tangent basis from another UV channel.",
+"nodes": 32,
+"calls": [
+"Transform3x3Matrix",
+"BreakOutFloat2Components",
+"BreakOutFloat2Components"
+]
+},
+{
+"name": "DistanceField",
+"pkg": "/Engine/Functions/Engine_MaterialFunctions01/Texturing/DistanceField",
+"expose": false,
+"desc": "Reads a Distance field texture",
+"nodes": 8,
+"calls": []
+},
+{
+"name": "LocalAlignedTexture",
+"pkg": "/Engine/Functions/Engine_MaterialFunctions01/Texturing/LocalAlignedTexture",
+"expose": true,
+"desc": "Tiles a texture in worldspace",
+"nodes": 23,
+"calls": [
+"CheapContrast",
+"CheapContrast"
+]
+},
+{
+"name": "LocalAlignedTexture_TransformedWorldSpace",
+"pkg": "/Engine/Functions/Engine_MaterialFunctions01/Texturing/LocalAlignedTexture_TransformedWorldSpace",
+"expose": true,
+"desc": "Tiles a texture in worldspace",
+"nodes": 23,
+"calls": [
+"CheapContrast",
+"CheapContrast"
+]
+},
+{
+"name": "MosaicUVs",
+"pkg": "/Engine/Functions/Engine_MaterialFunctions01/Texturing/MosaicUVs",
+"expose": false,
+"desc": "Creates a mosaic style effect where the texture will be blocks, or large pixels",
+"nodes": 7,
+"calls": []
+},
+{
+"name": "MotionBlur-Texture",
+"pkg": "/Engine/Functions/Engine_MaterialFunctions01/Texturing/MotionBlur-Texture",
+"expose": true,
+"desc": "Blurs a Texture along a specified 2D Axis",
+"nodes": 10,
+"calls": []
+},
+{
+"name": "PackedDistanceField",
+"pkg": "/Engine/Functions/Engine_MaterialFunctions01/Texturing/PackedDistanceField",
+"expose": true,
+"desc": "Reads Distance Field textures packed as a subUV",
+"nodes": 10,
+"calls": [
+"SubUV_Function",
+"DistanceField"
+]
+},
+{
+"name": "ParallaxOcclusionMapping_BoundedUVs",
+"pkg": "/Engine/Functions/Engine_MaterialFunctions01/Texturing/ParallaxOcclusionMapping_BoundedUVs",
+"expose": true,
+"desc": "Parallax Occlusion Mapping uses Ray Tracing to find the correct offsets at each point. Keep in mind that the material cost will not be easily trackable using the instruction count or shader complexity view due to the nature of the loops involved. Use the debug emissive colors to get an idea of expense based on your specified Min and Max Step sizes. This version allows inputting a Bounded UV range and will ignore samples outside and provide a mask for when the trace leaves the bounded region.",
+"nodes": 147,
+"calls": [
+"VectorLength",
+"VectorLength",
+"VectorLength",
+"VectorLength",
+"CameraDirectionVector",
+"TransformToZVector",
+"ParallaxOcclusionMapping"
+]
+},
+{
+"name": "Parallax_For_Bomb",
+"pkg": "/Engine/Functions/Engine_MaterialFunctions01/Texturing/Parallax_For_Bomb",
+"expose": false,
+"desc": "Parallax Occlusion Mapping uses Ray Tracing to find the correct offsets at each point. Keep in mind that the material cost will not be easily trackable using the instruction count or shader complexity view due to the nature of the loops involved. Use the debug emissive colors to get an idea of expense based on your specified Min and Max Step sizes.",
+"nodes": 121,
+"calls": [
+"VectorLength",
+"VectorLength",
+"VectorLength",
+"VectorLength",
+"CameraDirectionVector",
+"ParallaxOcclusionMapping"
+]
+},
+{
+"name": "PointSampledUVs",
+"pkg": "/Engine/Functions/Engine_MaterialFunctions01/Texturing/PointSampledUVs",
+"expose": true,
+"desc": "Returns UVs that are point sampled which is a way to force nearest neighbor sampling. This should only be used with a forced mip level and only in situations that require it (such as writing render targets in non power of 2 sizes).",
+"nodes": 8,
+"calls": []
+},
+{
+"name": "ScaleUVsAroundPoint",
+"pkg": "/Engine/Functions/Engine_MaterialFunctions01/Texturing/ScaleUVsAroundPoint",
+"expose": true,
+"desc": "",
+"nodes": 20,
+"calls": [
+"BreakOutFloat2Components"
+]
+},
+{
+"name": "SkyAtmosphereImage",
+"pkg": "/Engine/Functions/Engine_MaterialFunctions01/Texturing/SkyAtmosphereImage",
+"expose": true,
+"desc": "",
+"nodes": 12,
+"calls": []
+},
+{
+"name": "SkyboxImage",
+"pkg": "/Engine/Functions/Engine_MaterialFunctions01/Texturing/SkyboxImage",
+"expose": true,
+"desc": "Projects an image onto an infinite sphere, useful for putting images in the skybox",
+"nodes": 36,
+"calls": [
+"ScaleUVsByCenter",
+"BreakOutFloat2Components",
+"BreakOutFloat2Components",
+"RotateVector",
+"BreakOutFloat2Components"
+]
+},
+{
+"name": "SlopeMask",
+"pkg": "/Engine/Functions/Engine_MaterialFunctions01/Texturing/SlopeMask",
+"expose": true,
+"desc": "Slopemask, useful for stuff like snow, moss",
+"nodes": 10,
+"calls": [
+"CheapContrast"
+]
+},
+{
+"name": "SpiralBlur-Texture",
+"pkg": "/Engine/Functions/Engine_MaterialFunctions01/Texturing/SpiralBlur-Texture",
+"expose": true,
+"desc": "Performs a Spiral Blur with controllable number of steps and offests.",
+"nodes": 11,
+"calls": []
+},
+{
+"name": "TangentSpaceFlow",
+"pkg": "/Engine/Functions/Engine_MaterialFunctions01/Texturing/TangentSpaceFlow",
+"expose": false,
+"desc": "Pushing the FlowTexture along the direction of the FlowDirection",
+"nodes": 46,
+"calls": []
+},
+{
+"name": "TangentSpaceFlowComplex",
+"pkg": "/Engine/Functions/Engine_MaterialFunctions01/Texturing/TangentSpaceFlowComplex",
+"expose": false,
+"desc": "Pushing the FlowTexture along the direction of the FlowDirection",
+"nodes": 47,
+"calls": []
+},
+{
+"name": "TextureBomb_SingleSample",
+"pkg": "/Engine/Functions/Engine_MaterialFunctions01/Texturing/TextureBomb_SingleSample",
+"expose": false,
+"desc": "",
+"nodes": 57,
+"calls": [
+"Swizzle",
+"Swizzle",
+"Swizzle",
+"Swizzle",
+"Swizzle",
+"Swizzle",
+"ParallaxOcclusionMapping",
+"Sprite"
+]
+},
+{
+"name": "TextureBomb_SingleSample_POM",
+"pkg": "/Engine/Functions/Engine_MaterialFunctions01/Texturing/TextureBomb_SingleSample_POM",
+"expose": false,
+"desc": "",
+"nodes": 61,
+"calls": [
+"Swizzle",
+"Swizzle",
+"Swizzle",
+"Swizzle",
+"Swizzle",
+"Swizzle",
+"Parallax_For_Bomb",
+"DitherTemporalAA"
+]
+},
+{
+"name": "Texture_Bombing",
+"pkg": "/Engine/Functions/Engine_MaterialFunctions01/Texturing/Texture_Bombing",
+"expose": true,
+"desc": "Texture bombing uses multiple offset texture samples to break up tiling artifacts.",
+"nodes": 93,
+"calls": [
+"BreakOutFloat2Components",
+"HeightLerp",
+"HeightLerp",
+"HeightLerp",
+"HeightLerp",
+"BreakOutFloat2Components",
+"BreakOutFloat2Components",
+"TextureBomb_SingleSample",
+"Swizzle",
+"TextureBomb_SingleSample",
+"TextureBomb_SingleSample",
+"TextureBomb_SingleSample",
+"BreakOutFloat2Components",
+"ScaleUVsByCenter"
+]
+},
+{
+"name": "Texture_Bombing_POM",
+"pkg": "/Engine/Functions/Engine_MaterialFunctions01/Texturing/Texture_Bombing_POM",
+"expose": true,
+"desc": "Texture bombing uses multiple offset texture samples to break up tiling artifacts.",
+"nodes": 83,
+"calls": [
+"BreakOutFloat2Components",
+"HeightLerp",
+"HeightLerp",
+"HeightLerp",
+"HeightLerp",
+"BreakOutFloat2Components",
+"BreakOutFloat2Components",
+"TextureBomb_SingleSample_POM",
+"Swizzle",
+"TextureBomb_SingleSample_POM",
+"TextureBomb_SingleSample_POM",
+"TextureBomb_SingleSample_POM",
+"BreakOutFloat2Components"
+]
+},
+{
+"name": "UVCropping",
+"pkg": "/Engine/Functions/Engine_MaterialFunctions01/Texturing/UVCropping",
+"expose": true,
+"desc": "Creates a cropped region to be multiplied to texture",
+"nodes": 22,
+"calls": [
+"BreakOutFloat2Components"
+]
+},
+{
+"name": "VectorDisplacement",
+"pkg": "/Engine/Functions/Engine_MaterialFunctions01/Texturing/VectorDisplacement",
+"expose": true,
+"desc": "Use a Baked Vector displacement map from Xnormal",
+"nodes": 15,
+"calls": []
+},
+{
+"name": "WorldAlignedNormal2",
+"pkg": "/Engine/Functions/Engine_MaterialFunctions01/Texturing/WorldAlignedNormal2",
+"expose": false,
+"desc": "Tiles a texture in worldspace",
+"nodes": 56,
+"calls": []
+},
+{
+"name": "WorldAlignedTexture_MipBias",
+"pkg": "/Engine/Functions/Engine_MaterialFunctions01/Texturing/WorldAlignedTexture_MipBias",
+"expose": true,
+"desc": "Tiles a texture in worldspace",
+"nodes": 39,
+"calls": [
+"CheapContrast",
+"CheapContrast"
+]
+},
+{
+"name": "WorldAlignedTexture_SeperateChannels",
+"pkg": "/Engine/Functions/Engine_MaterialFunctions01/Texturing/WorldAlignedTexture_SeperateChannels",
+"expose": true,
+"desc": "Tiles a texture in worldspace",
+"nodes": 60,
+"calls": [
+"CheapContrast",
+"CheapContrast"
+]
+},
+{
+"name": "ZWorldSpaceFlow",
+"pkg": "/Engine/Functions/Engine_MaterialFunctions01/Texturing/ZWorldSpaceFlow",
+"expose": true,
+"desc": "Pushing the FlowTexture along the direction of the FlowDirection",
+"nodes": 45,
+"calls": []
+},
+{
+"name": "Cm-to-Km",
+"pkg": "/Engine/Functions/Engine_MaterialFunctions01/Units/Cm-to-Km",
+"expose": true,
+"desc": "Converts between Centimeters and Kilometers",
+"nodes": 3,
+"calls": []
+},
+{
+"name": "MF_RotateVector_90",
+"pkg": "/Engine/Functions/Engine_MaterialFunctions01/Vectors/MF_RotateVector_90",
+"expose": true,
+"desc": "Rotates vectors along any cardinal axis (Right hand coordinates)",
+"nodes": 25,
+"calls": []
+},
+{
+"name": "OctahedronToUnitVector",
+"pkg": "/Engine/Functions/Engine_MaterialFunctions01/Vectors/OctahedronToUnitVector",
+"expose": true,
+"desc": "Unpacks a v2 Octahedron to a v3 vector.",
+"nodes": 3,
+"calls": []
+},
+{
+"name": "Refract",
+"pkg": "/Engine/Functions/Engine_MaterialFunctions01/Vectors/Refract",
+"expose": true,
+"desc": "Calculates vector based Refraction using the hlsl intrinsic function.",
+"nodes": 7,
+"calls": []
+},
+{
+"name": "RotateVector",
+"pkg": "/Engine/Functions/Engine_MaterialFunctions01/Vectors/RotateVector",
+"expose": true,
+"desc": "Rotates an input vector to point toward a given direction.",
+"nodes": 14,
+"calls": []
+},
+{
+"name": "UnitVectorToOctahedron",
+"pkg": "/Engine/Functions/Engine_MaterialFunctions01/Vectors/UnitVectorToOctahedron",
+"expose": true,
+"desc": "Packs a v3 vector to a v2 Octahedron.",
+"nodes": 3,
+"calls": []
+},
+{
+"name": "BeersLaw",
+"pkg": "/Engine/Functions/Engine_MaterialFunctions01/Volumetrics/BeersLaw",
+"expose": true,
+"desc": "Returns e^(-d) which is a standard exponential density function.",
+"nodes": 7,
+"calls": []
+},
+{
+"name": "Henyey-Greenstein-Phase",
+"pkg": "/Engine/Functions/Engine_MaterialFunctions01/Volumetrics/Henyey-Greenstein-Phase",
+"expose": false,
+"desc": "",
+"nodes": 22,
+"calls": [
+"Pi"
+]
+},
+{
+"name": "SchlickPhase",
+"pkg": "/Engine/Functions/Engine_MaterialFunctions01/Volumetrics/SchlickPhase",
+"expose": true,
+"desc": "The Schlick Phase Function is useful for adding some directionality or anisotropy to volumetric scattering. Useful for fog/water etc.",
+"nodes": 4,
+"calls": []
+},
+{
+"name": "CanopyCreator_Branches",
+"pkg": "/Engine/Functions/Engine_MaterialFunctions01/WorldPositionOffset/CanopyCreator_Branches",
+"expose": true,
+"desc": "This function  widens strips of polies along the U of their UVs.  These strips shouuld be extremely thin and imported with remove degenerate triangles disabled. Useful for Hair, Grass, Cables etc.",
+"nodes": 109,
+"calls": [
+"CreateThirdOrthogonalVector",
+"Transform3x3Matrix",
+"TangentBasis",
+"BlendAngleCorrectedNormals",
+"VectorLength",
+"VectorLength",
+"Transform3x3Matrix",
+"CreateThirdOrthogonalVector"
+]
+},
+{
+"name": "ConstantScalebyDistance",
+"pkg": "/Engine/Functions/Engine_MaterialFunctions01/WorldPositionOffset/ConstantScalebyDistance",
+"expose": true,
+"desc": "Keeps a quad a constant scale on the screen, falls apart at close distances.",
+"nodes": 18,
+"calls": []
+},
+{
+"name": "FoliageScaleFactor",
+"pkg": "/Engine/Functions/Engine_MaterialFunctions01/WorldPositionOffset/FoliageScaleFactor",
+"expose": true,
+"desc": "A way to get object scale for Foliage meshes where easier solutions like \"ObjectScale\" do not work.",
+"nodes": 8,
+"calls": []
+},
+{
+"name": "SimpleGrassWind",
+"pkg": "/Engine/Functions/Engine_MaterialFunctions01/WorldPositionOffset/SimpleGrassWind",
+"expose": true,
+"desc": "Simple Waving grass wind, Grass must be textured to full sheet.  This should be the last WPO node applied.",
+"nodes": 64,
+"calls": []
+},
+{
+"name": "SplineThicken",
+"pkg": "/Engine/Functions/Engine_MaterialFunctions01/WorldPositionOffset/SplineThicken",
+"expose": true,
+"desc": "This function  widens strips of polies along the U of their UVs.  These strips shouuld be extremely thin and imported with remove degenerate triangles disabled. Useful for Hair, Grass, Cables etc.",
+"nodes": 109,
+"calls": [
+"CreateThirdOrthogonalVector",
+"Transform3x3Matrix",
+"TangentBasis",
+"BlendAngleCorrectedNormals",
+"VectorLength",
+"VectorLength",
+"Transform3x3Matrix",
+"CreateThirdOrthogonalVector"
+]
+},
+{
+"name": "3PointLevels",
+"pkg": "/Engine/Functions/Engine_MaterialFunctions02/3PointLevels",
+"expose": true,
+"desc": "Remaps 0-1 values by linearly interpolating through 3 new values.",
+"nodes": 37,
+"calls": []
+},
+{
+"name": "AlignFacingParticlesByVelocity2D",
+"pkg": "/Engine/Functions/Engine_MaterialFunctions02/AlignFacingParticlesByVelocity2D",
+"expose": true,
+"desc": "",
+"nodes": 33,
+"calls": [
+"CameraDirectionVector",
+"CameraDirectionVector",
+"VectorToRadialValue",
+"Transform3x3Matrix",
+"MakeVectorsOrthogonal",
+"CameraDirectionVector",
+"BreakOutFloat2Components"
+]
+},
+{
+"name": "CenterPivotAroundVector",
+"pkg": "/Engine/Functions/Engine_MaterialFunctions02/CenterPivotAroundVector",
+"expose": true,
+"desc": "Returns world position for every vertex as it would be projected against a vector defined by the vector user input. This can be used as the pivot point in a rotate about axis node.",
+"nodes": 11,
+"calls": []
+},
+{
+"name": "CheckOcclusion",
+"pkg": "/Engine/Functions/Engine_MaterialFunctions02/CheckOcclusion",
+"expose": false,
+"desc": "Checks to see if a world position is occluded by an opaque object. For use with translucent materials.",
+"nodes": 28,
+"calls": [
+"TransformToClipSpace",
+"DepthFromWorldPosition",
+"BreakOutFloat2Components",
+"AddComponents"
+]
+},
+{
+"name": "FixRotateAboutAxisNormals",
+"pkg": "/Engine/Functions/Engine_MaterialFunctions02/FixRotateAboutAxisNormals",
+"expose": true,
+"desc": "Use this material function in conjunction with a rotate about axis based vertex shader to update the vertex normals so they rotate with and match the vertex shaders motion.",
+"nodes": 19,
+"calls": []
+},
+{
+"name": "FixRotateAboutAxisNormals2",
+"pkg": "/Engine/Functions/Engine_MaterialFunctions02/FixRotateAboutAxisNormals2",
+"expose": false,
+"desc": "Use this material function in conjunction with a rotate about axis based vertex shader to update the vertex normals so they rotate with and match the vertex shaders motion.",
+"nodes": 17,
+"calls": []
+},
+{
+"name": "Fresnel_Function",
+"pkg": "/Engine/Functions/Engine_MaterialFunctions02/Fresnel_Function",
+"expose": true,
+"desc": "Fresnel with more properties exposed, less instructions and a cheap alternative falloff.",
+"nodes": 22,
+"calls": []
+},
+{
+"name": "HighPrecisionWorldPosTextureSampling",
+"pkg": "/Engine/Functions/Engine_MaterialFunctions02/HighPrecisionWorldPosTextureSampling",
+"expose": true,
+"desc": "Provides a world position that can be used to map textures to the world without low precision artifacts at large distances.",
+"nodes": 18,
+"calls": []
+},
+{
+"name": "HueShift",
+"pkg": "/Engine/Functions/Engine_MaterialFunctions02/HueShift",
+"expose": true,
+"desc": "Adjusts the hue of an image.",
+"nodes": 9,
+"calls": []
+},
+{
+"name": "Lerp_3Color",
+"pkg": "/Engine/Functions/Engine_MaterialFunctions02/Lerp_3Color",
+"expose": true,
+"desc": "Lerps 3 inputs based on a single value.",
+"nodes": 11,
+"calls": []
+},
+{
+"name": "Lerp_Multiple_Float",
+"pkg": "/Engine/Functions/Engine_MaterialFunctions02/Lerp_Multiple_Float",
+"expose": true,
+"desc": "Lerps multiple inputs based on a single value.",
+"nodes": 23,
+"calls": [
+"TimeWithSpeedVariable"
+]
+},
+{
+"name": "Lerp_Multiple_Float2",
+"pkg": "/Engine/Functions/Engine_MaterialFunctions02/Lerp_Multiple_Float2",
+"expose": true,
+"desc": "Lerps multiple inputs based on a single value.",
+"nodes": 23,
+"calls": [
+"TimeWithSpeedVariable"
+]
+},
+{
+"name": "Lerp_Multiple_Float3",
+"pkg": "/Engine/Functions/Engine_MaterialFunctions02/Lerp_Multiple_Float3",
+"expose": true,
+"desc": "Lerps multiple inputs based on a single value.",
+"nodes": 23,
+"calls": [
+"TimeWithSpeedVariable"
+]
+},
+{
+"name": "Lerp_Multiple_Float4",
+"pkg": "/Engine/Functions/Engine_MaterialFunctions02/Lerp_Multiple_Float4",
+"expose": true,
+"desc": "Lerps multiple inputs based on a single value.",
+"nodes": 23,
+"calls": [
+"TimeWithSpeedVariable"
+]
+},
+{
+"name": "LumensFromLightSource",
+"pkg": "/Engine/Functions/Engine_MaterialFunctions02/LumensFromLightSource",
+"expose": true,
+"desc": "Returns the per pixel brightness of a spherical light at a given radius.",
+"nodes": 11,
+"calls": [
+"Pi"
+]
+},
+{
+"name": "MacroUVs",
+"pkg": "/Engine/Functions/Engine_MaterialFunctions02/MacroUVs",
+"expose": false,
+"desc": "",
+"nodes": 0,
+"calls": []
+},
+{
+"name": "MatLayerBlend_BreakOpacity",
+"pkg": "/Engine/Functions/Engine_MaterialFunctions02/MatLayerBlend_BreakOpacity",
+"expose": true,
+"desc": "",
+"nodes": 3,
+"calls": []
+},
+{
+"name": "ms_PivotPainter2_UnpackIntegerAsFloat",
+"pkg": "/Engine/Functions/Engine_MaterialFunctions02/ms_PivotPainter2_UnpackIntegerAsFloat",
+"expose": true,
+"desc": "Decodes Pivot Painter Integer As Float Data",
+"nodes": 3,
+"calls": []
+},
+{
+"name": "ObjectLocalToWorldData",
+"pkg": "/Engine/Functions/Engine_MaterialFunctions02/ObjectLocalToWorldData",
+"expose": false,
+"desc": "Returns object level information.",
+"nodes": 16,
+"calls": []
+},
+{
+"name": "OffsetAndScaleTo1",
+"pkg": "/Engine/Functions/Engine_MaterialFunctions02/OffsetAndScaleTo1",
+"expose": true,
+"desc": "The value entered in the original value input is offset by the offset value and the values are then scaled back into the 0-1 range. ",
+"nodes": 8,
+"calls": []
+},
+{
+"name": "PassThrough",
+"pkg": "/Engine/Functions/Engine_MaterialFunctions02/PassThrough",
+"expose": true,
+"desc": "This node simply passes any inserted values through itself. Suggested uses include, using this node to form a closer connection point for nodes on opposite sides of the graph or bufferering math operations and the nodes they connect to with this connection hub node. ",
+"nodes": 8,
+"calls": []
+},
+{
+"name": "Posterize",
+"pkg": "/Engine/Functions/Engine_MaterialFunctions02/Posterize",
+"expose": false,
+"desc": "",
+"nodes": 15,
+"calls": []
+},
+{
+"name": "RayTracedSphere",
+"pkg": "/Engine/Functions/Engine_MaterialFunctions02/RayTracedSphere",
+"expose": true,
+"desc": "",
+"nodes": 48,
+"calls": [
+"MakeFloat3"
+]
+},
+{
+"name": "SampleSceneDepth",
+"pkg": "/Engine/Functions/Engine_MaterialFunctions02/SampleSceneDepth",
+"expose": true,
+"desc": "Samples the scene depth texture using multiple methods. ",
+"nodes": 22,
+"calls": []
+},
+{
+"name": "SmoothStep",
+"pkg": "/Engine/Functions/Engine_MaterialFunctions02/SmoothStep",
+"expose": true,
+"desc": "HLSL smoothstep function. a custom node)",
+"nodes": 5,
+"calls": []
+},
+{
+"name": "SmoothThreshold",
+"pkg": "/Engine/Functions/Engine_MaterialFunctions02/SmoothThreshold",
+"expose": true,
+"desc": "Smooth contrast applied after a threshold value is passed",
+"nodes": 15,
+"calls": []
+},
+{
+"name": "Step",
+"pkg": "/Engine/Functions/Engine_MaterialFunctions02/Step",
+"expose": false,
+"desc": "",
+"nodes": 9,
+"calls": []
+},
+{
+"name": "SteppingPannerTime",
+"pkg": "/Engine/Functions/Engine_MaterialFunctions02/SteppingPannerTime",
+"expose": true,
+"desc": "Add to UV coordinates to make them jump by the \"Jump Amount Per Step\" value for the number of times, per scaled second, set by the \"Number of Steps Per Unit of Time\". This will make noise maps seem to be more random than they are. ",
+"nodes": 15,
+"calls": []
+},
+{
+"name": "TangentBasis",
+"pkg": "/Engine/Functions/Engine_MaterialFunctions02/TangentBasis",
+"expose": true,
+"desc": "Retrieves the tangent basis in world space",
+"nodes": 12,
+"calls": []
+},
+{
+"name": "TransformToClipSpace",
+"pkg": "/Engine/Functions/Engine_MaterialFunctions02/TransformToClipSpace",
+"expose": true,
+"desc": "",
+"nodes": 21,
+"calls": [
+"BreakOutFloat2Components"
+]
+},
+{
+"name": "WorldAlignedNormals_HighQuality_optimizationAttempt",
+"pkg": "/Engine/Functions/Engine_MaterialFunctions02/WorldAlignedNormals_HighQuality_optimizationAttempt",
+"expose": false,
+"desc": "Applies normal maps to objects and correctly orients them. See WorldAlignedTexture_Complex for a more thorough implementation.  This version of world aligned normals is ~20 instructions more. The Normals are in worldspace by default. Transform them from world to tangent. ",
+"nodes": 119,
+"calls": [
+"Transform3x3Matrix",
+"CreateThirdOrthogonalVector",
+"MakeFloat3",
+"CheapContrast",
+"BreakOutFloat3Components",
+"CheapContrast",
+"Transform3x3Matrix",
+"CreateThirdOrthogonalVector",
+"MakeFloat3",
+"MakeFloat3",
+"BreakOutFloat2Components",
+"BreakOutFloat2Components",
+"BreakOutFloat2Components",
+"MakeFloat3",
+"BreakOutFloat2Components",
+"MakeFloat3",
+"BreakOutFloat2Components",
+"Transform3x3Matrix",
+"Transform3x3Matrix"
+]
+},
+{
+"name": "GetGradientMapRow",
+"pkg": "/Engine/Functions/Engine_MaterialFunctions02/Gradients/GetGradientMapRow",
+"expose": true,
+"desc": "Gets the row needed for a given gradient index in a gradient atlas map of a given size",
+"nodes": 9,
+"calls": []
+},
+{
+"name": "GradientMap_Multi",
+"pkg": "/Engine/Functions/Engine_MaterialFunctions02/Gradients/GradientMap_Multi",
+"expose": true,
+"desc": "Maps a 0-1 value to a color gradient slice. See the default textures for example content.",
+"nodes": 17,
+"calls": []
+},
+{
+"name": "GradientMap_Multi_TexObjSamplerType",
+"pkg": "/Engine/Functions/Engine_MaterialFunctions02/Gradients/GradientMap_Multi_TexObjSamplerType",
+"expose": true,
+"desc": "Maps a 0-1 value to a color gradient slice. See the default textures for example content. (This material function differs from GradientMap_Multi by using the texture's sampler type rather than utilizing shared:wrap)",
+"nodes": 17,
+"calls": []
+},
+{
+"name": "RayTraceSphereFalloff",
+"pkg": "/Engine/Functions/Engine_MaterialFunctions02/Gradients/RayTraceSphereFalloff",
+"expose": true,
+"desc": "finds the distance to the sphere",
+"nodes": 36,
+"calls": []
+},
+{
+"name": "SmoothCurve",
+"pkg": "/Engine/Functions/Engine_MaterialFunctions02/Gradients/SmoothCurve",
+"expose": true,
+"desc": "Adjust the tangents at x0 and x1 to adjust x's curve.",
+"nodes": 21,
+"calls": [
+"LinearGradient"
+]
+},
+{
+"name": "StretchGradient",
+"pkg": "/Engine/Functions/Engine_MaterialFunctions02/Gradients/StretchGradient",
+"expose": true,
+"desc": "A 0-1 uv gradient is scaled by a desired amount while retaining the uvs 0 and 1 value locations. It does this by stretching out the gradient at a point of the user's choosing.",
+"nodes": 20,
+"calls": [
+"BreakOutFloat2Components"
+]
+},
+{
+"name": "ComponentWise_SphereMask",
+"pkg": "/Engine/Functions/Engine_MaterialFunctions02/Masking/ComponentWise_SphereMask",
+"expose": true,
+"desc": "Apply a sphere mask for each channel of a vector independently.",
+"nodes": 13,
+"calls": [
+"BreakOutFloat3Components",
+"BreakOutFloat3Components",
+"BreakOutFloat3Components",
+"BreakOutFloat3Components",
+"AppendMany"
+]
+},
+{
+"name": "ThresholdWithRange",
+"pkg": "/Engine/Functions/Engine_MaterialFunctions02/Masking/ThresholdWithRange",
+"expose": true,
+"desc": "",
+"nodes": 26,
+"calls": [
+"LinearGradient"
+]
+},
+{
+"name": "AngleBetweenVectors",
+"pkg": "/Engine/Functions/Engine_MaterialFunctions02/Math/AngleBetweenVectors",
+"expose": true,
+"desc": "Find the angle between two normalized vectors in degrees.",
+"nodes": 21,
+"calls": [
+"SafeNormalize",
+"SafeNormalize"
+]
+},
+{
+"name": "ArrangePointsEvenlyAroundABox",
+"pkg": "/Engine/Functions/Engine_MaterialFunctions02/Math/ArrangePointsEvenlyAroundABox",
+"expose": true,
+"desc": "This material function will evenly arrange points around a box. The dimensions and basis vectors are inputs along with a 0-1 placement value. This can be useful for evenly distributing models around an analytically described shape. ",
+"nodes": 83,
+"calls": [
+"VectorLength",
+"VectorLength",
+"Transform3x3Matrix",
+"Transform3x3Matrix"
+]
+},
+{
+"name": "ConcatenateMatrices",
+"pkg": "/Engine/Functions/Engine_MaterialFunctions02/Math/ConcatenateMatrices",
+"expose": false,
+"desc": "Concatenate 2 matrices",
+"nodes": 49,
+"calls": [
+"BreakOutFloat4Components",
+"BreakOutFloat4Components",
+"BreakOutFloat4Components",
+"BreakOutFloat4Components",
+"MakeFloat4",
+"MakeFloat4",
+"MakeFloat4",
+"MakeFloat4"
+]
+},
+{
+"name": "CorrectPixelDepthOffsetValue",
+"pkg": "/Engine/Functions/Engine_MaterialFunctions02/Math/CorrectPixelDepthOffsetValue",
+"expose": false,
+"desc": "Extends pdo distance as the camera aligns with the surface plane.",
+"nodes": 8,
+"calls": [
+"CameraVectorWithWPOOptions"
+]
+},
+{
+"name": "DeleteReference4x4Matrix",
+"pkg": "/Engine/Functions/Engine_MaterialFunctions02/Math/DeleteReference4x4Matrix",
+"expose": false,
+"desc": "Transform a vector into a new basis",
+"nodes": 14,
+"calls": [
+"BreakOutFloat4Components"
+]
+},
+{
+"name": "DeriveNormalZ_Function",
+"pkg": "/Engine/Functions/Engine_MaterialFunctions02/Math/DeriveNormalZ_Function",
+"expose": true,
+"desc": "DeriveNormalZ expanded into a material function, including helpful features like safe normalization and a z sign input.",
+"nodes": 12,
+"calls": [
+"SafeNormalize"
+]
+},
+{
+"name": "FindSaturation",
+"pkg": "/Engine/Functions/Engine_MaterialFunctions02/Math/FindSaturation",
+"expose": true,
+"desc": "Finds the saturation of a color.",
+"nodes": 13,
+"calls": [
+"BreakOutFloat3Components"
+]
+},
+{
+"name": "LineIntervalIntersection",
+"pkg": "/Engine/Functions/Engine_MaterialFunctions02/Math/LineIntervalIntersection",
+"expose": true,
+"desc": "Returns the point of intersection for two lines. The X value for the endpoints of both lines must match. A Y value will be calculated from the interval.",
+"nodes": 20,
+"calls": []
+},
+{
+"name": "ManualWorldToScreenUVsTransform",
+"pkg": "/Engine/Functions/Engine_MaterialFunctions02/Math/ManualWorldToScreenUVsTransform",
+"expose": true,
+"desc": "This function will allow one to manually recreate any perspective viewport without the use of any intrinsic view properties. This is helpful for Render to texture passes.",
+"nodes": 44,
+"calls": [
+"FOV",
+"ScreenResolution",
+"BreakOutFloat2Components"
+]
+},
+{
+"name": "MultiplyAdd",
+"pkg": "/Engine/Functions/Engine_MaterialFunctions02/Math/MultiplyAdd",
+"expose": true,
+"desc": "Modulate the \"add\" input by by the base input and then add the result to the base input.",
+"nodes": 5,
+"calls": []
+},
+{
+"name": "pythagoreanTheorum",
+"pkg": "/Engine/Functions/Engine_MaterialFunctions02/Math/pythagoreanTheorum",
+"expose": false,
+"desc": "",
+"nodes": 5,
+"calls": []
+},
+{
+"name": "QuatAxisAngleConversions",
+"pkg": "/Engine/Functions/Engine_MaterialFunctions02/Math/QuatAxisAngleConversions",
+"expose": false,
+"desc": "Convert a quat to an angle axis and vice versa.",
+"nodes": 20,
+"calls": [
+"BreakOutFloat4Components"
+]
+},
+{
+"name": "Refract",
+"pkg": "/Engine/Functions/Engine_MaterialFunctions02/Math/Refract",
+"expose": false,
+"desc": "",
+"nodes": 20,
+"calls": []
+},
+{
+"name": "RGBtoHSV",
+"pkg": "/Engine/Functions/Engine_MaterialFunctions02/Math/RGBtoHSV",
+"expose": true,
+"desc": "Converts RGB colors to HSV (hue saturation and value)",
+"nodes": 87,
+"calls": [
+"MakeFloat3",
+"BreakOutFloat3Components",
+"DebugFloat3Values",
+"BreakOutFloat3Components",
+"BreakOutFloat3Components",
+"MakeFloat3",
+"MakeFloat3",
+"MakeFloat3",
+"MakeFloat3",
+"MakeFloat3",
+"MakeFloat3",
+"DebugFloat3Values",
+"DebugFloat3Values",
+"DebugFloat3Values"
+]
+},
+{
+"name": "TransformNormals_Tangent_to_Vertex",
+"pkg": "/Engine/Functions/Engine_MaterialFunctions02/Math/TransformNormals_Tangent_to_Vertex",
+"expose": true,
+"desc": "Useful for when you want a World Aligned texture to pick up on mesh vertex normals but NOT tangent vectors.",
+"nodes": 18,
+"calls": [
+"CreateThirdOrthogonalVector",
+"Transform3x3Matrix",
+"MakeFloat3"
+]
+},
+{
+"name": "TransformToClipSpace",
+"pkg": "/Engine/Functions/Engine_MaterialFunctions02/Math/TransformToClipSpace",
+"expose": false,
+"desc": "Transforms a world position into clip space (render buffer uv space).",
+"nodes": 7,
+"calls": []
+},
+{
+"name": "MS_CanopyCreatorMeshExpansion",
+"pkg": "/Engine/Functions/Engine_MaterialFunctions02/MAXScripts/MS_CanopyCreatorMeshExpansion",
+"expose": true,
+"desc": "This function  widens strips of polies along the U of their UVs.  These strips shouuld be extremely thin and imported with remove degenerate triangles disabled. Useful for Hair, Grass, Cables etc.",
+"nodes": 40,
+"calls": [
+"CreateThirdOrthogonalVector",
+"Transform3x3Matrix",
+"TangentBasis",
+"BreakOutFloat2Components"
+]
+},
+{
+"name": "MS_MultiNormal_UVnormals",
+"pkg": "/Engine/Functions/Engine_MaterialFunctions02/MAXScripts/MS_MultiNormal_UVnormals",
+"expose": true,
+"desc": "This material function was designed to be used in conjunction with the MAXScript located here \"\\UE4\\Engine\\Extras\\3dsMaxScripts\\MultiNormal.ms\". This particular function outputs vertex normals stored in the UVs. ",
+"nodes": 23,
+"calls": [
+"BreakOutFloat2Components",
+"BreakOutFloat3Components",
+"MakeFloat3",
+"BreakOutFloat3Components",
+"BreakOutFloat2Components"
+]
+},
+{
+"name": "MS_MultiNormal_VertexColorNormals",
+"pkg": "/Engine/Functions/Engine_MaterialFunctions02/MAXScripts/MS_MultiNormal_VertexColorNormals",
+"expose": true,
+"desc": "This material function was designed to be used in conjunction with the MAXScript located here \"\\UE4\\Engine\\Extras\\3dsMaxScripts\\MultiNormal.ms\". This particular function outputs vertex normals stored in the Vertex Colors. ",
+"nodes": 5,
+"calls": []
+},
+{
+"name": "MS_SequencePainter_Sequence",
+"pkg": "/Engine/Functions/Engine_MaterialFunctions02/MAXScripts/MS_SequencePainter_Sequence",
+"expose": true,
+"desc": "",
+"nodes": 4,
+"calls": [
+"BreakOutFloat2Components"
+]
+},
+{
+"name": "MS_SequencePainter_SequenceFlipbook",
+"pkg": "/Engine/Functions/Engine_MaterialFunctions02/MAXScripts/MS_SequencePainter_SequenceFlipbook",
+"expose": true,
+"desc": "This function will create a mesh flipbook from assets processed with the \"Sequence Painter\" section of the \"Texture Morph\"  MAXScript.",
+"nodes": 16,
+"calls": [
+"ComponentPivotLocation",
+"TimeWithSpeedVariable",
+"BreakOutFloat2Components"
+]
+},
+{
+"name": "ms_StaticMeshSkeletalAnimation",
+"pkg": "/Engine/Functions/Engine_MaterialFunctions02/MAXScripts/ms_StaticMeshSkeletalAnimation",
+"expose": true,
+"desc": "This material function decodes the skeletal mesh animation textures and bone index data packed by the 3DS MAXScript located here: ...Engine\\Extras\\3dsMaxScripts\\StaticMeshSkeletalAnimation.ms. For more information please refer to the guide button with the script and online documentation.",
+"nodes": 34,
+"calls": [
+"FixRotateAboutAxisNormals",
+"MakeFloat2",
+"MakeFloat2",
+"SafeNormalize",
+"SafeNormalize"
+]
+},
+{
+"name": "ms_StaticMeshSkeletalAnimationHighQuality",
+"pkg": "/Engine/Functions/Engine_MaterialFunctions02/MAXScripts/ms_StaticMeshSkeletalAnimationHighQuality",
+"expose": true,
+"desc": "This material function decodes the skeletal mesh animation textures and bone index data packed by the 3DS MAXScript located here: ...Engine\\Extras\\3dsMaxScripts\\StaticMeshSkeletalAnimation.ms. When using this material function in a chain, feed the output vectors to the subsequent material function. You'll only need to pipe the normal texture input into the last material function. The last instance of the function should be connected to the base materials custom uv inputs.  For more information please refer to the guide button with the script and online documentation. ",
+"nodes": 70,
+"calls": [
+"MakeFloat2",
+"Transform3x3Matrix",
+"BreakOutFloat3Components",
+"BreakOutFloat3Components",
+"MakeFloat2",
+"MakeFloat2",
+"MakeFloat2",
+"BreakOutFloat2Components",
+"BreakOutFloat2Components",
+"BreakOutFloat3Components"
+]
+},
+{
+"name": "MS_VertexAnimationTools_MorphTargets",
+"pkg": "/Engine/Functions/Engine_MaterialFunctions02/MAXScripts/MS_VertexAnimationTools_MorphTargets",
+"expose": true,
+"desc": "This material function will apply the VertexAnimationTools morph target to an appropriate static mesh. ",
+"nodes": 51,
+"calls": [
+"GradientMap_Multi",
+"BreakOutFloat2Components",
+"BreakOutFloat3Components",
+"BreakOutFloat2Components",
+"GradientMap_Multi",
+"TimeWithSpeedVariable",
+"UnpackNormalFromFloat",
+"GradientMap_Multi",
+"GradientMap_Multi"
+]
+},
+{
+"name": "DynamicNormalFromDistanceField",
+"pkg": "/Engine/Functions/Engine_MaterialFunctions02/Normals/DynamicNormalFromDistanceField",
+"expose": true,
+"desc": "Generate animated normals from offset distance fields using this material function. A normal lip will form as the distance field errodes away using a user specified alpha value. Note: multiple distance fields can dynamically be combined together using a \"min\" operation to generate fluid results. If you wish to invert the results invert the distance field before feeding it into the function. ",
+"nodes": 40,
+"calls": [
+"LinearGradient",
+"BreakOutFloat3Components",
+"CheapContrast",
+"CheapContrast",
+"CheapContrast",
+"MakeFloat3",
+"BreakOutFloat3Components",
+"HeightLerp",
+"TimeWithSpeedVariable",
+"MakeFloat3"
+]
+},
+{
+"name": "RotateNormalWhileMasking",
+"pkg": "/Engine/Functions/Engine_MaterialFunctions02/Normals/RotateNormalWhileMasking",
+"expose": false,
+"desc": "This will rotate a normal toward it's slope as the greyscale input increases. This is useful for thresholding a normal map and generating a lip around the newly masked areas.",
+"nodes": 14,
+"calls": []
+},
+{
+"name": "UnpackNormalFromFloat",
+"pkg": "/Engine/Functions/Engine_MaterialFunctions02/Normals/UnpackNormalFromFloat",
+"expose": true,
+"desc": "Unpack Normal/Float3 values from a scalar value",
+"nodes": 78,
+"calls": [
+"MakeFloat3",
+"DebugFloat4Values",
+"DebugFloat3Values",
+"DebugFloat3Values",
+"SafeNormalize",
+"PassThrough",
+"SafeNormalize",
+"DebugFloat3Values"
+]
+},
+{
+"name": "ParticleSizeByPixelUnits",
+"pkg": "/Engine/Functions/Engine_MaterialFunctions02/Particles/ParticleSizeByPixelUnits",
+"expose": true,
+"desc": "This function replaces the vertex shader for sprite particles with screen space sprites. The particles XY dimension are interpretted as the number of pixels that the particle should span rather than the number of world space units that the particle should occupy.",
+"nodes": 55,
+"calls": [
+"BreakOutFloat2Components",
+"BreakOutFloat2Components",
+"CameraDirectionVector",
+"TransformToClipSpace",
+"BreakOutFloat2Components"
+]
+},
+{
+"name": "PivotPainter_HierarchyData",
+"pkg": "/Engine/Functions/Engine_MaterialFunctions02/PivotPainter/PivotPainter_HierarchyData",
+"expose": true,
+"desc": "Processes and organizes world position and angle information stored in the model's uvs by the Pivot Painter MAXScript. ",
+"nodes": 92,
+"calls": [
+"ObjectScale",
+"AddComponents",
+"SafeNormalize",
+"ProtectFrom0",
+"SafeNormalize"
+]
+},
+{
+"name": "PivotPainter_PerObjectData",
+"pkg": "/Engine/Functions/Engine_MaterialFunctions02/PivotPainter/PivotPainter_PerObjectData",
+"expose": true,
+"desc": "Processes and organizes world position and angle information stored in the model's uvs by the Pivot Painter MAXScript. ",
+"nodes": 30,
+"calls": [
+"ObjectScale"
+]
+},
+{
+"name": "PivotPainter_PerObjectFoliageData",
+"pkg": "/Engine/Functions/Engine_MaterialFunctions02/PivotPainter/PivotPainter_PerObjectFoliageData",
+"expose": true,
+"desc": "Processes and organizes world position and angle information stored in the model's uvs by the Pivot Painter MAXScript. ",
+"nodes": 38,
+"calls": [
+"Wind",
+"ObjectLocalToWorldData"
+]
+},
+{
+"name": "PivotPainter_TreeData",
+"pkg": "/Engine/Functions/Engine_MaterialFunctions02/PivotPainter/PivotPainter_TreeData",
+"expose": true,
+"desc": "Processes and organizes world position and angle information stored in the model's uvs by the painter script. The outputs starting with (tree) process the models uv information as it would be stored by the  Pivot Painter MAXScript. The outputs starting with (Leaf) process the uv information as it would be stored by the per object pivot painting section of the script.",
+"nodes": 117,
+"calls": [
+"Wind",
+"ObjectScale",
+"SafeNormalize",
+"AddComponents"
+]
+},
+{
+"name": "ProtectFrom0",
+"pkg": "/Engine/Functions/Engine_MaterialFunctions02/PivotPainter/ProtectFrom0",
+"expose": false,
+"desc": "",
+"nodes": 13,
+"calls": [
+"BreakOutFloat3Components"
+]
+},
+{
+"name": "TreeAnimationSines",
+"pkg": "/Engine/Functions/Engine_MaterialFunctions02/PivotPainter/TreeAnimationSines",
+"expose": false,
+"desc": "Add time and a gradient to create an animation used for trees",
+"nodes": 19,
+"calls": [
+"LinearSine",
+"LinearSine",
+"LinearSine",
+"LinearSine"
+]
+},
+{
+"name": "2dArrayLookupByIndex",
+"pkg": "/Engine/Functions/Engine_MaterialFunctions02/PivotPainter2/2dArrayLookupByIndex",
+"expose": true,
+"desc": "Finds an index's location in a 2d Array.",
+"nodes": 12,
+"calls": [
+"BreakOutFloat2Components",
+"BreakOutFloat2Components",
+"MakeFloat2"
+]
+},
+{
+"name": "ms_PivotPainter2_CalculateMeshElementIndex",
+"pkg": "/Engine/Functions/Engine_MaterialFunctions02/PivotPainter2/ms_PivotPainter2_CalculateMeshElementIndex",
+"expose": true,
+"desc": "Pulls the model elements element ID from the models uvs.",
+"nodes": 10,
+"calls": [
+"BreakOutFloat2Components",
+"BreakOutFloat2Components"
+]
+},
+{
+"name": "ms_PivotPainter2_Decode8BitAlphaAxisExtent",
+"pkg": "/Engine/Functions/Engine_MaterialFunctions02/PivotPainter2/ms_PivotPainter2_Decode8BitAlphaAxisExtent",
+"expose": true,
+"desc": "Rescale 8 bit axis extent texture data information from Pivot Painter 2 Into world space data.",
+"nodes": 4,
+"calls": []
+},
+{
+"name": "ms_PivotPainter2_DecodeAxisVector",
+"pkg": "/Engine/Functions/Engine_MaterialFunctions02/PivotPainter2/ms_PivotPainter2_DecodeAxisVector",
+"expose": true,
+"desc": "Transforms Pivot Painter 2.0's local space vector info into world space vectors.",
+"nodes": 5,
+"calls": []
+},
+{
+"name": "ms_PivotPainter2_DecodePostion",
+"pkg": "/Engine/Functions/Engine_MaterialFunctions02/PivotPainter2/ms_PivotPainter2_DecodePostion",
+"expose": true,
+"desc": "Transforms Pivot Painter 2.0's local space position information into world position info.",
+"nodes": 3,
+"calls": []
+},
+{
+"name": "ms_PivotPainter2_ReturnParentTextureInfo",
+"pkg": "/Engine/Functions/Engine_MaterialFunctions02/PivotPainter2/ms_PivotPainter2_ReturnParentTextureInfo",
+"expose": true,
+"desc": "Read a parent sub object's texture data using Pivot Painter 2.0 parent index integer as float texture data.",
+"nodes": 10,
+"calls": [
+"2dArrayLookupByIndex"
+]
+},
+{
+"name": "ms_PivotPainter2_SampleLayerData",
+"pkg": "/Engine/Functions/Engine_MaterialFunctions02/PivotPainter2/ms_PivotPainter2_SampleLayerData",
+"expose": false,
+"desc": "",
+"nodes": 19,
+"calls": [
+"ms_PivotPainter2_Decode8BitAlphaAxisExtent",
+"ms_PivotPainter2_DecodeAxisVector",
+"ms_PivotPainter2_DecodePostion",
+"ms_PivotPainter2_ReturnParentTextureInfo",
+"ms_PivotPainter2_UnpackIntegerAsFloat"
+]
+},
+{
+"name": "PivotPainter2FoliageAnimation",
+"pkg": "/Engine/Functions/Engine_MaterialFunctions02/PivotPainter2/PivotPainter2FoliageAnimation",
+"expose": false,
+"desc": "",
+"nodes": 139,
+"calls": [
+"ms_PivotPainter2_ReturnParentTextureInfo",
+"ms_PivotPainter2_DecodePostion",
+"ms_PivotPainter2_DecodeAxisVector",
+"ms_PivotPainter2_Decode8BitAlphaAxisExtent",
+"FixRotateAboutAxisNormals",
+"BreakOutFloat2Components",
+"ObjectScale",
+"ms_PivotPainter2_UnpackIntegerAsFloat"
+]
+},
+{
+"name": "PivotPainter2FoliageShader",
+"pkg": "/Engine/Functions/Engine_MaterialFunctions02/PivotPainter2/PivotPainter2FoliageShader",
+"expose": true,
+"desc": "This material function contains texture and numeric parameters that should be altered to fit your particular asset. It is suggested that this be done at the material instance level. ",
+"nodes": 175,
+"calls": [
+"PivotPainter2FoliageAnimation",
+"Lerp_Multiple_Float2",
+"Lerp_Multiple_Float2",
+"PivotPainter2FoliageAnimation",
+"PivotPainter2FoliageAnimation",
+"ms_PivotPainter2_UnpackIntegerAsFloat",
+"ms_PivotPainter2_UnpackIntegerAsFloat",
+"ms_PivotPainter2_ReturnParentTextureInfo",
+"ms_PivotPainter2_ReturnParentTextureInfo",
+"ms_PivotPainter2_CalculateMeshElementIndex",
+"ms_PivotPainter2_ReturnParentTextureInfo",
+"ms_PivotPainter2_UnpackIntegerAsFloat",
+"PivotPainter2FoliageAnimation"
+]
+},
+{
+"name": "StaticMeshDecal_Function",
+"pkg": "/Engine/Functions/Engine_MaterialFunctions02/StaticMeshDecals/StaticMeshDecal_Function",
+"expose": true,
+"desc": "Use this function with \"1x1x1_Box_Pivot_-XYZ\" to draw decal like projections on to surfaces. The material should use shader domains other than the decal domain.",
+"nodes": 49,
+"calls": [
+"WorldPositionBehindTranslucency",
+"ObjectScale",
+"ObjectPivotPoint",
+"ComponentBasisVectors",
+"BreakOutFloat3Components",
+"BreakOutFloat3Components"
+]
+},
+{
+"name": "3dParticleOpacity",
+"pkg": "/Engine/Functions/Engine_MaterialFunctions02/Texturing/3dParticleOpacity",
+"expose": true,
+"desc": "",
+"nodes": 49,
+"calls": []
+},
+{
+"name": "3DParticleUVs",
+"pkg": "/Engine/Functions/Engine_MaterialFunctions02/Texturing/3DParticleUVs",
+"expose": false,
+"desc": "Moves through a flipbook texture based on the cameras position compared to the object center.",
+"nodes": 20,
+"calls": [
+"VectorToRadialValue"
+]
+},
+{
+"name": "3DSandMayaUVCoordinates",
+"pkg": "/Engine/Functions/Engine_MaterialFunctions02/Texturing/3DSandMayaUVCoordinates",
+"expose": true,
+"desc": "Inverts the green channel in each set of model uvs to place 0,0 in the bottom left hand corner to match 3D Studio Max and Mayas UV layouts. Flipping the values are important if you're storing specific values in the uv channels.",
+"nodes": 24,
+"calls": []
+},
+{
+"name": "CustomRotator",
+"pkg": "/Engine/Functions/Engine_MaterialFunctions02/Texturing/CustomRotator",
+"expose": true,
+"desc": "Rotator with rotation center exposed and a rotation angle on 0-1 scale. A rotation angle value of 1 is equal to one full rotation.",
+"nodes": 17,
+"calls": []
+},
+{
+"name": "FlipBook_MotionVectors",
+"pkg": "/Engine/Functions/Engine_MaterialFunctions02/Texturing/FlipBook_MotionVectors",
+"expose": true,
+"desc": "Flipbook with additional options for Motion Vectors. Animates a texture in a flipbook like fashion. ",
+"nodes": 98,
+"calls": []
+},
+{
+"name": "FlipBook_UniformNonUniform",
+"pkg": "/Engine/Functions/Engine_MaterialFunctions02/Texturing/FlipBook_UniformNonUniform",
+"expose": false,
+"desc": "This is a special version of the flipbook function only useful to the RenderToTexture blueprint. It allows you to sample Non-Uniform flipbooks from within Uniform Textures. Ie, like a letterboxed flipbook which is how all RenderTarget Previews are set up.",
+"nodes": 44,
+"calls": [
+"Round",
+"ScaleUVsByCenter"
+]
+},
+{
+"name": "Flowmaps_2D",
+"pkg": "/Engine/Functions/Engine_MaterialFunctions02/Texturing/Flowmaps_2D",
+"expose": true,
+"desc": "This 2D version of flowmaps is designed to be the 2D version of the 3D flowmap function. It is designed to work using World XY Coordinates instead of UVs.",
+"nodes": 28,
+"calls": []
+},
+{
+"name": "Flowmaps_3D",
+"pkg": "/Engine/Functions/Engine_MaterialFunctions02/Texturing/Flowmaps_3D",
+"expose": true,
+"desc": "Performs Flowmap blending using a Volume Texture.",
+"nodes": 28,
+"calls": []
+},
+{
+"name": "FlowMaps_Simple",
+"pkg": "/Engine/Functions/Engine_MaterialFunctions02/Texturing/FlowMaps_Simple",
+"expose": true,
+"desc": "Pushes the Diffuse and Normal textures along the flow map vectors. See Material'/Engine/Functions/Engine_MaterialFunctions02/ExampleContent/FlowMaps.FlowMaps' for setting suggestions or additional techniques.",
+"nodes": 75,
+"calls": [
+"LinearSine",
+"AddComponents",
+"AddComponents",
+"BlendAngleCorrectedNormals",
+"Transform3x3Matrix",
+"MakeVectorsOrthogonal",
+"TimeWithSpeedVariable"
+]
+},
+{
+"name": "FlowMaps_UV1",
+"pkg": "/Engine/Functions/Engine_MaterialFunctions02/Texturing/FlowMaps_UV1",
+"expose": true,
+"desc": "Pushes the Diffuse and Normal textures along the flow map vectors. See Material'/Engine/Functions/Engine_MaterialFunctions02/ExampleContent/FlowMaps.FlowMaps' for setting suggestions or additional techniques.",
+"nodes": 79,
+"calls": [
+"LinearSine",
+"AddComponents",
+"AddComponents",
+"BlendAngleCorrectedNormals",
+"Transform3x3Matrix",
+"MakeVectorsOrthogonal",
+"ComputeMipLevel",
+"TimeWithSpeedVariable"
+]
+},
+{
+"name": "HeightLerpWithTwoHeightMaps",
+"pkg": "/Engine/Functions/Engine_MaterialFunctions02/Texturing/HeightLerpWithTwoHeightMaps",
+"expose": true,
+"desc": "Lerp between two values or textures based off of two height map and a transition value.",
+"nodes": 22,
+"calls": [
+"CheapContrast"
+]
+},
+{
+"name": "RaiseBlackLevelsByPercentage",
+"pkg": "/Engine/Functions/Engine_MaterialFunctions02/Texturing/RaiseBlackLevelsByPercentage",
+"expose": true,
+"desc": "Raises the black levels of an input value based on a percentage provided in the \"black intensity level\" parameter. Note: the image input values should range from 0-1.  ",
+"nodes": 6,
+"calls": []
+},
+{
+"name": "TangentSpaceFlowComplex",
+"pkg": "/Engine/Functions/Engine_MaterialFunctions02/Texturing/TangentSpaceFlowComplex",
+"expose": false,
+"desc": "Pushing the FlowTexture along the direction of the FlowDirection",
+"nodes": 45,
+"calls": [
+"TimeWithSpeedVariable",
+"LinearSine"
+]
+},
+{
+"name": "WorldAlignedTextures_Complex",
+"pkg": "/Engine/Functions/Engine_MaterialFunctions02/Texturing/WorldAlignedTextures_Complex",
+"expose": true,
+"desc": "Tiles a texture in worldspace",
+"nodes": 136,
+"calls": [
+"CheapContrast",
+"CheapContrast",
+"WorldAlignedNormals_HighQuality",
+"HeightLerpWithTwoHeightMaps",
+"HeightLerpWithTwoHeightMaps",
+"BreakOutFloat3Components",
+"BreakOutFloat3Components",
+"BreakOutFloat3Components"
+]
+},
+{
+"name": "WorldAlignedTextures_Complex_OptimizationAttempt",
+"pkg": "/Engine/Functions/Engine_MaterialFunctions02/Texturing/WorldAlignedTextures_Complex_OptimizationAttempt",
+"expose": false,
+"desc": "Tiles a texture in worldspace",
+"nodes": 148,
+"calls": [
+"CheapContrast",
+"CheapContrast",
+"WorldAlignedNormals_HighQuality",
+"HeightLerpWithTwoHeightMaps",
+"HeightLerpWithTwoHeightMaps"
+]
+},
+{
+"name": "WorldPositionWithScale",
+"pkg": "/Engine/Functions/Engine_MaterialFunctions02/Texturing/WorldPositionWithScale",
+"expose": true,
+"desc": "WorldPosition divided by a number and split into common configurations.",
+"nodes": 9,
+"calls": []
+},
+{
+"name": "BlendAngleCorrectedNormals_WS",
+"pkg": "/Engine/Functions/Engine_MaterialFunctions02/Utility/BlendAngleCorrectedNormals_WS",
+"expose": true,
+"desc": "Corrects the normal direction of normal map that is combined with another normal map. This function works with world space vectors.",
+"nodes": 7,
+"calls": []
+},
+{
+"name": "BumpOffset_advanced",
+"pkg": "/Engine/Functions/Engine_MaterialFunctions02/Utility/BumpOffset_Advanced",
+"expose": true,
+"desc": "",
+"nodes": 16,
+"calls": []
+},
+{
+"name": "CameraVectorWithWPOOptions",
+"pkg": "/Engine/Functions/Engine_MaterialFunctions02/Utility/CameraVectorWithWPOOptions",
+"expose": true,
+"desc": "Retrieves the camera vector with or without vertex shader offsets.",
+"nodes": 10,
+"calls": []
+},
+{
+"name": "CustomReflectionVector",
+"pkg": "/Engine/Functions/Engine_MaterialFunctions02/Utility/CustomReflectionVector",
+"expose": true,
+"desc": "Input a normal to generate a reflection vector independant of the default reflection vector and the normals input on the base shader.",
+"nodes": 12,
+"calls": []
+},
+{
+"name": "DebugFloat3Values",
+"pkg": "/Engine/Functions/Engine_MaterialFunctions02/Utility/DebugFloat3Values",
+"expose": true,
+"desc": "Plug a vector into the function and then preview the output to view the numeric values of the input vector.",
+"nodes": 25,
+"calls": [
+"DebugScalarValues",
+"DebugScalarValues",
+"DebugScalarValues",
+"TextureCropping",
+"BreakOutFloat3Components"
+]
+},
+{
+"name": "DebugFloat4Values",
+"pkg": "/Engine/Functions/Engine_MaterialFunctions02/Utility/DebugFloat4Values",
+"expose": true,
+"desc": "Plug a vector into the function and then preview the output to view the numeric values of the input vector.",
+"nodes": 31,
+"calls": [
+"DebugScalarValues",
+"DebugScalarValues",
+"DebugScalarValues",
+"TextureCropping",
+"DebugScalarValues",
+"BreakOutFloat4Components"
+]
+},
+{
+"name": "DebugOnOff",
+"pkg": "/Engine/Functions/Engine_MaterialFunctions02/Utility/DebugOnOff",
+"expose": true,
+"desc": "Useful for doing AB comparrison in material",
+"nodes": 5,
+"calls": []
+},
+{
+"name": "DebugTimeSine",
+"pkg": "/Engine/Functions/Engine_MaterialFunctions02/Utility/DebugTimeSine",
+"expose": true,
+"desc": "useful for seeing what a scalar value does between 0 and 1",
+"nodes": 6,
+"calls": []
+},
+{
+"name": "DepthFromWorldPosition",
+"pkg": "/Engine/Functions/Engine_MaterialFunctions02/Utility/DepthFromWorldPosition",
+"expose": true,
+"desc": "Returns the same value that Pixel Depth or Scene Depth Return but using an arbitrary world position.",
+"nodes": 7,
+"calls": [
+"CameraDirectionVector"
+]
+},
+{
+"name": "DitherTemporalAA",
+"pkg": "/Engine/Functions/Engine_MaterialFunctions02/Utility/DitherTemporalAA",
+"expose": true,
+"desc": "Stipple pattern/Dither  in screen space and time to work well with TemporalAA for things like masked translucency or anisotropic materials",
+"nodes": 16,
+"calls": [
+"ScreenAlignedPixelToPixelUVs"
+]
+},
+{
+"name": "DynamicBranch",
+"pkg": "/Engine/Functions/Engine_MaterialFunctions02/Utility/DynamicBranch",
+"expose": true,
+"desc": "The code connected to the \"Color Input 1\" will be executed if the alpha is greater than 0 and the \"Color Input 0\" input code will be evaluated  if the alpha is 0. Dynamic branches are best used when masking 20 or more instructions or a texture sample.",
+"nodes": 6,
+"calls": []
+},
+{
+"name": "IsFloatValid",
+"pkg": "/Engine/Functions/Engine_MaterialFunctions02/Utility/IsFloatValid",
+"expose": true,
+"desc": "Returns 1 if the float is a real number and 0 if it is either infinite or a NaN.",
+"nodes": 3,
+"calls": []
+},
+{
+"name": "Round",
+"pkg": "/Engine/Functions/Engine_MaterialFunctions02/Utility/Round",
+"expose": true,
+"desc": "Rounds a number to the next closest whole number",
+"nodes": 11,
+"calls": [
+"Sign"
+]
+},
+{
+"name": "Sign",
+"pkg": "/Engine/Functions/Engine_MaterialFunctions02/Utility/Sign",
+"expose": false,
+"desc": "Returns a -1 for negative numbers, a 1 for positive numbers and 0 for 0.",
+"nodes": 7,
+"calls": []
+},
+{
+"name": "Sine_Remapped",
+"pkg": "/Engine/Functions/Engine_MaterialFunctions02/Utility/Sine_Remapped",
+"expose": true,
+"desc": "remaps the output of a sine wave to two colors/vectors specified by the user.",
+"nodes": 7,
+"calls": []
+},
+{
+"name": "StencilMaskCompare",
+"pkg": "/Engine/Functions/Engine_MaterialFunctions02/Utility/StencilMaskCompare",
+"expose": true,
+"desc": "Compares a float to the stencil buffer. White if true - black if false.",
+"nodes": 7,
+"calls": []
+},
+{
+"name": "SumOfAConsecutiveNumberSequence",
+"pkg": "/Engine/Functions/Engine_MaterialFunctions02/Utility/SumOfAConsecutiveNumberSequence",
+"expose": true,
+"desc": "This will find the sum of numbers up to the integer inserted. I.e. [ 1+2+3...+ n ].",
+"nodes": 6,
+"calls": []
+},
+{
+"name": "Swizzle",
+"pkg": "/Engine/Functions/Engine_MaterialFunctions02/Utility/Swizzle",
+"expose": true,
+"desc": "",
+"nodes": 14,
+"calls": []
+},
+{
+"name": "VectorToRadialValue",
+"pkg": "/Engine/Functions/Engine_MaterialFunctions02/Utility/VectorToRadialValue",
+"expose": true,
+"desc": "The input coordinates or vector will be transformed into radial coordinates. In the case of a vector the angle will be output in one channel and the length of the vector in the other.",
+"nodes": 28,
+"calls": []
+},
+{
+"name": "ObjectAlignedVirtualPlaneCoordinates",
+"pkg": "/Engine/Functions/Engine_MaterialFunctions02/UVs/ObjectAlignedVirtualPlaneCoordinates",
+"expose": true,
+"desc": "Draws 2d coordinate at a specified alignment and position.",
+"nodes": 50,
+"calls": [
+"ObjectScale",
+"ObjectScale"
+]
+},
+{
+"name": "PanTextureCoordinateChannelfrom-1ton+1",
+"pkg": "/Engine/Functions/Engine_MaterialFunctions02/UVs/PanTextureCoordinateChannelfrom-1toN+1",
+"expose": true,
+"desc": "This function pans a 0-1 texture coordinate channel from -1 to the number of tiled units +1. This is useful when used in conjunction with textures with clamped coordinates.",
+"nodes": 12,
+"calls": [
+"TimeWithSpeedVariable"
+]
+},
+{
+"name": "PanTextureCoordinateFrom-1toN+1",
+"pkg": "/Engine/Functions/Engine_MaterialFunctions02/UVs/PanTextureCoordinateFrom-1toN+1",
+"expose": true,
+"desc": "This function pans 0-1 uv coordinates from -1 to the number of tiled units +1. This is useful when used in conjunction with textures with clamped coordinates.",
+"nodes": 12,
+"calls": [
+"PanTextureCoordinateChannelfrom-1ton+1",
+"PanTextureCoordinateChannelfrom-1ton+1",
+"BreakOutFloat2Components",
+"BreakOutFloat2Components",
+"BreakOutFloat2Components",
+"TimeWithSpeedVariable"
+]
+},
+{
+"name": "UVBrickPatterns",
+"pkg": "/Engine/Functions/Engine_MaterialFunctions02/UVs/UVBrickPatterns",
+"expose": true,
+"desc": "Takes coordinates and manipulates thems to form an offset grid patten much like bricks. ",
+"nodes": 21,
+"calls": []
+},
+{
+"name": "WorldPositionBehindFromDepth_experimental",
+"pkg": "/Engine/Functions/Engine_MaterialFunctions02/UVs/WorldPositionBehindFromDepth_experimental",
+"expose": true,
+"desc": "This will recreate the scenes world position behind a translucent surface. ",
+"nodes": 19,
+"calls": [
+"WorldPositionWithScale",
+"CameraDirectionVector"
+]
+},
+{
+"name": "WorldPositionBehindTranslucency",
+"pkg": "/Engine/Functions/Engine_MaterialFunctions02/UVs/WorldPositionBehindTranslucency",
+"expose": true,
+"desc": "This will recreate the scenes world position behind a translucent surface. ",
+"nodes": 20,
+"calls": [
+"WorldPositionWithScale",
+"CameraDirectionVector"
+]
+},
+{
+"name": "WorldSpaceAlignedScreenCoordinates",
+"pkg": "/Engine/Functions/Engine_MaterialFunctions02/UVs/WorldSpaceAlignedScreenCoordinates",
+"expose": true,
+"desc": "Moves the center of screen aligned coordinates to the center of a world position. A second output scales the results based on the users fov and view size to maintain a consistent look across multiple resolutions.",
+"nodes": 21,
+"calls": [
+"TransformToClipSpace",
+"BreakOutFloat2Components",
+"ScreenResolution",
+"FOV",
+"ComponentPivotLocation"
+]
+},
+{
+"name": "AlignMeshToTheCamera",
+"pkg": "/Engine/Functions/Engine_MaterialFunctions02/WorldPositionOffset/AlignMeshToTheCamera",
+"expose": true,
+"desc": "Aligns a static mesh to the camera and allows the user to rotate the mesh by altering the objects basis vectors.",
+"nodes": 38,
+"calls": [
+"ComponentPivotLocation",
+"Transform3x3Matrix",
+"ObjectScale",
+"MakeVectorsOrthogonal",
+"Transform3x3Matrix",
+"CameraVectorWithWPOOptions",
+"InverseTransformMatrix",
+"MakeVectorsOrthogonal"
+]
+},
+{
+"name": "AttachMeshToTheCamera",
+"pkg": "/Engine/Functions/Engine_MaterialFunctions02/WorldPositionOffset/AttachMeshToTheCamera",
+"expose": true,
+"desc": "Attaches a static mesh to the camera and allows the user to rotate the mesh by altering the object bases and also provides a camera space offset variable.",
+"nodes": 17,
+"calls": [
+"Transform3x3Matrix",
+"ObjectScale",
+"MakeVectorsOrthogonal"
+]
+},
+{
+"name": "ComponentBasisVectors",
+"pkg": "/Engine/Functions/Engine_MaterialFunctions02/WorldPositionOffset/ComponentBasisVectors",
+"expose": false,
+"desc": "The local XYZ component transform vectors in world space.",
+"nodes": 9,
+"calls": []
+},
+{
+"name": "DropletParticleVertexShader",
+"pkg": "/Engine/Functions/Engine_MaterialFunctions02/WorldPositionOffset/DropletParticleVertexShader",
+"expose": false,
+"desc": "Make a camera aligned particle distort like a raindrop at different viewing angles. The X particle dimension define the sphere radius and the y particle dimension define the water drop length.",
+"nodes": 62,
+"calls": [
+"Transform3x3Matrix",
+"MakeVectorsOrthogonal",
+"CameraDirectionVector"
+]
+},
+{
+"name": "GenerateASpline",
+"pkg": "/Engine/Functions/Engine_MaterialFunctions02/WorldPositionOffset/GenerateASpline",
+"expose": true,
+"desc": "Generate a Catmull-Rom spline.",
+"nodes": 64,
+"calls": []
+},
+{
+"name": "Gravity_WPO",
+"pkg": "/Engine/Functions/Engine_MaterialFunctions02/WorldPositionOffset/Gravity_WPO",
+"expose": true,
+"desc": "Find the velocity and updated position of an object that's falling on earth. ",
+"nodes": 14,
+"calls": []
+},
+{
+"name": "ObjectPivotPoint",
+"pkg": "/Engine/Functions/Engine_MaterialFunctions02/WorldPositionOffset/ObjectPivotPoint",
+"expose": true,
+"desc": "Returns the object's pivot point in world space. This is not compatible with the pixel shader.",
+"nodes": 5,
+"calls": []
+},
+{
+"name": "PivotAxis",
+"pkg": "/Engine/Functions/Engine_MaterialFunctions02/WorldPositionOffset/PivotAxis",
+"expose": true,
+"desc": "Creates a common pivot location on arbitrary axes. This is helpful for creating flag motion. Instead of using a single pivot point near the top of the flag, use a shared z point and unique xy location data to create a more realistic connection along the object's width. Note: this shader node only supports uniform scaling. Also, the rotate about axis axis and the pivot axis/pos should not coincide.",
+"nodes": 13,
+"calls": [
+"ObjectScale"
+]
+},
+{
+"name": "RotateAboutWorldAxis_cheap",
+"pkg": "/Engine/Functions/Engine_MaterialFunctions02/WorldPositionOffset/RotateAboutWorldAxis_cheap",
+"expose": true,
+"desc": "This function cheaply rotates objects around world axes. Input the angle you would like to use and attach the output to world position offset.",
+"nodes": 76,
+"calls": [
+"ObjectPivotPoint"
+]
+},
+{
+"name": "SineWithNormalSupport",
+"pkg": "/Engine/Functions/Engine_MaterialFunctions02/WorldPositionOffset/SineWithNormalSupport",
+"expose": false,
+"desc": "Very specific material function that projects into world space and then maps a normal map in that direction and bends its normals to face in the new direction.  For test purposes only. (May remove eventually)  Outputs worls space normals",
+"nodes": 32,
+"calls": [
+"TimeWithSpeedVariable",
+"VectorToRadialValue"
+]
+},
+{
+"name": "SplineBasedModelDeformation",
+"pkg": "/Engine/Functions/Engine_MaterialFunctions02/WorldPositionOffset/SplineBasedModelDeformation",
+"expose": true,
+"desc": "Deform a model around a spline that is created with the four control point inputs. P0 through P3. P0 and P3 are tangent handles.",
+"nodes": 50,
+"calls": [
+"GenerateASpline",
+"Transform3x3Matrix",
+"CreateThirdOrthogonalVector",
+"BreakOutFloat2Components",
+"SafeNormalize"
+]
+},
+{
+"name": "Sprite_Capsule",
+"pkg": "/Engine/Functions/Engine_MaterialFunctions02/WorldPositionOffset/Sprite_Capsule",
+"expose": true,
+"desc": "The material function performs a number of functions to turn a particle sprite, or plane, into a velocity aligned capsule. ",
+"nodes": 187,
+"calls": [
+"StretchGradient",
+"SafeNormalize",
+"BreakOutFloat2Components",
+"LinearGradient",
+"Transform3x3Matrix",
+"LinearGradient"
+]
+},
+{
+"name": "Sprite_Ellipsoid",
+"pkg": "/Engine/Functions/Engine_MaterialFunctions02/WorldPositionOffset/Sprite_Ellipsoid",
+"expose": true,
+"desc": "The material function will align a particle, or plane, to a normalized velocity vector, and scale on that axis while maintaining it's screen-alignment. The distortion along the velocity vector disappears when the vector and the viewer's line of sight align. The module can be used to represent velocity aligned ellipsoidal shapes on quads.",
+"nodes": 52,
+"calls": [
+"BreakOutFloat2Components"
+]
+},
+{
+"name": "Sprite_TearDrop",
+"pkg": "/Engine/Functions/Engine_MaterialFunctions02/WorldPositionOffset/Sprite_TearDrop",
+"expose": true,
+"desc": "Stretch a particle out along the velocity vector when it's velocity is perpendicular to the view vector.",
+"nodes": 102,
+"calls": [
+"BreakOutFloat2Components",
+"BreakOutFloat2Components",
+"BreakOutFloat2Components",
+"BreakOutFloat2Components",
+"SafeNormalize",
+"SafeNormalize"
+]
+},
+{
+"name": "StaticMeshMorphTargets",
+"pkg": "/Engine/Functions/Engine_MaterialFunctions02/WorldPositionOffset/StaticMeshMorphTargets",
+"expose": true,
+"desc": "Unpacks Morph Data From the 3ds Max Morph Packer Script",
+"nodes": 23,
+"calls": []
+},
+{
+"name": "UVLayoutToWorldSpacePosition",
+"pkg": "/Engine/Functions/Engine_MaterialFunctions02/WorldPositionOffset/UVLayoutToWorldSpacePosition",
+"expose": true,
+"desc": "Use in the world position offset input to visual uv coordinates in 3D. ",
+"nodes": 18,
+"calls": [
+"BreakOutFloat2Components"
+]
+},
+{
+"name": "Wind",
+"pkg": "/Engine/Functions/Engine_MaterialFunctions02/WorldPositionOffset/Wind",
+"expose": true,
+"desc": "Seperate outputs for wind strength, speed multiplied by time and a normalized wind vector.",
+"nodes": 12,
+"calls": []
+},
+{
+"name": "ComponentBasisVectors",
+"pkg": "/Engine/Functions/Engine_MaterialFunctions02/WorldPositionOffset/V2/ComponentBasisVectors",
+"expose": true,
+"desc": "The local XYZ component transform vectors in world space.",
+"nodes": 9,
+"calls": []
+},
+{
+"name": "Blend_ColorBurn",
+"pkg": "/Engine/Functions/Engine_MaterialFunctions03/Blends/Blend_ColorBurn",
+"expose": true,
+"desc": "The darker the Blend texture, the more color in the final result.  If the Blend is white, there will be no change.",
+"nodes": 8,
+"calls": []
+},
+{
+"name": "Blend_ColorDodge",
+"pkg": "/Engine/Functions/Engine_MaterialFunctions03/Blends/Blend_ColorDodge",
+"expose": true,
+"desc": "Divides the Base texture by the inverted Blend texture.",
+"nodes": 7,
+"calls": []
+},
+{
+"name": "Blend_Darken",
+"pkg": "/Engine/Functions/Engine_MaterialFunctions03/Blends/Blend_Darken",
+"expose": true,
+"desc": "Returns the darker of the two values for each pixel.",
+"nodes": 6,
+"calls": []
+},
+{
+"name": "Blend_Difference",
+"pkg": "/Engine/Functions/Engine_MaterialFunctions03/Blends/Blend_Difference",
+"expose": true,
+"desc": "Subtracts the Blend from the Base, Abs the results to ensure the results are positive.",
+"nodes": 7,
+"calls": []
+},
+{
+"name": "Blend_Exclusion",
+"pkg": "/Engine/Functions/Engine_MaterialFunctions03/Blends/Blend_Exclusion",
+"expose": true,
+"desc": "Halves the Blend and Base, combines them together, then partially inverts the results.",
+"nodes": 13,
+"calls": []
+},
+{
+"name": "Blend_HardLight",
+"pkg": "/Engine/Functions/Engine_MaterialFunctions03/Blends/Blend_HardLight",
+"expose": true,
+"desc": "Harsher version of Soft Light blend",
+"nodes": 32,
+"calls": []
+},
+{
+"name": "Blend_Lighten",
+"pkg": "/Engine/Functions/Engine_MaterialFunctions03/Blends/Blend_Lighten",
+"expose": true,
+"desc": "Returns the lighter of the two values for each pixel.",
+"nodes": 6,
+"calls": []
+},
+{
+"name": "Blend_LinearBurn",
+"pkg": "/Engine/Functions/Engine_MaterialFunctions03/Blends/Blend_LinearBurn",
+"expose": true,
+"desc": "Adds the two textures then subtracts one from the result",
+"nodes": 8,
+"calls": []
+},
+{
+"name": "Blend_LinearDodge",
+"pkg": "/Engine/Functions/Engine_MaterialFunctions03/Blends/Blend_LinearDodge",
+"expose": true,
+"desc": "Adds the base and blend together.",
+"nodes": 6,
+"calls": []
+},
+{
+"name": "Blend_LinearLight",
+"pkg": "/Engine/Functions/Engine_MaterialFunctions03/Blends/Blend_LinearLight",
+"expose": true,
+"desc": "Linear version of Overlay blend mode, harsh results.",
+"nodes": 30,
+"calls": []
+},
+{
+"name": "Blend_PinLight",
+"pkg": "/Engine/Functions/Engine_MaterialFunctions03/Blends/Blend_PinLight",
+"expose": true,
+"desc": "Softer version of Overlay, solid white or black as blend will not result in solid color.",
+"nodes": 32,
+"calls": []
+},
+{
+"name": "Blend_SoftLight",
+"pkg": "/Engine/Functions/Engine_MaterialFunctions03/Blends/Blend_SoftLight",
+"expose": true,
+"desc": "Softer version of Overlay, solid white or black as blend will not result in solid color.",
+"nodes": 33,
+"calls": []
+},
+{
+"name": "Lerp_ScratchGrime",
+"pkg": "/Engine/Functions/Engine_MaterialFunctions03/Blends/Lerp_ScratchGrime",
+"expose": true,
+"desc": "Use to creat Material layers that have scratches and grime",
+"nodes": 8,
+"calls": []
+},
+{
+"name": "Lerp_ScratchGrime2",
+"pkg": "/Engine/Functions/Engine_MaterialFunctions03/Blends/Lerp_ScratchGrime2",
+"expose": true,
+"desc": "Use to creat Material layers that have scratches and grime",
+"nodes": 10,
+"calls": []
+},
+{
+"name": "Motion_4WayChaos",
+"pkg": "/Engine/Functions/Engine_MaterialFunctions03/ComplexMotion/Motion_4WayChaos",
+"expose": false,
+"desc": "4-way diagonal motion",
+"nodes": 31,
+"calls": []
+},
+{
+"name": "Motion_4WayChaos_Normal",
+"pkg": "/Engine/Functions/Engine_MaterialFunctions03/ComplexMotion/Motion_4WayChaos_Normal",
+"expose": false,
+"desc": "4-way diagonal motion, normal maps only",
+"nodes": 27,
+"calls": []
+},
+{
+"name": "MultiplyVectorWithQuaternion",
+"pkg": "/Engine/Functions/Engine_MaterialFunctions03/Math/MultiplyVectorWithQuaternion",
+"expose": true,
+"desc": "",
+"nodes": 21,
+"calls": []
+},
+{
+"name": "PackTwoNormalizedFloats",
+"pkg": "/Engine/Functions/Engine_MaterialFunctions03/Math/PackTwoNormalizedFloats",
+"expose": true,
+"desc": "Packs two normalized floats (0-1) onto one single float. Precision is good to 3 decimal places, starts to lose precision at 4.",
+"nodes": 7,
+"calls": []
+},
+{
+"name": "RemapValueRange",
+"pkg": "/Engine/Functions/Engine_MaterialFunctions03/Math/RemapValueRange",
+"expose": true,
+"desc": "Generalized remapping function to explicitly remap an input range to an output range.",
+"nodes": 12,
+"calls": []
+},
+{
+"name": "RemapValueRangeNormalized",
+"pkg": "/Engine/Functions/Engine_MaterialFunctions03/Math/RemapValueRangeNormalized",
+"expose": true,
+"desc": "Generalized remapping function to explicitly remap an input range to 0 - 1.",
+"nodes": 8,
+"calls": []
+},
+{
+"name": "UnpackTwoNormalizedFloats",
+"pkg": "/Engine/Functions/Engine_MaterialFunctions03/Math/UnpackTwoNormalizedFloats",
+"expose": true,
+"desc": "Unpacks a float value encoded by the function PackTwoNormalizedFloats into two normalized floats (0-1) onto one single float. Precision is good to 3 decimal places, starts to lose precision at 4.",
+"nodes": 6,
+"calls": [
+"BreakOutFloat2Components"
+]
+},
+{
+"name": "WithinRange",
+"pkg": "/Engine/Functions/Engine_MaterialFunctions03/Math/WithinRange",
+"expose": true,
+"desc": "Returns 1 if a value is within the provided range limits. 0 otherwise.",
+"nodes": 10,
+"calls": []
+},
+{
+"name": "WithinRangeFloat3",
+"pkg": "/Engine/Functions/Engine_MaterialFunctions03/Math/WithinRangeFloat3",
+"expose": true,
+"desc": "Returns 1 if a value is within the provided range limits. 0 otherwise.",
+"nodes": 14,
+"calls": [
+"SplitComponents"
+]
+},
+{
+"name": "WithinRangeFloat4",
+"pkg": "/Engine/Functions/Engine_MaterialFunctions03/Math/WithinRangeFloat4",
+"expose": true,
+"desc": "Returns 1 if a value is within the provided range limits. 0 otherwise.",
+"nodes": 19,
+"calls": []
+},
+{
+"name": "WrapFloat",
+"pkg": "/Engine/Functions/Engine_MaterialFunctions03/Math/WrapFloat",
+"expose": true,
+"desc": "Similar to fmod with support for negative floats : returns a value between 0 and Wrap",
+"nodes": 7,
+"calls": []
+},
+{
+"name": "WrapFloat2",
+"pkg": "/Engine/Functions/Engine_MaterialFunctions03/Math/WrapFloat2",
+"expose": true,
+"desc": "Similar to fmod with support for negative floats : returns a value between 0 and Wrap",
+"nodes": 7,
+"calls": []
+},
+{
+"name": "WrapFloat3",
+"pkg": "/Engine/Functions/Engine_MaterialFunctions03/Math/WrapFloat3",
+"expose": true,
+"desc": "Similar to fmod with support for negative floats : returns a value between 0 and Wrap",
+"nodes": 7,
+"calls": []
+},
+{
+"name": "WrapFloat4",
+"pkg": "/Engine/Functions/Engine_MaterialFunctions03/Math/WrapFloat4",
+"expose": true,
+"desc": "Similar to fmod with support for negative floats : returns a value between 0 and Wrap",
+"nodes": 7,
+"calls": []
+},
+{
+"name": "Distance_Blend",
+"pkg": "/Engine/Functions/Engine_MaterialFunctions03/Particles/Distance_Blend",
+"expose": true,
+"desc": "Sets a distance and range to blend from 0 to 1",
+"nodes": 7,
+"calls": []
+},
+{
+"name": "ParticleDOF",
+"pkg": "/Engine/Functions/Engine_MaterialFunctions03/Particles/ParticleDOF",
+"expose": true,
+"desc": "Use with with CircleDOF",
+"nodes": 22,
+"calls": [
+"PixelInWorldUnits",
+"WorldUnitsInPixel"
+]
+},
+{
+"name": "RandomUVs",
+"pkg": "/Engine/Functions/Engine_MaterialFunctions03/Particles/RandomUVs",
+"expose": false,
+"desc": "Uses a DynamicParameter with U_Offset and V_Offset as parameter names to move UV coordinates around.  Set up as a uniform distribution, at spawn time only, with a 0-1 distribution per-channel.",
+"nodes": 6,
+"calls": []
+},
+{
+"name": "Compute3DDeriv",
+"pkg": "/Engine/Functions/Engine_MaterialFunctions03/Procedurals/Compute3DDeriv",
+"expose": true,
+"desc": "Uses positions offset in a tetrahedral pattern to compute 3D derivatives. Use with Prepare3DDeriv.",
+"nodes": 22,
+"calls": []
+},
+{
+"name": "CurlFrom3DDeriv",
+"pkg": "/Engine/Functions/Engine_MaterialFunctions03/Procedurals/CurlFrom3DDeriv",
+"expose": true,
+"desc": "Compute curl of at 3D vector field from result of Prepare3DDeriv/Compute3DDeriv",
+"nodes": 11,
+"calls": [
+"MakeFloat3",
+"BreakOutFloat3Components",
+"BreakOutFloat3Components",
+"BreakOutFloat3Components"
+]
+},
+{
+"name": "GeneratedBand",
+"pkg": "/Engine/Functions/Engine_MaterialFunctions03/Procedurals/GeneratedBand",
+"expose": true,
+"desc": "Procedurally generates a horizontal or vertical band from the default TextureCoordinates.",
+"nodes": 16,
+"calls": []
+},
+{
+"name": "GeneratedOffsetBands",
+"pkg": "/Engine/Functions/Engine_MaterialFunctions03/Procedurals/GeneratedOffsetBands",
+"expose": true,
+"desc": "Procedurally generates a horizontal or vertical band from the default TextureCoordinates.",
+"nodes": 19,
+"calls": []
+},
+{
+"name": "GradFrom3DDeriv",
+"pkg": "/Engine/Functions/Engine_MaterialFunctions03/Procedurals/GradFrom3DDeriv",
+"expose": true,
+"desc": "Compute 3D gradient vector from result of Prepare3DDeriv/Compute3DDeriv",
+"nodes": 8,
+"calls": [
+"AppendMany"
+]
+},
+{
+"name": "NormalFromFunction",
+"pkg": "/Engine/Functions/Engine_MaterialFunctions03/Procedurals/NormalFromFunction",
+"expose": true,
+"desc": "Takes a heightmap input and generates a normal map from it.",
+"nodes": 28,
+"calls": []
+},
+{
+"name": "NormalFromHeightmap",
+"pkg": "/Engine/Functions/Engine_MaterialFunctions03/Procedurals/NormalFromHeightmap",
+"expose": true,
+"desc": "Takes a heightmap input and generates a normal map from it.",
+"nodes": 33,
+"calls": []
+},
+{
+"name": "NormalFromHeightmapChaos",
+"pkg": "/Engine/Functions/Engine_MaterialFunctions03/Procedurals/NormalFromHeightmapChaos",
+"expose": true,
+"desc": "EXPENSIVE - Takes a heightmap input, pans it 4 ways and generates a normal map from it.",
+"nodes": 28,
+"calls": [
+"Motion_4WayChaos",
+"Motion_4WayChaos",
+"Motion_4WayChaos"
+]
+},
+{
+"name": "ObjectSpaceFalloff",
+"pkg": "/Engine/Functions/Engine_MaterialFunctions03/Procedurals/ObjectSpaceFalloff",
+"expose": true,
+"desc": "Derives a falloff based on object's location.",
+"nodes": 44,
+"calls": []
+},
+{
+"name": "PerturbNormalHQ",
+"pkg": "/Engine/Functions/Engine_MaterialFunctions03/Procedurals/PerturbNormalHQ",
+"expose": true,
+"desc": "",
+"nodes": 26,
+"calls": []
+},
+{
+"name": "PerturbNormalLQ",
+"pkg": "/Engine/Functions/Engine_MaterialFunctions03/Procedurals/PerturbNormalLQ",
+"expose": false,
+"desc": "",
+"nodes": 23,
+"calls": []
+},
+{
+"name": "Prepare3DDeriv",
+"pkg": "/Engine/Functions/Engine_MaterialFunctions03/Procedurals/Prepare3DDeriv",
+"expose": true,
+"desc": "Uses positions offset in a tetrahedral pattern to compute 3D derivatives. Evaluate the same 3D function at each offset position produced by this function, then feed the resulting values into Compute3DDeriv.",
+"nodes": 18,
+"calls": []
+},
+{
+"name": "PreparePerturbNormalHQ",
+"pkg": "/Engine/Functions/Engine_MaterialFunctions03/Procedurals/PreparePerturbNormalHQ",
+"expose": true,
+"desc": "",
+"nodes": 13,
+"calls": []
+},
+{
+"name": "ClipSpaceToUVZ",
+"pkg": "/Engine/Functions/Engine_MaterialFunctions03/Shadows/ClipSpaceToUVZ",
+"expose": false,
+"desc": "Utility to convert local and clip positions to UV / Depth",
+"nodes": 14,
+"calls": []
+},
+{
+"name": "ShadowPCF",
+"pkg": "/Engine/Functions/Engine_MaterialFunctions03/Shadows/ShadowPCF",
+"expose": false,
+"desc": "Computes adjusted UV for gather, UV interpolation, and SlopeBias for PCF",
+"nodes": 64,
+"calls": []
+},
+{
+"name": "ShadowPCF2x2",
+"pkg": "/Engine/Functions/Engine_MaterialFunctions03/Shadows/ShadowPCF2x2",
+"expose": false,
+"desc": "",
+"nodes": 19,
+"calls": [
+"ShadowPCFSample",
+"ClipSpaceToUVZ",
+"ShadowPCF"
+]
+},
+{
+"name": "ShadowPCF4x4",
+"pkg": "/Engine/Functions/Engine_MaterialFunctions03/Shadows/ShadowPCF4x4",
+"expose": false,
+"desc": "",
+"nodes": 29,
+"calls": [
+"ClipSpaceToUVZ",
+"ShadowPCF",
+"ShadowPCFSample",
+"ShadowPCFSample",
+"ShadowPCFSample",
+"ShadowPCFSample"
+]
+},
+{
+"name": "ShadowPCF6x6",
+"pkg": "/Engine/Functions/Engine_MaterialFunctions03/Shadows/ShadowPCF6x6",
+"expose": false,
+"desc": "",
+"nodes": 45,
+"calls": [
+"ShadowPCFSample",
+"ClipSpaceToUVZ",
+"ShadowPCF",
+"ShadowPCFSample",
+"ShadowPCFSample",
+"ShadowPCFSample",
+"ShadowPCFSample",
+"ShadowPCFSample",
+"ShadowPCFSample",
+"ShadowPCFSample",
+"ShadowPCFSample"
+]
+},
+{
+"name": "ShadowPCF8x8",
+"pkg": "/Engine/Functions/Engine_MaterialFunctions03/Shadows/ShadowPCF8x8",
+"expose": false,
+"desc": "",
+"nodes": 68,
+"calls": [
+"ClipSpaceToUVZ",
+"ShadowPCF",
+"ShadowPCFSample",
+"ShadowPCFSample",
+"ShadowPCFSample",
+"ShadowPCFSample",
+"ShadowPCFSample",
+"ShadowPCFSample",
+"ShadowPCFSample",
+"ShadowPCFSample",
+"ShadowPCFSample",
+"ShadowPCFSample",
+"ShadowPCFSample",
+"ShadowPCFSample",
+"ShadowPCFSample",
+"ShadowPCFSample",
+"ShadowPCFSample",
+"ShadowPCFSample"
+]
+},
+{
+"name": "ShadowPCFSample",
+"pkg": "/Engine/Functions/Engine_MaterialFunctions03/Shadows/ShadowPCFSample",
+"expose": false,
+"desc": "Samples a 2x2 set of pixels using gather, and applies bilinear weighting to the result",
+"nodes": 60,
+"calls": [
+"MakeFloat4",
+"AddComponents",
+"MakeFloat4"
+]
+},
+{
+"name": "CameraWorldBlend",
+"pkg": "/Engine/Functions/Engine_MaterialFunctions03/Texturing/CameraWorldBlend",
+"expose": true,
+"desc": "Outputs falloff results for the 3 primary world vectors based on the camera angle.  Can be used to blend between textures based on direction the camera is looking.",
+"nodes": 31,
+"calls": []
+},
+{
+"name": "LocalSpaceSurfaceMirroring",
+"pkg": "/Engine/Functions/Engine_MaterialFunctions03/Texturing/LocalSpaceSurfaceMirroring",
+"expose": false,
+"desc": "Generates mask results based on the local orientation of surfaces.  Useful for mirroring texture information based on the object's topology.",
+"nodes": 19,
+"calls": []
+},
+{
+"name": "PeriodicWorldPosition",
+"pkg": "/Engine/Functions/Engine_MaterialFunctions03/Texturing/PeriodicWorldPosition",
+"expose": false,
+"desc": "Convert a camera-relative position into periodic-world space position with optimal precision. The world is divided into tiles of size pow(2, Scale). The origin is defined by the tile the camera is in. Output positions are relative to this origin. Suitable as a position input for functions whose output is identical when the input is shifted by pow(2, Scale).",
+"nodes": 14,
+"calls": []
+},
+{
+"name": "SubUV_Function",
+"pkg": "/Engine/Functions/Engine_MaterialFunctions03/Texturing/SubUV_Function",
+"expose": true,
+"desc": "Allows SubUV blending of multiple texture frames in a single texture",
+"nodes": 32,
+"calls": []
+},
+{
+"name": "SubUV_Function_MipDerivative",
+"pkg": "/Engine/Functions/Engine_MaterialFunctions03/Texturing/SubUV_Function_MipDerivative",
+"expose": true,
+"desc": "Allows SubUV blending of multiple texture frames in a single texture. This MipDerivative version is used to fix mipmap artifacts coming from tiling textures.",
+"nodes": 37,
+"calls": []
+},
+{
+"name": "TextureVariation",
+"pkg": "/Engine/Functions/Engine_MaterialFunctions03/Texturing/TextureVariation",
+"expose": true,
+"desc": "Gives Texture UV variation that can be used to break up tiling of repetitive textures. It is designed to use displacement maps to create an intersection based on height, and then does a temporal dither. This avoids needing to pass in every texture to be randomized as a texture object and instead the \"Shifted UVs\" output can be used for regular texture samples. Make sure to set texture samples to MipValueMode: Derivative. Additional Parameters such as Dithering and Scale Variance can be adjusted by creating a material instance of this material.",
+"nodes": 119,
+"calls": [
+"WorldPosition-XY",
+"TextureVariation_RotateUV",
+"TextureVariation_RotateUV",
+"DitherTemporalAA"
+]
+},
+{
+"name": "TextureVariation_RotateNormals",
+"pkg": "/Engine/Functions/Engine_MaterialFunctions03/Texturing/TextureVariation_RotateNormals",
+"expose": false,
+"desc": "",
+"nodes": 12,
+"calls": [
+"BreakOutFloat2Components",
+"MakeFloat3"
+]
+},
+{
+"name": "TextureVariation_RotateUV",
+"pkg": "/Engine/Functions/Engine_MaterialFunctions03/Texturing/TextureVariation_RotateUV",
+"expose": false,
+"desc": "",
+"nodes": 14,
+"calls": [
+"BreakOutFloat2Components",
+"BreakOutFloat2Components"
+]
+},
+{
+"name": "TwoSidedTexturing",
+"pkg": "/Engine/Functions/Engine_MaterialFunctions03/Texturing/TwoSidedTexturing",
+"expose": true,
+"desc": "Gives independent texturing control for both sides of a two-sided material.  Will have no effect on non-two sided materials.",
+"nodes": 9,
+"calls": []
+},
+{
+"name": "WorldCoordinate3Way",
+"pkg": "/Engine/Functions/Engine_MaterialFunctions03/Texturing/WorldCoordinate3Way",
+"expose": true,
+"desc": "Takes textures and projects them in world-space onto the surface.",
+"nodes": 44,
+"calls": []
+},
+{
+"name": "MF_OrthoHeight",
+"pkg": "/Engine/Functions/Engine_MaterialFunctions03/Viewport/MF_OrthoHeight",
+"expose": true,
+"desc": "",
+"nodes": 8,
+"calls": []
+},
+{
+"name": "GetAmbientCubemapIntensity",
+"pkg": "/Engine/Functions/GetPostProcessFunctions/GetAmbientCubemapIntensity",
+"expose": true,
+"desc": "Get Ambient Cubemap Intensity",
+"nodes": 2,
+"calls": []
+},
+{
+"name": "GetAmbientCubemapTint",
+"pkg": "/Engine/Functions/GetPostProcessFunctions/GetAmbientCubemapTint",
+"expose": true,
+"desc": "Get Ambient Cubemap Tint",
+"nodes": 2,
+"calls": []
+},
+{
+"name": "MatLayerBlend_AddWorldPositionOffset",
+"pkg": "/Engine/Functions/MaterialLayerFunctions/MatLayerBlend_AddWorldPositionOffset",
+"expose": true,
+"desc": "Adds WorldPositionOffset",
+"nodes": 6,
+"calls": []
+},
+{
+"name": "MatLayerBlend_AO",
+"pkg": "/Engine/Functions/MaterialLayerFunctions/MatLayerBlend_AO",
+"expose": true,
+"desc": "Blends an AO map to remove reflection.",
+"nodes": 15,
+"calls": []
+},
+{
+"name": "MatLayerBlend_BakedNormal",
+"pkg": "/Engine/Functions/MaterialLayerFunctions/MatLayerBlend_BakedNormal",
+"expose": true,
+"desc": "Blends a Processed Normal Map with layered normals",
+"nodes": 11,
+"calls": [
+"BlendAngleCorrectedNormals"
+]
+},
+{
+"name": "MatLayerBlend_BakedNormal_SimpleAdd",
+"pkg": "/Engine/Functions/MaterialLayerFunctions/MatLayerBlend_BakedNormal_SimpleAdd",
+"expose": true,
+"desc": "Blends a Processed Normal Map with layered normals",
+"nodes": 10,
+"calls": []
+},
+{
+"name": "MatLayerBlend_BlendAngleCorrectedNormals",
+"pkg": "/Engine/Functions/MaterialLayerFunctions/MatLayerBlend_BlendAngleCorrectedNormals",
+"expose": true,
+"desc": "Replaces WorldPositionDisplacement",
+"nodes": 8,
+"calls": [
+"BlendAngleCorrectedNormals"
+]
+},
+{
+"name": "MatLayerBlend_BreakBaseColor",
+"pkg": "/Engine/Functions/MaterialLayerFunctions/MatLayerBlend_BreakBaseColor",
+"expose": true,
+"desc": "Replace the Base Color",
+"nodes": 3,
+"calls": []
+},
+{
+"name": "MatLayerBlend_BreakNormal",
+"pkg": "/Engine/Functions/MaterialLayerFunctions/MatLayerBlend_BreakNormal",
+"expose": true,
+"desc": "Break out the Normal",
+"nodes": 3,
+"calls": []
+},
+{
+"name": "MatLayerBlend_Decal",
+"pkg": "/Engine/Functions/MaterialLayerFunctions/MatLayerBlend_Decal",
+"expose": true,
+"desc": "Blends in a decal sheet using the 2nd uv channel",
+"nodes": 17,
+"calls": []
+},
+{
+"name": "MatLayerBlend_Decal_UV3",
+"pkg": "/Engine/Functions/MaterialLayerFunctions/MatLayerBlend_Decal_UV3",
+"expose": true,
+"desc": "Blends in a decal sheet using the 2nd uv channel",
+"nodes": 16,
+"calls": []
+},
+{
+"name": "MatLayerBlend_Displacement",
+"pkg": "/Engine/Functions/MaterialLayerFunctions/MatLayerBlend_Displacement",
+"expose": false,
+"desc": "Adds Displacement",
+"nodes": 7,
+"calls": []
+},
+{
+"name": "MatLayerBlend_Emissive",
+"pkg": "/Engine/Functions/MaterialLayerFunctions/MatLayerBlend_Emissive",
+"expose": true,
+"desc": "Adds Emissive",
+"nodes": 7,
+"calls": []
+},
+{
+"name": "MatLayerBlend_LightmassReplace",
+"pkg": "/Engine/Functions/MaterialLayerFunctions/MatLayerBlend_LightmassReplace",
+"expose": true,
+"desc": "Replace the Base Color in Lightmass",
+"nodes": 6,
+"calls": []
+},
+{
+"name": "MatLayerBlend_ModulateRoughness",
+"pkg": "/Engine/Functions/MaterialLayerFunctions/MatLayerBlend_ModulateRoughness",
+"expose": true,
+"desc": "Modulates the roughness value, useful for greasy look.",
+"nodes": 7,
+"calls": []
+},
+{
+"name": "MatLayerBlend_ModulateSpecular",
+"pkg": "/Engine/Functions/MaterialLayerFunctions/MatLayerBlend_ModulateSpecular",
+"expose": true,
+"desc": "Modulates the Specular value",
+"nodes": 7,
+"calls": []
+},
+{
+"name": "MatLayerBlend_Multiply",
+"pkg": "/Engine/Functions/MaterialLayerFunctions/MatLayerBlend_Multiply",
+"expose": true,
+"desc": "Multiplies all elements of Material Attributes by Multiplier",
+"nodes": 19,
+"calls": []
+},
+{
+"name": "MatLayerBlend_MultiplyBaseColor",
+"pkg": "/Engine/Functions/MaterialLayerFunctions/MatLayerBlend_MultiplyBaseColor",
+"expose": true,
+"desc": "Multiply the Base Color by a Color",
+"nodes": 10,
+"calls": []
+},
+{
+"name": "MatLayerBlend_NormalBlend",
+"pkg": "/Engine/Functions/MaterialLayerFunctions/MatLayerBlend_NormalBlend",
+"expose": true,
+"desc": "Blends a Normalmap on top of a material using a mask.",
+"nodes": 10,
+"calls": [
+"BlendAngleCorrectedNormals"
+]
+},
+{
+"name": "MatLayerBlend_NormalFlatten",
+"pkg": "/Engine/Functions/MaterialLayerFunctions/MatLayerBlend_NormalFlatten",
+"expose": true,
+"desc": "Diminishes the effect of a normalmap.",
+"nodes": 7,
+"calls": []
+},
+{
+"name": "MatLayerBlend_OverrideBaseColor",
+"pkg": "/Engine/Functions/MaterialLayerFunctions/MatLayerBlend_OverrideBaseColor",
+"expose": true,
+"desc": "Replace the Base Color",
+"nodes": 9,
+"calls": []
+},
+{
+"name": "MatLayerBlend_OverrideDisplacement",
+"pkg": "/Engine/Functions/MaterialLayerFunctions/MatLayerBlend_OverrideDisplacement",
+"expose": true,
+"desc": "Replaces WorldPositionDisplacement",
+"nodes": 9,
+"calls": []
+},
+{
+"name": "MatLayerBlend_OverrideMetalness",
+"pkg": "/Engine/Functions/MaterialLayerFunctions/MatLayerBlend_OverrideMetalness",
+"expose": true,
+"desc": "Replace the Metalness",
+"nodes": 9,
+"calls": []
+},
+{
+"name": "MatLayerBlend_OverrideOpacity",
+"pkg": "/Engine/Functions/MaterialLayerFunctions/MatLayerBlend_OverrideOpacity",
+"expose": true,
+"desc": "Replaced the Opacity",
+"nodes": 7,
+"calls": []
+},
+{
+"name": "MatLayerBlend_OverrideOpacityMask",
+"pkg": "/Engine/Functions/MaterialLayerFunctions/MatLayerBlend_OverrideOpacityMask",
+"expose": true,
+"desc": "Replaced the Opacity Mask",
+"nodes": 7,
+"calls": []
+},
+{
+"name": "MatLayerBlend_OverrideSubSurface",
+"pkg": "/Engine/Functions/MaterialLayerFunctions/MatLayerBlend_OverrideSubSurface",
+"expose": true,
+"desc": "Replace the Subsurface Color and Opacity",
+"nodes": 9,
+"calls": []
+},
+{
+"name": "MatLayerBlend_OverrideWorldPositionOffset",
+"pkg": "/Engine/Functions/MaterialLayerFunctions/MatLayerBlend_OverrideWorldPositionOffset",
+"expose": true,
+"desc": "Replaces WorldPositionOffset",
+"nodes": 7,
+"calls": []
+},
+{
+"name": "MatLayerBlend_ReplaceNormals",
+"pkg": "/Engine/Functions/MaterialLayerFunctions/MatLayerBlend_ReplaceNormals",
+"expose": true,
+"desc": "",
+"nodes": 5,
+"calls": []
+},
+{
+"name": "MatLayerBlend_RoughnessOverride",
+"pkg": "/Engine/Functions/MaterialLayerFunctions/MatLayerBlend_RoughnessOverride",
+"expose": true,
+"desc": "Replace the Roughness",
+"nodes": 7,
+"calls": []
+},
+{
+"name": "MatLayerBlend_SeparateNormalandColorClamps",
+"pkg": "/Engine/Functions/MaterialLayerFunctions/MatLayerBlend_SeparateNormalandColorClamps",
+"expose": true,
+"desc": "Blends all attributes of 2 Materials",
+"nodes": 26,
+"calls": []
+},
+{
+"name": "MatLayerBlend_Simple",
+"pkg": "/Engine/Functions/MaterialLayerFunctions/MatLayerBlend_Simple",
+"expose": true,
+"desc": "Blends all attributes of 2 Materials except Normal.",
+"nodes": 11,
+"calls": []
+},
+{
+"name": "MatLayerBlend_Stain",
+"pkg": "/Engine/Functions/MaterialLayerFunctions/MatLayerBlend_Stain",
+"expose": true,
+"desc": "Blends the top layer as a stain, only the color and roughness from the top layer are used.",
+"nodes": 12,
+"calls": []
+},
+{
+"name": "MatLayerBlend_Standard",
+"pkg": "/Engine/Functions/MaterialLayerFunctions/MatLayerBlend_Standard",
+"expose": true,
+"desc": "Blends all attributes of 2 Materials",
+"nodes": 5,
+"calls": []
+},
+{
+"name": "MatLayerBlend_StandardWithDisplacement",
+"pkg": "/Engine/Functions/MaterialLayerFunctions/MatLayerBlend_StandardWithDisplacement",
+"expose": true,
+"desc": "Blends all attributes of 2 Materials",
+"nodes": 24,
+"calls": []
+},
+{
+"name": "MatLayerBlend_StandardWithMaskEdgeTint",
+"pkg": "/Engine/Functions/MaterialLayerFunctions/MatLayerBlend_StandardWithMaskEdgeTint",
+"expose": true,
+"desc": "Blends all attributes of 2 Materials",
+"nodes": 23,
+"calls": []
+},
+{
+"name": "MatLayerBlend_TenLayerBlend",
+"pkg": "/Engine/Functions/MaterialLayerFunctions/MatLayerBlend_TenLayerBlend",
+"expose": true,
+"desc": "Fixed function blending of 10 layers.  Only uses the layers hooked up.  Compiler should optimize out unused layers.",
+"nodes": 35,
+"calls": [
+"MatLayerBlend_Standard",
+"MatLayerBlend_Standard",
+"MatLayerBlend_Standard",
+"MatLayerBlend_Standard",
+"MatLayerBlend_Standard",
+"MatLayerBlend_Standard",
+"MatLayerBlend_Standard",
+"MatLayerBlend_Standard",
+"MatLayerBlend_Standard",
+"MatLayerBlend_Standard",
+"MatLayerBlend_BakedNormal"
+]
+},
+{
+"name": "MatLayerBlend_Tint",
+"pkg": "/Engine/Functions/MaterialLayerFunctions/MatLayerBlend_Tint",
+"expose": true,
+"desc": "Simple Tinting of Base Color",
+"nodes": 8,
+"calls": []
+},
+{
+"name": "MatLayerBlend_TintAllChannels",
+"pkg": "/Engine/Functions/MaterialLayerFunctions/MatLayerBlend_TintAllChannels",
+"expose": true,
+"desc": "Simple Tinting of Base Color",
+"nodes": 10,
+"calls": []
+},
+{
+"name": "MatLayerBlend_TopNormal",
+"pkg": "/Engine/Functions/MaterialLayerFunctions/MatLayerBlend_TopNormal",
+"expose": true,
+"desc": "Blends Material Attributes but only uses the Top Normal Map",
+"nodes": 19,
+"calls": []
+},
+{
+"name": "ML_ExampleMaterialLayer",
+"pkg": "/Engine/Functions/MaterialLayerFunctions/ML_ExampleMaterialLayer",
+"expose": false,
+"desc": "",
+"nodes": 13,
+"calls": []
+},
+{
+"name": "MF_SchlickApprox1",
+"pkg": "/Engine/Functions/Substrate/MF_SchlickApprox1",
+"expose": false,
+"desc": "",
+"nodes": 7,
+"calls": []
+},
+{
+"name": "MF_SchlickInternal1",
+"pkg": "/Engine/Functions/Substrate/MF_SchlickInternal1",
+"expose": false,
+"desc": "",
+"nodes": 7,
+"calls": []
+},
+{
+"name": "MF_SmoothMax",
+"pkg": "/Engine/Functions/Substrate/MF_SmoothMax",
+"expose": false,
+"desc": "",
+"nodes": 8,
+"calls": [
+"MF_SmoothMin"
+]
+},
+{
+"name": "MF_SmoothMax1",
+"pkg": "/Engine/Functions/Substrate/MF_SmoothMax1",
+"expose": false,
+"desc": "",
+"nodes": 8,
+"calls": [
+"MF_SmoothMin1"
+]
+},
+{
+"name": "MF_SmoothMin",
+"pkg": "/Engine/Functions/Substrate/MF_SmoothMin",
+"expose": false,
+"desc": "",
+"nodes": 18,
+"calls": []
+},
+{
+"name": "MF_SmoothMin1",
+"pkg": "/Engine/Functions/Substrate/MF_SmoothMin1",
+"expose": false,
+"desc": "",
+"nodes": 18,
+"calls": []
+},
+{
+"name": "SMF_Coated",
+"pkg": "/Engine/Functions/Substrate/SMF_Coated",
+"expose": true,
+"desc": "",
+"nodes": 28,
+"calls": []
+},
+{
+"name": "SMF_GlintConversion",
+"pkg": "/Engine/Functions/Substrate/SMF_GlintConversion",
+"expose": false,
+"desc": "Conversion",
+"nodes": 6,
+"calls": []
+},
+{
+"name": "SMF_UE4Legacy",
+"pkg": "/Engine/Functions/Substrate/SMF_UE4Legacy",
+"expose": true,
+"desc": "",
+"nodes": 14,
+"calls": []
+},
+{
+"name": "SMF_UE4Unlit",
+"pkg": "/Engine/Functions/Substrate/SMF_UE4Unlit",
+"expose": true,
+"desc": "Unlit material with Opacity input.",
+"nodes": 7,
+"calls": []
+},
+{
+"name": "Substrate-FlipFlop",
+"pkg": "/Engine/Functions/Substrate/Substrate-FlipFlop",
+"expose": true,
+"desc": "",
+"nodes": 16,
+"calls": []
+},
+{
+"name": "Substrate-Rotation-To-Tangent",
+"pkg": "/Engine/Functions/Substrate/Substrate-Rotation-To-Tangent",
+"expose": true,
+"desc": "Convert a rotation angle into a tangent vector",
+"nodes": 6,
+"calls": []
+},
+{
+"name": "Substrate-View-Dependent-Coverage",
+"pkg": "/Engine/Functions/Substrate/Substrate-View-Dependent-Coverage",
+"expose": true,
+"desc": "",
+"nodes": 14,
+"calls": []
+},
+{
+"name": "GetSlatePost0",
+"pkg": "/Engine/Functions/UserInterface/GetSlatePost0",
+"expose": true,
+"desc": "Reference to slate postprocessed copy 0 of backbuffer. Copy only occurs if widget using material is present. Space is freed when not in use.",
+"nodes": 13,
+"calls": [
+"MakeFloat3",
+"sRGBToLinear",
+"sRGBToLinear",
+"sRGBToLinear",
+"sRGBToLinear",
+"MakeFloat4"
+]
+},
+{
+"name": "GetSlatePost1",
+"pkg": "/Engine/Functions/UserInterface/GetSlatePost1",
+"expose": true,
+"desc": "Reference to slate postprocessed copy 1 of backbuffer. Copy only occurs if widget using material is present. Space is freed when not in use.",
+"nodes": 13,
+"calls": [
+"MakeFloat3",
+"sRGBToLinear",
+"sRGBToLinear",
+"sRGBToLinear",
+"sRGBToLinear",
+"MakeFloat4"
+]
+},
+{
+"name": "GetSlatePost2",
+"pkg": "/Engine/Functions/UserInterface/GetSlatePost2",
+"expose": true,
+"desc": "Reference to slate postprocessed copy 2 of backbuffer. Copy only occurs if widget using material is present. Space is freed when not in use.",
+"nodes": 13,
+"calls": [
+"MakeFloat3",
+"sRGBToLinear",
+"sRGBToLinear",
+"sRGBToLinear",
+"sRGBToLinear",
+"MakeFloat4"
+]
+},
+{
+"name": "GetSlatePost3",
+"pkg": "/Engine/Functions/UserInterface/GetSlatePost3",
+"expose": true,
+"desc": "Reference to slate postprocessed copy 3 of backbuffer. Copy only occurs if widget using material is present. Space is freed when not in use.",
+"nodes": 13,
+"calls": [
+"MakeFloat3",
+"sRGBToLinear",
+"sRGBToLinear",
+"sRGBToLinear",
+"sRGBToLinear",
+"MakeFloat4"
+]
+},
+{
+"name": "GetSlatePost4",
+"pkg": "/Engine/Functions/UserInterface/GetSlatePost4",
+"expose": true,
+"desc": "Reference to slate postprocessed copy 4 of backbuffer. Copy only occurs if widget using material is present. Space is freed when not in use.",
+"nodes": 13,
+"calls": [
+"MakeFloat3",
+"sRGBToLinear",
+"sRGBToLinear",
+"sRGBToLinear",
+"sRGBToLinear",
+"MakeFloat4"
+]
+},
+{
+"name": "GetUserInterfaceUV",
+"pkg": "/Engine/Functions/UserInterface/GetUserInterfaceUV",
+"expose": true,
+"desc": "Provides access to various built in UV sets for UI materials rendered with Slate or UMG",
+"nodes": 10,
+"calls": []
+},
+{
+"name": "MF_UI_CursorPosition",
+"pkg": "/Engine/Functions/UserInterface/MF_UI_CursorPosition",
+"expose": true,
+"desc": "",
+"nodes": 2,
+"calls": []
+}
+]

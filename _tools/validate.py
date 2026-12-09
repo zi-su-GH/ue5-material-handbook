@@ -25,7 +25,7 @@ import sys
 import urllib.parse
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-SUBDIRS = ("00_总纲", "A_详版", "B_基础版", "C_参数", "D_材质函数", "E_材质函数")
+SUBDIRS = ("00_总纲", "A_详版", "B_基础版", "C_参数", "D_常用函数", "E_函数清单")
 FOOTER_ANCHOR = "<!-- footer-index -->"
 INDEX_JSON = os.path.join(ROOT, "materials_index.json")
 
