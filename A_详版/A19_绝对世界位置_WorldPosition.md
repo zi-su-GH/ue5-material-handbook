@@ -1,4 +1,4 @@
-# A19 · 世界位置 WorldPosition
+# A19 · 绝对世界位置 WorldPosition
 
 > 路径 `/Script/Engine/MaterialExpressionWorldPosition` · 分组 坐标与空间 · 输出 3 个引脚（XYZ / XY / Z）
 > 一句话：当前像素在世界空间的位置，做世界对齐贴图和高度混合的基础。
