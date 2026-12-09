@@ -17,7 +17,7 @@ A15,通道掩码,ComponentMask,/Script/Engine.MaterialExpressionComponentMask,ve
 A16,拼接向量,AppendVector,/Script/Engine.MaterialExpressionAppendVector,vector,向量与通道,详版,已建
 A17,去饱和,Desaturation,/Script/Engine.MaterialExpressionDesaturation,color,颜色处理,详版,已建
 A18,时间,Time,/Script/Engine.MaterialExpressionTime,math,算术与数学,详版,已建
-A19,世界位置,WorldPosition,/Script/Engine.MaterialExpressionWorldPosition,coord,坐标与空间,详版,已建
+A19,绝对世界位置,WorldPosition,/Script/Engine.MaterialExpressionWorldPosition,coord,坐标与空间,详版,已建
 A20,顶点法线,VertexNormalWS,/Script/Engine.MaterialExpressionVertexNormalWS,coord,坐标与空间,详版,已建
 A21,点积,DotProduct,/Script/Engine.MaterialExpressionDotProduct,math,算术与数学,详版,已建
 A22,条件,If,/Script/Engine.MaterialExpressionIf,flow,流程控制,详版,已建

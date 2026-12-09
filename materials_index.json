@@ -195,7 +195,7 @@
   },
   {
    "no": "A19",
-   "cn": "世界位置",
+   "cn": "绝对世界位置",
    "en": "WorldPosition",
    "path": "/Script/Engine.MaterialExpressionWorldPosition",
    "group": "coord",

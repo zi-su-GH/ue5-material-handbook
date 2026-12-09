@@ -124,7 +124,7 @@
 <details>
 <summary>展开：相关节点</summary>
 
-- [A19 世界位置 WorldPosition](A19_世界位置_WorldPosition.md)
+- [A19 世界位置 WorldPosition](A19_绝对世界位置_WorldPosition.md)
 - [A04 菲涅尔 Fresnel](A04_菲涅尔_Fresnel.md)
 - [A21 点积 DotProduct](A21_点积_DotProduct.md)
 
@@ -134,4 +134,4 @@
 
 ---
 
-> **编号 A20** ｜ [主清单](../00_总纲/00_材质_清单.md) ｜ [0A 分组总览](../00_总纲/0A_节点分组总览.md) ｜ [0B 全量索引](../00_总纲/0B_单节点全量索引.md) ｜ [0C 引脚类型](../00_总纲/0C_引脚类型与数据流.md) ｜ 上一篇 [A19 WorldPosition](A19_世界位置_WorldPosition.md) ｜ 下一篇 [A21 DotProduct](A21_点积_DotProduct.md)
+> **编号 A20** ｜ [主清单](../00_总纲/00_材质_清单.md) ｜ [0A 分组总览](../00_总纲/0A_节点分组总览.md) ｜ [0B 全量索引](../00_总纲/0B_单节点全量索引.md) ｜ [0C 引脚类型](../00_总纲/0C_引脚类型与数据流.md) ｜ 上一篇 [A19 WorldPosition](A19_绝对世界位置_WorldPosition.md) ｜ 下一篇 [A21 DotProduct](A21_点积_DotProduct.md)

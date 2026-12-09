@@ -653,7 +653,7 @@
   },
   {
    "name": "WorldPosition",
-   "cn": "世界位置",
+   "cn": "绝对世界位置",
    "group": "coord"
   },
   {

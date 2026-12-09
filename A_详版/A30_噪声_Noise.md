@@ -133,7 +133,7 @@
 <details>
 <summary>展开：相关节点</summary>
 
-- [A19 世界位置 WorldPosition](A19_世界位置_WorldPosition.md)
+- [A19 世界位置 WorldPosition](A19_绝对世界位置_WorldPosition.md)
 - [A09 平移UV Panner](A09_平移UV_Panner.md)
 - [A13 限幅 Clamp](A13_限幅_Clamp.md)
 
