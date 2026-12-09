@@ -1,4 +1,4 @@
-# D014 · sRGB 转线性 sRGBToLinear
+# D014 · sRGB转线性 sRGBToLinear
 
 > 路径 `/Engine/Functions/Engine_MaterialFunctions01/ImageAdjustment/sRGBToLinear`
 > 目录 `Engine_MaterialFunctions01/ImageAdjustment` · 1 入 1 出 · 12 个内部节点

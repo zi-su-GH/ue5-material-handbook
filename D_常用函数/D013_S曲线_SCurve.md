@@ -1,4 +1,4 @@
-# D013 · S 曲线 SCurve
+# D013 · S曲线 SCurve
 
 > 路径 `/Engine/Functions/Engine_MaterialFunctions01/ImageAdjustment/SCurve`
 > 目录 `Engine_MaterialFunctions01/ImageAdjustment` · 2 入 1 出 · 27 个内部节点

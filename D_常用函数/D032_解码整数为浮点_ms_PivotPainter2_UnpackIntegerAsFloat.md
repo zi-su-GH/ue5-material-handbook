@@ -1,4 +1,4 @@
-# D032 · ms_PivotPainter2_UnpackIntegerAsFloat ms_PivotPainter2_UnpackIntegerAsFloat
+# D032 · 解码整数为浮点 ms_PivotPainter2_UnpackIntegerAsFloat
 
 > 路径 `/Engine/Functions/Engine_MaterialFunctions02/ms_PivotPainter2_UnpackIntegerAsFloat`
 > 目录 `Engine_MaterialFunctions02` · 1 入 1 出 · 3 个内部节点
@@ -9,7 +9,7 @@
 
 ## 1. 用途
 
-待补
+Pivot Painter 2 配套：把打包进整数的浮点数据还原出来，读贴图里存的枢轴与方向信息。
 
 ## 2. 输入引脚（实读）
 

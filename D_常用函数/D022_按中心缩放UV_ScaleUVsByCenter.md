@@ -1,4 +1,4 @@
-# D022 · 按中心缩放 UV ScaleUVsByCenter
+# D022 · 按中心缩放UV ScaleUVsByCenter
 
 > 路径 `/Engine/Functions/Engine_MaterialFunctions01/Texturing/ScaleUVsByCenter`
 > 目录 `Engine_MaterialFunctions01/Texturing` · 2 入 2 出 · 16 个内部节点

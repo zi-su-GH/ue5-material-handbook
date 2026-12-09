@@ -1,4 +1,4 @@
-# D081 · 刮痕与污渍混合 2 Lerp_ScratchGrime2
+# D081 · 刮痕与污渍混合2 Lerp_ScratchGrime2
 
 > 路径 `/Engine/Functions/Engine_MaterialFunctions03/Blends/Lerp_ScratchGrime2`
 > 目录 `Engine_MaterialFunctions03/Blends` · 5 入 1 出 · 10 个内部节点

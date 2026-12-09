@@ -1,4 +1,4 @@
-# D015 · Alpha 偏移 AlphaOffset
+# D015 · Alpha偏移 AlphaOffset
 
 > 路径 `/Engine/Functions/Engine_MaterialFunctions01/Opacity/AlphaOffset`
 > 目录 `Engine_MaterialFunctions01/Opacity` · 2 入 1 出 · 7 个内部节点

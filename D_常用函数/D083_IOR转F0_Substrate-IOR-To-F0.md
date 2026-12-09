@@ -1,4 +1,4 @@
-# D083 · IOR 转 F0 Substrate-IOR-To-F0
+# D083 · IOR转F0 Substrate-IOR-To-F0
 
 > 路径 `/Engine/Functions/Substrate/Substrate-IOR-To-F0`
 > 目录 `Substrate` · 1 入 1 出 · 3 个内部节点

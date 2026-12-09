@@ -1,4 +1,4 @@
-# D018 · 计算 Mip 级别 ComputeMipLevel
+# D018 · 计算Mip级别 ComputeMipLevel
 
 > 路径 `/Engine/Functions/Engine_MaterialFunctions01/Texturing/ComputeMipLevel`
 > 目录 `Engine_MaterialFunctions01/Texturing` · 2 入 1 出 · 15 个内部节点

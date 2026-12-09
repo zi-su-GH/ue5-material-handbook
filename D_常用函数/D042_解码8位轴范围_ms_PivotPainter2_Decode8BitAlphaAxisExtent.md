@@ -1,4 +1,4 @@
-# D042 · 解码 8 位轴范围 ms_PivotPainter2_Decode8BitAlphaAxisExtent
+# D042 · 解码8位轴范围 ms_PivotPainter2_Decode8BitAlphaAxisExtent
 
 > 路径 `/Engine/Functions/Engine_MaterialFunctions02/PivotPainter2/ms_PivotPainter2_Decode8BitAlphaAxisExtent`
 > 目录 `Engine_MaterialFunctions02/PivotPainter2` · 1 入 1 出 · 4 个内部节点
