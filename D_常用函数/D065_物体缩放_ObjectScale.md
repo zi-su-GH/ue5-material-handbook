@@ -17,17 +17,40 @@
 
 ## 3. 输出引脚（实读）
 
-| 引脚 | 说明 |
-|---|---|
-| `Scale XYZ` | Returns a float3 value that is equal to the objects XYZ scale. This is not compatible with the pixel shader. |
-| `Scale X` | Returns a scalar value that is equal to the object's X-scale. This is not compatible with the pixel shader. |
-| `Scale Y` | Returns a scalar value that is equal to the object's Y-scale. This is not compatible with the pixel shader. |
-| `Scale Z` | Returns a scalar value that is equal to the object's Z-scale. This is not compatible with the pixel shader. |
+| 引脚 | 来源 | 说明 |
+|---|---|---|
+| `Scale XYZ` | `AppendVector#9` | Returns a float3 value that is equal to the objects XYZ scale. This is not compatible with the pixel shader. |
+| `Scale X` | `MaterialFunctionCall#12` | Returns a scalar value that is equal to the object's X-scale. This is not compatible with the pixel shader. |
+| `Scale Y` | `MaterialFunctionCall#13` | Returns a scalar value that is equal to the object's Y-scale. This is not compatible with the pixel shader. |
+| `Scale Z` | `MaterialFunctionCall#14` | Returns a scalar value that is equal to the object's Z-scale. This is not compatible with the pixel shader. |
 
-## 4. 备注
+## 4. 内部结构
 
-说明列为空表示引擎没有填那条引脚说明，不是抓漏。配法与坑待补。
+共 15 个节点：`FunctionOutput` ×4、`Constant3Vector` ×3、`Transform` ×3、`MaterialFunctionCall` ×3、`AppendVector` ×2。
+
+关键参数：`Constant3Vector` = (1, 0, 0)；`Constant3Vector` = (0, 1, 0)；`Constant3Vector` = (0, 0, 1)。
+
+内部调用：`VectorLength`。
+
+全部连线（上游 → 下游.引脚）：
+
+```
+`MaterialFunctionCall#14` → 输出 `Scale Z`
+`MaterialFunctionCall#12` → 输出 `Scale X`
+`MaterialFunctionCall#13` → 输出 `Scale Y`
+`AppendVector#9` → 输出 `Scale XYZ`
+常量 (1, 0, 0) → `Transform#12`
+常量 (0, 1, 0) → `Transform#13`
+常量 (0, 0, 1) → `Transform#14`
+`Transform#12` → `MaterialFunctionCall#12`.Vector 3
+`Transform#13` → `MaterialFunctionCall#13`.Vector 3
+`Transform#14` → `MaterialFunctionCall#14`.Vector 3
+`MaterialFunctionCall#12` → `AppendVector#8`.A
+`MaterialFunctionCall#13` → `AppendVector#8`.B
+`AppendVector#8` → `AppendVector#9`.A
+`MaterialFunctionCall#14` → `AppendVector#9`.B
+```
 
 ---
 
-*引脚、默认值、描述、节点数实读于 UE 5.8.4 · 配法与坑待补*
+*引脚、默认值、描述、节点数实读于 UE 5.8.4 · 链路与去向由实读节点图生成*

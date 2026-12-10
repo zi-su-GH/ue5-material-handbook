@@ -17,16 +17,28 @@
 
 ## 3. 输出引脚（实读）
 
-| 引脚 | 说明 |
-|---|---|
-| `FOV ` | Returns the fov before expensive conversions are run. |
-| `FOV in radians` | — |
-| `FOV angle in degrees` | — |
+| 引脚 | 来源 | 说明 |
+|---|---|---|
+| `FOV ` | `ComponentMask#23` | Returns the fov before expensive conversions are run. |
+| `FOV in radians` | `ComponentMask#22` | — |
+| `FOV angle in degrees` | `ComponentMask#19` | — |
 
-## 4. 备注
+## 4. 内部结构
 
-说明列为空表示引擎没有填那条引脚说明，不是抓漏。配法与坑待补。
+共 10 个节点：`FunctionOutput` ×3、`Custom` ×3、`ComponentMask` ×3、`Multiply` ×1。
+
+全部连线（上游 → 下游.引脚）：
+
+```
+`ComponentMask#19` → 输出 `FOV angle in degrees`
+`Custom#28` → `Multiply`.A
+`Multiply` → `ComponentMask#19`
+`ComponentMask#22` → 输出 `FOV in radians`
+`Custom#28` → `ComponentMask#22`
+`ComponentMask#23` → 输出 `FOV `
+`Custom#26` → `ComponentMask#23`
+```
 
 ---
 
-*引脚、默认值、描述、节点数实读于 UE 5.8.4 · 配法与坑待补*
+*引脚、默认值、描述、节点数实读于 UE 5.8.4 · 链路与去向由实读节点图生成*

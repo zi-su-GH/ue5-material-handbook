@@ -13,24 +13,47 @@
 
 ## 2. 输入引脚（实读）
 
-| 引脚 | 类型 | 默认 | 说明 |
-|---|---|---|---|
-| `VectorToTransform` | Vector3 | — | The alpha can be a 1 if the vector contains a position and a 0 if the basis contains direction. |
-| `BasisX` | Vector3 | — | — |
-| `BasisY` | Vector3 | — | — |
-| `BasisZ` | Vector3 | — | — |
-| `BasisPosition` | Vector3 | — | — |
+「内部去向」由实读节点图算出：这个引脚进了内部哪个节点的哪个引脚，`×N` 是接了 N 处。引擎给引脚写了说明的会多一列「说明」。
+
+| 引脚 | 类型 | 默认 | 内部去向 | 说明 |
+|---|---|---|---|---|
+| `VectorToTransform` | Vector3 | — | `MaterialFunctionCall`.Float3 | The alpha can be a 1 if the vector contains a position and a 0 if the basis contains direction. |
+| `BasisX` | Vector3 | — | `Multiply#56`.A | — |
+| `BasisY` | Vector3 | — | `Multiply#58`.A | — |
+| `BasisZ` | Vector3 | — | `Multiply#59`.A | — |
+| `BasisPosition` | Vector3 | — | `Add#39`.B | — |
 
 ## 3. 输出引脚（实读）
 
-| 引脚 | 说明 |
+| 引脚 | 来源 |
 |---|---|
-| `Transformed Vector` | — |
+| `Transformed Vector` | `Add#40` |
 
-## 4. 备注
+## 4. 内部结构
 
-说明列为空表示引擎没有填那条引脚说明，不是抓漏。配法与坑待补。
+共 13 个节点：`FunctionInput` ×5、`Multiply` ×3、`Add` ×3、`FunctionOutput` ×1、`MaterialFunctionCall` ×1。
+
+内部调用：`BreakOutFloat3Components`。
+
+全部连线（上游 → 下游.引脚）：
+
+```
+`Add#40` → 输出 `Transformed Vector`
+输入 `BasisX` → `Multiply#56`.A
+`MaterialFunctionCall` → `Multiply#56`.B
+输入 `BasisY` → `Multiply#58`.A
+`MaterialFunctionCall` → `Multiply#58`.B
+输入 `BasisZ` → `Multiply#59`.A
+`MaterialFunctionCall` → `Multiply#59`.B
+`Multiply#56` → `Add#38`.A
+`Multiply#58` → `Add#38`.B
+`Multiply#59` → `Add#39`.A
+输入 `BasisPosition` → `Add#39`.B
+`Add#38` → `Add#40`.A
+`Add#39` → `Add#40`.B
+输入 `VectorToTransform` → `MaterialFunctionCall`.Float3
+```
 
 ---
 
-*引脚、默认值、描述、节点数实读于 UE 5.8.4 · 配法与坑待补*
+*引脚、默认值、描述、节点数实读于 UE 5.8.4 · 链路与去向由实读节点图生成*

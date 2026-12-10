@@ -13,25 +13,41 @@
 
 ## 2. 输入引脚（实读）
 
-| 引脚 | 类型 | 默认 | 说明 |
+「内部去向」由实读节点图算出：这个引脚进了内部哪个节点的哪个引脚，`×N` 是接了 N 处。引擎给引脚写了说明的会多一列「说明」。
+
+| 引脚 | 类型 | 默认 | 内部去向 |
 |---|---|---|---|
-| `R` | Scalar | — | — |
-| `G` | Scalar | — | — |
-| `B` | Scalar | — | — |
-| `A` | Scalar | — | — |
+| `R` | Scalar | — | `AppendVector#2`.A |
+| `G` | Scalar | — | `AppendVector#2`.B |
+| `B` | Scalar | — | `AppendVector#5`.B |
+| `A` | Scalar | — | `AppendVector#8`.B |
 
 ## 3. 输出引脚（实读）
 
-| 引脚 | 说明 |
+| 引脚 | 来源 |
 |---|---|
-| `RG` | — |
-| `RGB` | — |
-| `RGBA` | — |
+| `RG` | `AppendVector#2` |
+| `RGB` | `AppendVector#5` |
+| `RGBA` | `AppendVector#8` |
 
-## 4. 备注
+## 4. 内部结构
 
-说明列为空表示引擎没有填那条引脚说明，不是抓漏。配法与坑待补。
+共 10 个节点：`FunctionInput` ×4、`FunctionOutput` ×3、`AppendVector` ×3。
+
+全部连线（上游 → 下游.引脚）：
+
+```
+`AppendVector#2` → 输出 `RG`
+输入 `R` → `AppendVector#2`.A
+输入 `G` → `AppendVector#2`.B
+`AppendVector#2` → `AppendVector#5`.A
+输入 `B` → `AppendVector#5`.B
+`AppendVector#5` → `AppendVector#8`.A
+输入 `A` → `AppendVector#8`.B
+`AppendVector#5` → 输出 `RGB`
+`AppendVector#8` → 输出 `RGBA`
+```
 
 ---
 
-*引脚、默认值、描述、节点数实读于 UE 5.8.4 · 配法与坑待补*
+*引脚、默认值、描述、节点数实读于 UE 5.8.4 · 链路与去向由实读节点图生成*

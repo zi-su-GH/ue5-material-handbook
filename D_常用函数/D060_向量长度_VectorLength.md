@@ -13,22 +13,37 @@
 
 ## 2. 输入引脚（实读）
 
-| 引脚 | 类型 | 默认 | 说明 |
+「内部去向」由实读节点图算出：这个引脚进了内部哪个节点的哪个引脚，`×N` 是接了 N 处。引擎给引脚写了说明的会多一列「说明」。
+
+| 引脚 | 类型 | 默认 | 内部去向 |
 |---|---|---|---|
-| `Vector 3` | Vector3 | — | — |
-| `Vector 2` | Vector2 | — | — |
+| `Vector 3` | Vector3 | — | `Distance#4`.B |
+| `Vector 2` | Vector2 | — | `Distance#5`.A |
 
 ## 3. 输出引脚（实读）
 
-| 引脚 | 说明 |
+| 引脚 | 来源 |
 |---|---|
-| `V3 Length` | — |
-| `V2 Length` | — |
+| `V3 Length` | `Distance#4` |
+| `V2 Length` | `Distance#5` |
 
-## 4. 备注
+## 4. 内部结构
 
-说明列为空表示引擎没有填那条引脚说明，不是抓漏。配法与坑待补。
+共 7 个节点：`FunctionOutput` ×2、`Distance` ×2、`FunctionInput` ×2、`Constant` ×1。
+
+关键参数：`Constant` = 0。
+
+全部连线（上游 → 下游.引脚）：
+
+```
+`Distance#4` → 输出 `V3 Length`
+常量 0 → `Distance#4`.A
+输入 `Vector 3` → `Distance#4`.B
+输入 `Vector 2` → `Distance#5`.A
+常量 0 → `Distance#5`.B
+`Distance#5` → 输出 `V2 Length`
+```
 
 ---
 
-*引脚、默认值、描述、节点数实读于 UE 5.8.4 · 配法与坑待补*
+*引脚、默认值、描述、节点数实读于 UE 5.8.4 · 链路与去向由实读节点图生成*

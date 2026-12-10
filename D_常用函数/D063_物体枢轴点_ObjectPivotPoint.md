@@ -17,15 +17,26 @@
 
 ## 3. 输出引脚（实读）
 
-| 引脚 | 说明 |
-|---|---|
-| `Object Pivot Location` | Returns the object's pivot point in world space. This only works with the vertex shader. |
-| `Mesh Particle Pivot Location` | Returns the object's pivot point in world space. This only works with the vertex shader. |
+| 引脚 | 来源 | 说明 |
+|---|---|---|
+| `Object Pivot Location` | `TransformPosition#6` | Returns the object's pivot point in world space. This only works with the vertex shader. |
+| `Mesh Particle Pivot Location` | `TransformPosition#0` | Returns the object's pivot point in world space. This only works with the vertex shader. |
 
-## 4. 备注
+## 4. 内部结构
 
-说明列为空表示引擎没有填那条引脚说明，不是抓漏。配法与坑待补。
+共 5 个节点：`FunctionOutput` ×2、`TransformPosition` ×2、`Constant3Vector` ×1。
+
+关键参数：`Constant3Vector` = (0, 0, 0)。
+
+全部连线（上游 → 下游.引脚）：
+
+```
+`TransformPosition#6` → 输出 `Object Pivot Location`
+常量 (0, 0, 0) → `TransformPosition#6`
+常量 (0, 0, 0) → `TransformPosition#0`
+`TransformPosition#0` → 输出 `Mesh Particle Pivot Location`
+```
 
 ---
 
-*引脚、默认值、描述、节点数实读于 UE 5.8.4 · 配法与坑待补*
+*引脚、默认值、描述、节点数实读于 UE 5.8.4 · 链路与去向由实读节点图生成*

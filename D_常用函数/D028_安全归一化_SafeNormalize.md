@@ -13,22 +13,47 @@
 
 ## 2. 输入引脚（实读）
 
-| 引脚 | 类型 | 默认 | 说明 |
-|---|---|---|---|
-| `Vector` | Vector3 | — | — |
-| `Default` | Vector3 | — | Vector to be used when the normalized vector reaches 0 in length. |
+「内部去向」由实读节点图算出：这个引脚进了内部哪个节点的哪个引脚，`×N` 是接了 N 处。引擎给引脚写了说明的会多一列「说明」。
+
+| 引脚 | 类型 | 默认 | 内部去向 | 说明 |
+|---|---|---|---|---|
+| `Vector` | Vector3 | — | `DotProduct`.A、`DotProduct`.B、`Normalize`.VectorInput | — |
+| `Default` | Vector3 | — | `AppendVector#1`.A | Vector to be used when the normalized vector reaches 0 in length. |
 
 ## 3. 输出引脚（实读）
 
-| 引脚 | 说明 |
-|---|---|
-| `Result` | — |
-| `Length==0` | Returns 1 if the vector's length was 0. Otherwise, this output returns 0. |
+| 引脚 | 来源 | 说明 |
+|---|---|---|
+| `Result` | `ComponentMask#0` | — |
+| `Length==0` | `ComponentMask#1` | Returns 1 if the vector's length was 0. Otherwise, this output returns 0. |
 
-## 4. 备注
+## 4. 内部结构
 
-说明列为空表示引擎没有填那条引脚说明，不是抓漏。配法与坑待补。
+共 14 个节点：`Constant` ×3、`FunctionOutput` ×2、`FunctionInput` ×2、`ComponentMask` ×2、`AppendVector` ×2、`DotProduct` ×1、`If` ×1、`Normalize` ×1。
+
+关键参数：`Constant` = 1e-06；`Constant` = 0；`Constant` = 1。
+
+全部连线（上游 → 下游.引脚）：
+
+```
+`ComponentMask#0` → 输出 `Result`
+输入 `Vector` → `DotProduct`.A
+输入 `Vector` → `DotProduct`.B
+`DotProduct` → `If`.A
+常量 1e-06 → `If`.B
+`AppendVector#0` → `If`.A > B
+`AppendVector#1` → `If`.A == B
+`AppendVector#1` → `If`.A < B
+输入 `Vector` → `Normalize`.VectorInput
+`ComponentMask#1` → 输出 `Length==0`
+`If` → `ComponentMask#0`
+`If` → `ComponentMask#1`
+`Normalize` → `AppendVector#0`.A
+常量 0 → `AppendVector#0`.B
+输入 `Default` → `AppendVector#1`.A
+常量 1 → `AppendVector#1`.B
+```
 
 ---
 
-*引脚、默认值、描述、节点数实读于 UE 5.8.4 · 配法与坑待补*
+*引脚、默认值、描述、节点数实读于 UE 5.8.4 · 链路与去向由实读节点图生成*

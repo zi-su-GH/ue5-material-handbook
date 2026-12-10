@@ -17,15 +17,22 @@
 
 ## 3. 输出引脚（实读）
 
-| 引脚 | 说明 |
+| 引脚 | 来源 |
 |---|---|
-| `Visible Resolution` | — |
-| `Buffer Resolution` | — |
+| `Visible Resolution` | `ViewSize` |
+| `Buffer Resolution` | `ViewProperty` |
 
-## 4. 备注
+## 4. 内部结构
 
-说明列为空表示引擎没有填那条引脚说明，不是抓漏。配法与坑待补。
+共 4 个节点：`FunctionOutput` ×2、`ViewSize` ×1、`ViewProperty` ×1。
+
+全部连线（上游 → 下游.引脚）：
+
+```
+`ViewSize` → 输出 `Visible Resolution`
+`ViewProperty` → 输出 `Buffer Resolution`
+```
 
 ---
 
-*引脚、默认值、描述、节点数实读于 UE 5.8.4 · 配法与坑待补*
+*引脚、默认值、描述、节点数实读于 UE 5.8.4 · 链路与去向由实读节点图生成*

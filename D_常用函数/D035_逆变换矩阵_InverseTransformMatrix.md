@@ -13,23 +13,41 @@
 
 ## 2. 输入引脚（实读）
 
-| 引脚 | 类型 | 默认 | 说明 |
+「内部去向」由实读节点图算出：这个引脚进了内部哪个节点的哪个引脚，`×N` 是接了 N 处。引擎给引脚写了说明的会多一列「说明」。
+
+| 引脚 | 类型 | 默认 | 内部去向 |
 |---|---|---|---|
-| `VectorToTransform` | Vector3 | — | — |
-| `BasisX` | Vector3 | — | — |
-| `BasisY` | Vector3 | — | — |
-| `BasisZ` | Vector3 | — | — |
+| `VectorToTransform` | Vector3 | — | `DotProduct#10`.B、`DotProduct#11`.B、`DotProduct#12`.B |
+| `BasisX` | Vector3 | — | `DotProduct#10`.A |
+| `BasisY` | Vector3 | — | `DotProduct#11`.A |
+| `BasisZ` | Vector3 | — | `DotProduct#12`.A |
 
 ## 3. 输出引脚（实读）
 
-| 引脚 | 说明 |
+| 引脚 | 来源 |
 |---|---|
-| `Transformed Vector 3` | — |
+| `Transformed Vector 3` | `AppendVector#8` |
 
-## 4. 备注
+## 4. 内部结构
 
-说明列为空表示引擎没有填那条引脚说明，不是抓漏。配法与坑待补。
+共 10 个节点：`FunctionInput` ×4、`DotProduct` ×3、`AppendVector` ×2、`FunctionOutput` ×1。
+
+全部连线（上游 → 下游.引脚）：
+
+```
+`AppendVector#8` → 输出 `Transformed Vector 3`
+输入 `BasisX` → `DotProduct#10`.A
+输入 `VectorToTransform` → `DotProduct#10`.B
+`DotProduct#10` → `AppendVector#7`.A
+`DotProduct#11` → `AppendVector#7`.B
+输入 `BasisY` → `DotProduct#11`.A
+输入 `VectorToTransform` → `DotProduct#11`.B
+`AppendVector#7` → `AppendVector#8`.A
+`DotProduct#12` → `AppendVector#8`.B
+输入 `BasisZ` → `DotProduct#12`.A
+输入 `VectorToTransform` → `DotProduct#12`.B
+```
 
 ---
 
-*引脚、默认值、描述、节点数实读于 UE 5.8.4 · 配法与坑待补*
+*引脚、默认值、描述、节点数实读于 UE 5.8.4 · 链路与去向由实读节点图生成*

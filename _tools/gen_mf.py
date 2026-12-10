@@ -51,13 +51,13 @@ D_BODY = """# {no} · {cn} {en}
 
 {outputs}
 
-## 4. 备注
+## 4. 内部结构
 
-{notes}
+{structure}
 
 ---
 
-*引脚、默认值、描述、节点数实读于 UE 5.8.4 · {foot}*
+*引脚、默认值、描述、节点数实读于 UE 5.8.4 · 链路与去向由实读节点图生成*
 """
 
 E_BODY = """# {no} · {name}
@@ -114,27 +114,168 @@ def escape(s):
     return (s or "").replace("|", "\\|").replace("\n", " ").strip()
 
 
-def inputs_table(ins):
+def const_name(v):
+    """把常见常量换成符号，读起来省事。"""
+    for val, sym in ((2.718281828, "e"), (3.14159265, "π"), (6.2831853, "2π")):
+        if abs(abs(v) - val) < 1e-3:
+            return ("-" if v < 0 else "") + sym
+    return f"{v:g}"
+
+
+def label_of(n, dup=None):
+    """节点在链路里的可读名。常量带值，输入带引脚名，重名节点加 #尾号。"""
+    t = n["t"]
+    p = n.get("p") or {}
+    tail = ""
+    if dup and dup.get(t, 0) > 1:
+        tail = "#" + n["id"].rsplit("_", 1)[-1]
+    if t == "Constant3Vector" and "constant" in p:
+        v = p["constant"]
+        return f"常量 ({v[0]:g}, {v[1]:g}, {v[2]:g})"
+    if t == "Constant2Vector" and "r" in p:
+        return f"常量 ({p.get('r')}, {p.get('g')})"
+    if t == "Constant" and "r" in p:
+        try:
+            return f"常量 {const_name(float(p['r']))}"
+        except (TypeError, ValueError):
+            return f"常量 {p['r']}"
+    if t == "FunctionInput":
+        return f"输入 `{n.get('n', '')}`"
+    if t == "FunctionOutput":
+        return f"输出 `{n.get('o', '')}`"
+    return f"`{t}{tail}`"
+
+
+def graph_maps(nodes):
+    """从实读的节点图算出：每个输入引脚流到哪、每个输出来自哪、全部连线。"""
+    by_id = {n["id"]: n for n in nodes}
+    import collections as _c
+    dup = _c.Counter(n["t"] for n in nodes)
+    in_usage, out_src, edges = {}, {}, []
+    # 按「下游节点」在画布上的位置排序，同一个节点的几条输入会连在一起，读起来成块
+    order = {n["id"]: i for i, n in enumerate(
+        sorted(nodes, key=lambda x: (x.get("y", 0), x.get("x", 0))))}
+    pending = []
+    for n in nodes:
+        for e in n.get("in", []):
+            if not e or not e[0]:
+                continue
+            src = by_id.get(e[0])
+            if not src:
+                continue
+            pin = e[2] if len(e) > 2 and e[2] and e[2] != "None" else ""
+            dst_label = label_of(n, dup)
+            if n["t"] == "FunctionOutput":
+                target = f"输出 `{n.get('o', '')}`"
+            else:
+                target = f"{dst_label}.{pin}" if pin else dst_label
+            pending.append((order.get(n["id"], 0), f"{label_of(src, dup)} → {target}"))
+            if src["t"] == "FunctionInput":
+                in_usage.setdefault(src.get("n", ""), []).append(target)
+            if n["t"] == "FunctionOutput":
+                out_src[n.get("o", "")] = label_of(src, dup)
+    edges = [t for _, t in sorted(pending, key=lambda x: x[0])]
+    return in_usage, out_src, edges
+
+
+def inputs_table(ins, usage=None):
     rows = [r for r in ins if not r["n"].startswith("---")]
     if not rows:
         return "无输入引脚。"
-    out = ["| 引脚 | 类型 | 默认 | 说明 |", "|---|---|---|---|"]
+    usage = usage or {}
+    note = ("「内部去向」由实读节点图算出：这个引脚进了内部哪个节点的哪个引脚，"
+            "`×N` 是接了 N 处。引擎给引脚写了说明的会多一列「说明」。\n\n")
+    # 引擎把引脚说明全留空时，整列省掉，别摆一列「—」
+    has_desc = any((r["x"] or "").strip() for r in rows)
+    head = "| 引脚 | 类型 | 默认 | 内部去向 |" + (" 说明 |" if has_desc else "")
+    sep = "|---|---|---|---|" + ("---|" if has_desc else "")
+    out = [head, sep]
     for r in rows:
         t = TYPE_MAP.get(r["t"], r["t"].title())
         no_default = t in ("Texture2D", "Texture2DArray", "TextureCube", "VolumeTexture",
                            "MaterialAttributes", "SparseVolumeTexture")
         d = "—" if no_default else fmt_default(r["d"])
-        out.append(f"| `{r['n']}` | {t} | {d} | {escape(r['x']) or '—'} |")
-    return "\n".join(out)
+        use = usage.get(r["n"], [])
+        if use:
+            import collections as _c
+            agg = _c.Counter(use)
+            items = [f"{k} ×{v}" if v > 1 else k for k, v in agg.items()]
+            if len(items) > 3:
+                use_s = "、".join(items[:3]) + f" 等 {len(items)} 处"
+            else:
+                use_s = "、".join(items)
+        else:
+            use_s = "未接线"
+        row = f"| `{r['n']}` | {t} | {d} | {use_s} |"
+        if has_desc:
+            row += f" {escape(r['x']) or '—'} |"
+        out.append(row)
+    return note + "\n".join(out)
 
 
-def outputs_table(outs):
+def outputs_table(outs, src=None):
     if not outs:
         return "无输出引脚。"
-    out = ["| 引脚 | 说明 |", "|---|---|"]
+    src = src or {}
+    has_desc = any((r["x"] or "").strip() for r in outs)
+    head = "| 引脚 | 来源 |" + (" 说明 |" if has_desc else "")
+    sep = "|---|---|" + ("---|" if has_desc else "")
+    out = [head, sep]
     for r in outs:
-        out.append(f"| `{r['n']}` | {escape(r['x']) or '—'} |")
+        row = f"| `{r['n']}` | {src.get(r['n'], '—')} |"
+        if has_desc:
+            row += f" {escape(r['x']) or '—'} |"
+        out.append(row)
     return "\n".join(out)
+
+
+def structure_section(nodes, calls, notes):
+    """§4 的正文：节点构成 + 关键参数 + 内部链路。全部来自实读图。"""
+    if not nodes:
+        return notes or "没有采到节点图。"
+    import collections
+    cnt = collections.Counter(n["t"] for n in nodes)
+    comp = "、".join(f"`{t}` ×{k}" for t, k in cnt.most_common())
+    parts = [f"共 {len(nodes)} 个节点：{comp}。"]
+
+    params = []
+    for n in nodes:
+        p = n.get("p") or {}
+        if "constant" in p:
+            v = p["constant"]
+            params.append(f"`{n['t']}` = ({v[0]:g}, {v[1]:g}, {v[2]:g})")
+        elif "r" in p and "g" in p:
+            params.append(f"`{n['t']}` = ({p['r']}, {p['g']})")
+        elif "r" in p:
+            try:
+                params.append(f"`{n['t']}` = {const_name(float(p['r']))}")
+            except (TypeError, ValueError):
+                params.append(f"`{n['t']}` = {p['r']}")
+        elif "parameter_name" in p:
+            params.append(f"`{n['t']}` 参数名 `{p['parameter_name']}`")
+    if params:
+        uniq = list(dict.fromkeys(params))
+        parts.append("关键参数：" + "；".join(uniq[:12]) +
+                     (f"；等 {len(uniq)} 项" if len(uniq) > 12 else "") + "。")
+
+    if calls:
+        parts.append("内部调用：" + "、".join(f"`{c}`" for c in sorted(set(calls))) + "。")
+
+    tex = sum(1 for n in nodes if n["t"].startswith("TextureSample"))
+    if tex:
+        parts.append(f"纹理采样节点 {tex} 个。")
+
+    _, _, edges = graph_maps(nodes)
+    if len(nodes) <= 30 and edges:
+        body = "```\n" + "\n".join(edges) + "\n```"
+        parts.append("全部连线（上游 → 下游.引脚）：\n\n" + body)
+    elif edges:
+        parts.append(f"连线 {len(edges)} 条。节点数超过 30 不逐条列，每个输出接的是什么看 §3 的「来源」列。")
+
+    text = "\n\n".join(parts)
+    if notes:
+        text += "\n\n" + notes
+    return text
 
 
 def fill_auto(path, mapping):
@@ -153,6 +294,8 @@ def fill_auto(path, mapping):
 def main():
     rows = {r["name"]: r for r in load("mf_full.json")}
     sel = load("mf_d_select.json")
+    gpath = os.path.join(DATA, "mf_graph.json")
+    graph = json.load(open(gpath, encoding="utf-8")) if os.path.exists(gpath) else {}
 
     # 编号稳定：已有条目沿用 mf_d_order.json 里的号，新增条目追加到最大号之后。
     # 不按排序 enumerate，否则插进一个新名字会把后面所有编号总体后移、全部链接失效。
@@ -189,20 +332,22 @@ def main():
         no = order[n]
         ent = CN.get(n, (n, "待补"))
         cn, purpose = ent[0], ent[1]
-        notes = ent[2] if len(ent) > 2 and ent[2] else \
-            "说明列为空表示引擎没有填那条引脚说明，不是抓漏。配法与坑待补。"
+        notes = ent[2] if len(ent) > 2 and ent[2] else ""
         foot = "配法与坑见 §4" if len(ent) > 2 and ent[2] else "配法与坑待补"
         why = sel["why"].get(n, "人工判断")
         fname = f"{no}_{cn}_{n}.md"
         path = os.path.join(D_DIR, fname)
         ins = real_inputs(r)
-        if not os.path.exists(path):
+        nodes = graph.get(n, [])
+        usage, out_src, _ = graph_maps(nodes)
+        if True:
             body = D_BODY.format(
                 no=no, cn=cn, en=n, pkg=r["pkg"], dir=dir_of(r["pkg"]),
                 nin=len(ins), nout=len(r["outputs"]), nodes=r["nodes"],
                 desc=escape(r["desc"]) or "（引擎未填）", why=why,
-                purpose=purpose, inputs=inputs_table(r["inputs"]),
-                outputs=outputs_table(r["outputs"]), notes=notes, foot=foot)
+                purpose=purpose, inputs=inputs_table(r["inputs"], usage),
+                outputs=outputs_table(r["outputs"], out_src),
+                structure=structure_section(nodes, r["calls"], notes))
             open(path, "w", encoding="utf-8", newline="").write(body)
             written_d += 1
         d_rows.append(f"| [{no}](../D_常用函数/{fname}) | `{n}` | {cn} | "

@@ -13,22 +13,35 @@
 
 ## 2. 输入引脚（实读）
 
-| 引脚 | 类型 | 默认 | 说明 |
+「内部去向」由实读节点图算出：这个引脚进了内部哪个节点的哪个引脚，`×N` 是接了 N 处。引擎给引脚写了说明的会多一列「说明」。
+
+| 引脚 | 类型 | 默认 | 内部去向 |
 |---|---|---|---|
-| `Speed` | Scalar | — | — |
-| `Time` | Vector3 | — | — |
+| `Speed` | Scalar | — | `Multiply`.B |
+| `Time` | Vector3 | — | `Multiply`.A |
 
 ## 3. 输出引脚（实读）
 
-| 引脚 | 说明 |
+| 引脚 | 来源 |
 |---|---|
-| `Time` | — |
-| `Frac Time` | — |
+| `Time` | `Multiply` |
+| `Frac Time` | `Frac` |
 
-## 4. 备注
+## 4. 内部结构
 
-说明列为空表示引擎没有填那条引脚说明，不是抓漏。配法与坑待补。
+共 7 个节点：`FunctionOutput` ×2、`FunctionInput` ×2、`Time` ×1、`Multiply` ×1、`Frac` ×1。
+
+全部连线（上游 → 下游.引脚）：
+
+```
+`Multiply` → 输出 `Time`
+输入 `Time` → `Multiply`.A
+输入 `Speed` → `Multiply`.B
+`Multiply` → `Frac`
+`Frac` → 输出 `Frac Time`
+`Time` → 输入 `Time`.Preview
+```
 
 ---
 
-*引脚、默认值、描述、节点数实读于 UE 5.8.4 · 配法与坑待补*
+*引脚、默认值、描述、节点数实读于 UE 5.8.4 · 链路与去向由实读节点图生成*

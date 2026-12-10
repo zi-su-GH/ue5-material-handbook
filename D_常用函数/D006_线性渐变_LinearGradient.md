@@ -13,21 +13,33 @@ UV0 上沿 U 或 V 的 0–1 线性渐变。两者都是 `ComponentMask` 的封�
 
 ## 2. 输入引脚（实读）
 
-| 引脚 | 类型 | 默认 | 说明 |
+「内部去向」由实读节点图算出：这个引脚进了内部哪个节点的哪个引脚，`×N` 是接了 N 处。引擎给引脚写了说明的会多一列「说明」。
+
+| 引脚 | 类型 | 默认 | 内部去向 |
 |---|---|---|---|
-| `UV Channel` | Vector2 | — | — |
+| `UV Channel` | Vector2 | — | `ComponentMask#8`、`ComponentMask#4` |
 
 ## 3. 输出引脚（实读）
 
-| 引脚 | 说明 |
-|---|---|
-| `UGradient` | Gradient along U axis of UV0 |
-| `VGradient` | Gradient along V axis of UV0 |
+| 引脚 | 来源 | 说明 |
+|---|---|---|
+| `UGradient` | `ComponentMask#4` | Gradient along U axis of UV0 |
+| `VGradient` | `ComponentMask#8` | Gradient along V axis of UV0 |
 
-## 4. 备注
+## 4. 内部结构
 
-说明列为空表示引擎没有填那条引脚说明，不是抓漏。配法与坑待补。
+共 6 个节点：`FunctionOutput` ×2、`ComponentMask` ×2、`TextureCoordinate` ×1、`FunctionInput` ×1。
+
+全部连线（上游 → 下游.引脚）：
+
+```
+`ComponentMask#8` → 输出 `VGradient`
+输入 `UV Channel` → `ComponentMask#8`
+`ComponentMask#4` → 输出 `UGradient`
+输入 `UV Channel` → `ComponentMask#4`
+`TextureCoordinate` → 输入 `UV Channel`.Preview
+```
 
 ---
 
-*引脚、默认值、描述、节点数实读于 UE 5.8.4 · 配法与坑待补*
+*引脚、默认值、描述、节点数实读于 UE 5.8.4 · 链路与去向由实读节点图生成*

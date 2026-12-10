@@ -13,27 +13,55 @@
 
 ## 2. 输入引脚（实读）
 
-| 引脚 | 类型 | 默认 | 说明 |
-|---|---|---|---|
-| `Rotation Axis` | Vector3 | — | Use the same rotation axis used to rotate your models vertices. |
-| `Rotation Angle` | Vector3 | — | Use the same rotation angle used to rotate your models vertices. |
-| `World Space Vertex Normals` | Vector3 | — | Filled by VertexNormalWS by default |
-| `Movement Mask` | Scalar | — | This value modulates the amount of normal deformation. Which means it can be used as a mask. |
-| `Normals Pivot` | Vector3 | — | When transforming normalized vectors, the pivot for this function should be at the coordinate origin. In most cases this would be 0,0,0 |
+「内部去向」由实读节点图算出：这个引脚进了内部哪个节点的哪个引脚，`×N` 是接了 N 处。引擎给引脚写了说明的会多一列「说明」。
+
+| 引脚 | 类型 | 默认 | 内部去向 | 说明 |
+|---|---|---|---|---|
+| `Rotation Axis` | Vector3 | — | `RotateAboutAxis`.NormalizedRotationAxis | Use the same rotation axis used to rotate your models vertices. |
+| `Rotation Angle` | Vector3 | — | `RotateAboutAxis`.RotationAngle | Use the same rotation angle used to rotate your models vertices. |
+| `World Space Vertex Normals` | Vector3 | — | `RotateAboutAxis`.Position、`Reroute` | Filled by VertexNormalWS by default |
+| `Movement Mask` | Scalar | — | `Multiply`.A | This value modulates the amount of normal deformation. Which means it can be used as a mask. |
+| `Normals Pivot` | Vector3 | — | `RotateAboutAxis`.PivotPoint | When transforming normalized vectors, the pivot for this function should be at the coordinate origin. In most cases this would be 0,0,0 |
 
 ## 3. 输出引脚（实读）
 
-| 引脚 | 说明 |
-|---|---|
-| `New Tangent Space Vertex Normal` | It's recommended that this be calculated in the custom uvs input. The resulting output data should then be used as the "BaseNormal" in the BlendAngleCorrectedNormals material function. Your Normal map should be used as the "AdditionalNormal" input. The result should go into the material normal input. |
-| `New Tangent Space Vertex Normal RG` | It's recommended that this be calculated in the custom uvs input. The resulting output data should then be used as the |
-| `New Tangent Space Vertex Normal B` | It's recommended that this be calculated in the custom uvs input. The resulting output data should then be used as the |
-| `New World Space Vertex Normal` | It's recommended that this be calculated in the custom uvs input. The resulting output data should then be used as the |
+| 引脚 | 来源 | 说明 |
+|---|---|---|
+| `New Tangent Space Vertex Normal` | `Transform` | It's recommended that this be calculated in the custom uvs input. The resulting output data should then be used as the "BaseNormal" in the BlendAngleCorrectedNormals material function. Your Normal map should be used as the "AdditionalNormal" input. The result should go into the material normal input. |
+| `New Tangent Space Vertex Normal RG` | `ComponentMask#2` | It's recommended that this be calculated in the custom uvs input. The resulting output data should then be used as the |
+| `New Tangent Space Vertex Normal B` | `ComponentMask#3` | It's recommended that this be calculated in the custom uvs input. The resulting output data should then be used as the |
+| `New World Space Vertex Normal` | `Normalize` | It's recommended that this be calculated in the custom uvs input. The resulting output data should then be used as the |
 
-## 4. 备注
+## 4. 内部结构
 
-说明列为空表示引擎没有填那条引脚说明，不是抓漏。配法与坑待补。
+共 19 个节点：`FunctionInput` ×5、`FunctionOutput` ×4、`ComponentMask` ×2、`RotateAboutAxis` ×1、`VertexNormalWS` ×1、`Constant` ×1、`Multiply` ×1、`Add` ×1、`Normalize` ×1、`Transform` ×1、`Reroute` ×1。
+
+关键参数：`Constant` = 0。
+
+全部连线（上游 → 下游.引脚）：
+
+```
+`Transform` → 输出 `New Tangent Space Vertex Normal`
+输入 `Rotation Axis` → `RotateAboutAxis`.NormalizedRotationAxis
+输入 `Rotation Angle` → `RotateAboutAxis`.RotationAngle
+输入 `Normals Pivot` → `RotateAboutAxis`.PivotPoint
+输入 `World Space Vertex Normals` → `RotateAboutAxis`.Position
+输入 `Movement Mask` → `Multiply`.A
+`RotateAboutAxis` → `Multiply`.B
+`Multiply` → `Add`.A
+`Reroute` → `Add`.B
+`Add` → `Normalize`.VectorInput
+`Normalize` → `Transform`
+`VertexNormalWS` → 输入 `World Space Vertex Normals`.Preview
+`ComponentMask#2` → 输出 `New Tangent Space Vertex Normal RG`
+`ComponentMask#3` → 输出 `New Tangent Space Vertex Normal B`
+`Transform` → `ComponentMask#2`
+`Transform` → `ComponentMask#3`
+`Normalize` → 输出 `New World Space Vertex Normal`
+常量 0 → 输入 `Normals Pivot`.Preview
+输入 `World Space Vertex Normals` → `Reroute`
+```
 
 ---
 
-*引脚、默认值、描述、节点数实读于 UE 5.8.4 · 配法与坑待补*
+*引脚、默认值、描述、节点数实读于 UE 5.8.4 · 链路与去向由实读节点图生成*

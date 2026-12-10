@@ -13,32 +13,37 @@
 
 ## 2. 输入引脚（实读）
 
-| 引脚 | 类型 | 默认 | 说明 |
+「内部去向」由实读节点图算出：这个引脚进了内部哪个节点的哪个引脚，`×N` 是接了 N 处。引擎给引脚写了说明的会多一列「说明」。
+
+| 引脚 | 类型 | 默认 | 内部去向 |
 |---|---|---|---|
-| `Texture` | Vector3 | — | — |
-| `Hue Shift Percentage` | Scalar | — | — |
+| `Texture` | Vector3 | — | `RotateAboutAxis`.Position、`Add`.B |
+| `Hue Shift Percentage` | Scalar | — | `RotateAboutAxis`.RotationAngle |
 
 ## 3. 输出引脚（实读）
 
-| 引脚 | 说明 |
+| 引脚 | 来源 |
 |---|---|
-| `Result` | — |
+| `Result` | `Add` |
 
-## 4. 备注
+## 4. 内部结构
 
-### 它到底做什么
+共 9 个节点：`Constant3Vector` ×2、`FunctionInput` ×2、`FunctionOutput` ×1、`Normalize` ×1、`RotateAboutAxis` ×1、`Constant` ×1、`Add` ×1。
 
-不是 HSV 空间里转色相，是把 RGB 当三维向量、绕灰轴 `(1,1,1)/√3` 旋转。旋转轴就是灰度方向，所以灰色输入原样输出，红绿蓝互相转。9 个内部节点的实读连线：
+关键参数：`Constant3Vector` = (1, 1, 1)；`Constant` = 0；`Constant3Vector` = (0, 1, 0)。
+
+全部连线（上游 → 下游.引脚）：
 
 ```
-Texture ────────────────→ RotateAboutAxis.Position
-Texture ────────────────→ Add.B
-Constant3Vector(1,1,1) ─→ Normalize ─→ RotateAboutAxis.NormalizedRotationAxis
-Hue Shift Percentage ───→ RotateAboutAxis.RotationAngle
-Constant(0) ────────────→ RotateAboutAxis.PivotPoint
-RotateAboutAxis ────────→ Add.A
-Add ────────────────────→ FunctionOutput.Result
-Constant3Vector(0,1,0) ─→ FunctionInput(Texture).Preview（只喂预览色，不参与计算）
+`Add` → 输出 `Result`
+常量 (1, 1, 1) → `Normalize`.VectorInput
+`Normalize` → `RotateAboutAxis`.NormalizedRotationAxis
+输入 `Hue Shift Percentage` → `RotateAboutAxis`.RotationAngle
+常量 0 → `RotateAboutAxis`.PivotPoint
+输入 `Texture` → `RotateAboutAxis`.Position
+`RotateAboutAxis` → `Add`.A
+输入 `Texture` → `Add`.B
+常量 (0, 1, 0) → 输入 `Texture`.Preview
 ```
 
 ### 角度怎么算
@@ -57,7 +62,7 @@ Constant3Vector(0,1,0) ─→ FunctionInput(Texture).Preview（只喂预览色�
 
 ### RotateAboutAxis 后面为什么还要 Add 原色
 
-`RotateAboutAxis` 的 HLSL 返回的是**偏移量**不是旋转后的位置（`MaterialTemplate.ush` 结尾 `return R - UAxis;`）。`Add` 那一步把偏移加回原位置，得到的才是旋转后的颜色。拆掉它会拿到「新色 − 原色」的差值，一半是负数。
+`RotateAboutAxis` 的 HLSL 返回的是**偏移量**不是旋转后的位置（`MaterialTemplate.ush` 结尾 `return R - UAxis;`）。上面链路里 `RotateAboutAxis → Add.A`、`Texture → Add.B` 那两步，就是把偏移加回原位置，得到的才是旋转后的颜色。拆掉 `Add` 会拿到「新色 − 原色」的差值，一半是负数。
 
 ### 值域会越界，这是它最大的问题
 
@@ -67,4 +72,4 @@ Constant3Vector(0,1,0) ─→ FunctionInput(Texture).Preview（只喂预览色�
 
 ---
 
-*引脚、默认值、描述、节点数实读于 UE 5.8.4 · 配法与坑见 §4*
+*引脚、默认值、描述、节点数实读于 UE 5.8.4 · 链路与去向由实读节点图生成*
