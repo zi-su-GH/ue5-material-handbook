@@ -53,11 +53,11 @@ D_BODY = """# {no} · {cn} {en}
 
 ## 4. 备注
 
-说明列为空表示引擎没有填那条引脚说明，不是抓漏。配法与坑待补。
+{notes}
 
 ---
 
-*引脚、默认值、描述、节点数实读于 UE 5.8.4 · 配法与坑待补*
+*引脚、默认值、描述、节点数实读于 UE 5.8.4 · {foot}*
 """
 
 E_BODY = """# {no} · {name}
@@ -153,7 +153,21 @@ def fill_auto(path, mapping):
 def main():
     rows = {r["name"]: r for r in load("mf_full.json")}
     sel = load("mf_d_select.json")
-    d_names = sorted(sel["names"], key=lambda n: (dir_of(rows[n]["pkg"]), n))
+
+    # 编号稳定：已有条目沿用 mf_d_order.json 里的号，新增条目追加到最大号之后。
+    # 不按排序 enumerate，否则插进一个新名字会把后面所有编号总体后移、全部链接失效。
+    order_path = os.path.join(DATA, "mf_d_order.json")
+    order = json.load(open(order_path, encoding="utf-8")) if os.path.exists(order_path) else {}
+    nxt = max([int(v[1:]) for v in order.values()], default=0)
+    for n in sel["names"]:
+        if n not in order:
+            nxt += 1
+            order[n] = f"D{nxt:03d}"
+            print(f"  [NEW] {n} -> {order[n]}")
+    json.dump(dict(sorted(order.items(), key=lambda x: x[1])),
+              open(order_path, "w", encoding="utf-8"), ensure_ascii=False, indent=0)
+
+    d_names = sorted(sel["names"], key=lambda n: order[n])
     dset = set(d_names)
     e_names = sorted([n for n in rows if n not in dset],
                      key=lambda n: (dir_of(rows[n]["pkg"]), n))
@@ -172,8 +186,12 @@ def main():
     d_rows = ["| 编号 | 函数 | 中文名 | 入/出 | 节点 | 目录 |", "|---|---|---|---|---|---|"]
     for i, n in enumerate(d_names, 1):
         r = rows[n]
-        no = f"D{i:03d}"
-        cn, purpose = CN.get(n, (n, "待补"))
+        no = order[n]
+        ent = CN.get(n, (n, "待补"))
+        cn, purpose = ent[0], ent[1]
+        notes = ent[2] if len(ent) > 2 and ent[2] else \
+            "说明列为空表示引擎没有填那条引脚说明，不是抓漏。配法与坑待补。"
+        foot = "配法与坑见 §4" if len(ent) > 2 and ent[2] else "配法与坑待补"
         why = sel["why"].get(n, "人工判断")
         fname = f"{no}_{cn}_{n}.md"
         path = os.path.join(D_DIR, fname)
@@ -184,7 +202,7 @@ def main():
                 nin=len(ins), nout=len(r["outputs"]), nodes=r["nodes"],
                 desc=escape(r["desc"]) or "（引擎未填）", why=why,
                 purpose=purpose, inputs=inputs_table(r["inputs"]),
-                outputs=outputs_table(r["outputs"]))
+                outputs=outputs_table(r["outputs"]), notes=notes, foot=foot)
             open(path, "w", encoding="utf-8", newline="").write(body)
             written_d += 1
         d_rows.append(f"| [{no}](../D_常用函数/{fname}) | `{n}` | {cn} | "

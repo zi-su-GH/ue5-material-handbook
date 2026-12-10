@@ -82,7 +82,8 @@
 "ms_PivotPainter2_DecodePostion",
 "ms_PivotPainter2_ReturnParentTextureInfo",
 "ms_PivotPainter2_UnpackIntegerAsFloat",
-"sRGBToLinear"
+"sRGBToLinear",
+"HueShift"
 ],
 "why": {
 "CameraDepthFade": "入度 2",
@@ -167,6 +168,7 @@
 "FlattenNormal": "人工判断（已有篇目）",
 "WorldAlignedTexture": "人工判断（已有篇目）",
 "WorldAlignedNormal": "人工判断（已有篇目）",
-"TriplanarCameraVector": "人工判断（已有篇目）"
+"TriplanarCameraVector": "人工判断（已有篇目）",
+"HueShift": "用户指定（入度 1，不满足前三条规则）"
 }
 }
