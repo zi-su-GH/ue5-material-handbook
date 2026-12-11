@@ -2,7 +2,7 @@
 
 > 路径 `/Engine/Functions/Engine_MaterialFunctions02/Utility/AppendMany`
 > 目录 `Engine_MaterialFunctions02/Utility` · 4 入 3 出 · 10 个内部节点
-> 引擎描述：Allows you to quickly append up to 4 scalars in one function
+> 引擎描述：一个节点快速拼接最多 4 个标量。
 > 入选依据：入度 2
 
 ---
@@ -24,11 +24,11 @@
 
 ## 3. 输出引脚（实读）
 
-| 引脚 | 来源 |
-|---|---|
-| `RG` | `AppendVector#2` |
-| `RGB` | `AppendVector#5` |
-| `RGBA` | `AppendVector#8` |
+| 引脚 | 类型 | 来源 |
+|---|---|---|
+| `RG` | Float（任意） | `AppendVector#2` |
+| `RGB` | Float（任意） | `AppendVector#5` |
+| `RGBA` | Float（任意） | `AppendVector#8` |
 
 ## 4. 内部结构
 

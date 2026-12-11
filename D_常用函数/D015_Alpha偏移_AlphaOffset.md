@@ -2,7 +2,7 @@
 
 > 路径 `/Engine/Functions/Engine_MaterialFunctions01/Opacity/AlphaOffset`
 > 目录 `Engine_MaterialFunctions01/Opacity` · 2 入 1 出 · 7 个内部节点
-> 引擎描述：Applies an offset to alpha while keeping the range 0 to 1. Useful for blurred alphas that need to shrink.
+> 引擎描述：给 Alpha 加偏移同时保持 0–1，用于需要收缩的模糊 Alpha。
 > 入选依据：入度 3
 
 ---
@@ -22,9 +22,9 @@
 
 ## 3. 输出引脚（实读）
 
-| 引脚 | 来源 |
-|---|---|
-| `Result` | `Clamp` |
+| 引脚 | 类型 | 来源 |
+|---|---|---|
+| `Result` | Float（任意） | `Clamp` |
 
 ## 4. 内部结构
 

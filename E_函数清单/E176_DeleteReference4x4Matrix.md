@@ -6,9 +6,9 @@
 
 ## 1. 用途
 
-Transform a vector into a new basis
+把向量转换到一个新基（坐标系）下。
 
-> 以上是引擎写在函数资产上的原文，实读。
+> 引擎写在函数资产上的说明，实读；中文是译的。
 
 `expose_to_library = false`，菜单里不出现，只能在别的函数内部调用。
 
@@ -18,7 +18,7 @@ Transform a vector into a new basis
 
 | 引脚 | 类型 | 默认 | 说明 |
 |---|---|---|---|
-| `VectorToTransform` | Vector4 | — | The alpha can be a 1 if the vector contains a position and a 0 if the basis contains direction. |
+| `VectorToTransform` | Vector4 | — | 向量装的是位置时 Alpha 给 1，装的是方向时给 0。 |
 | `BasisX` | Vector4 | — | — |
 | `BasisY` | Vector4 | — | — |
 | `BasisZ` | Vector4 | — | — |
@@ -26,9 +26,9 @@ Transform a vector into a new basis
 
 ## 3. 输出引脚（实读）
 
-| 引脚 |
-|---|
-| `Transformed Vector 4` |
+| 引脚 | 类型 |
+|---|---|
+| `Transformed Vector 4` | Float（任意） |
 
 ## 4. 内部构成
 
@@ -36,4 +36,4 @@ Transform a vector into a new basis
 
 ---
 
-*引脚、默认值、描述、节点数实读于 UE 5.8.4 · 引擎原文*
+*引脚、默认值、描述、节点数实读于 UE 5.8.4 · 引擎原文（中译）*

@@ -8,7 +8,7 @@
 
 This function cheaply rotates objects around world axes. Input the angle you would like to use and attach the output to world position offset.
 
-> 以上是引擎写在函数资产上的原文，实读。
+> 引擎写在函数资产上的原文，尚未翻译。
 
 这个函数在材质函数菜单里可以直接拖出。
 
@@ -24,11 +24,11 @@ This function cheaply rotates objects around world axes. Input the angle you wou
 
 ## 3. 输出引脚（实读）
 
-| 引脚 | 说明 |
-|---|---|
-| `X-Axis` | Cheaply rotates the object around the world X-axis. |
-| `Z-Axis` | Cheaply rotates the object around the world Z-axis. |
-| `Y-Axis` | Cheaply rotates the object around the world Y-axis. |
+| 引脚 | 类型 | 说明 |
+|---|---|---|
+| `X-Axis` | Float（任意） | Cheaply rotates the object around the world X-axis. |
+| `Z-Axis` | Float（任意） | Cheaply rotates the object around the world Z-axis. |
+| `Y-Axis` | Float（任意） | Cheaply rotates the object around the world Y-axis. |
 
 ## 4. 内部构成
 
@@ -36,4 +36,4 @@ This function cheaply rotates objects around world axes. Input the angle you wou
 
 ---
 
-*引脚、默认值、描述、节点数实读于 UE 5.8.4 · 引擎原文*
+*引脚、默认值、描述、节点数实读于 UE 5.8.4 · 引擎原文（英文）*

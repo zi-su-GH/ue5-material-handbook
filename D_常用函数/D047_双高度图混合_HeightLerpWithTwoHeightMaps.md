@@ -2,7 +2,7 @@
 
 > 路径 `/Engine/Functions/Engine_MaterialFunctions02/Texturing/HeightLerpWithTwoHeightMaps`
 > 目录 `Engine_MaterialFunctions02/Texturing` · 6 入 4 出 · 22 个内部节点
-> 引擎描述：Lerp between two values or textures based off of two height map and a transition value.
+> 引擎描述：按两张高度图和过渡值，在两个值或贴图之间插值。
 > 入选依据：入度 2
 
 ---
@@ -17,21 +17,21 @@
 
 | 引脚 | 类型 | 默认 | 内部去向 | 说明 |
 |---|---|---|---|---|
-| `Diffuse 1` | Vector3 | — | `LinearInterpolate#18`.B | Enter a color or texture. This texture Acts as the base. |
-| `Diffuse 2` | Vector3 | — | `LinearInterpolate#18`.A | Enter a color or texture. This texture is exposed as the Transistion Phase increases. |
-| `Transistion Phase` | Scalar | — | `OneMinus`、`Multiply`.B | Enter a value between 0-1. |
-| `Height Texture 1` | Scalar | — | `Add#25`.A、`LinearInterpolate#5`.B | Enter a grayscale heightmap with values between 0-1. |
-| `Height Texture 2` | Scalar | — | `Add#27`.B、`LinearInterpolate#5`.A | Enter a grayscale heightmap with values between 0-1. |
-| `Contrast` | Scalar | — | `MaterialFunctionCall`.Contrast | Uses cheap contrast function and adds one instruction. |
+| `Diffuse 1` | Vector3 | — | `LinearInterpolate#18`.B | 输入颜色或贴图，作为底色。 |
+| `Diffuse 2` | Vector3 | — | `LinearInterpolate#18`.A | 输入颜色或贴图，随过渡相位增大逐渐显现。 |
+| `Transistion Phase` | Scalar | — | `OneMinus`、`Multiply`.B | 输入 0–1 的值。 |
+| `Height Texture 1` | Scalar | — | `Add#25`.A、`LinearInterpolate#5`.B | 输入灰度高度图，值在 0–1。 |
+| `Height Texture 2` | Scalar | — | `Add#27`.B、`LinearInterpolate#5`.A | 输入灰度高度图，值在 0–1。 |
+| `Contrast` | Scalar | — | `MaterialFunctionCall`.Contrast | 内部用廉价对比度函数，多一条指令。 |
 
 ## 3. 输出引脚（实读）
 
-| 引脚 | 来源 | 说明 |
-|---|---|---|
-| `Results` | `LinearInterpolate#18` | Lerped result of value a and b based off of the input heightmap and transition value. |
-| `Alpha` | `ComponentMask#16` | Value used in lerp function. Positive 1 lerps to texture 1 |
-| `Lerp Alpha No Contrast` | `ComponentMask#3` | Value used in lerp function. Positive 1 lerps to texture 1. |
-| `Resulting Height Map` | `LinearInterpolate#5` | Value used in lerp function. |
+| 引脚 | 类型 | 来源 | 说明 |
+|---|---|---|---|
+| `Results` | Float（任意） | `LinearInterpolate#18` | 按高度图和过渡值在 a、b 之间插值的结果。 |
+| `Alpha` | Float（任意） | `ComponentMask#16` | 插值系数。取 1 时插到 texture 1。 |
+| `Lerp Alpha No Contrast` | Float（任意） | `ComponentMask#3` | 插值系数。取 1 时插到 texture 1。 |
+| `Resulting Height Map` | Float（任意） | `LinearInterpolate#5` | 插值系数。 |
 
 ## 4. 内部结构
 

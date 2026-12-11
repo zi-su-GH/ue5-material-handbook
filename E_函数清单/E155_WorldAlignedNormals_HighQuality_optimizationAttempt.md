@@ -8,7 +8,7 @@
 
 Applies normal maps to objects and correctly orients them. See WorldAlignedTexture_Complex for a more thorough implementation.  This version of world aligned normals is ~20 instructions more. The Normals are in worldspace by default. Transform them from world to tangent.
 
-> 以上是引擎写在函数资产上的原文，实读。
+> 引擎写在函数资产上的原文，尚未翻译。
 
 `expose_to_library = false`，菜单里不出现，只能在别的函数内部调用。
 
@@ -28,18 +28,18 @@ Applies normal maps to objects and correctly orients them. See WorldAlignedTextu
 
 ## 3. 输出引脚（实读）
 
-| 引脚 | 说明 |
-|---|---|
-| `World Space Normals XYZ` | — |
-| `XY Flat Top Projection World Space Normals` | — |
-| `XY Projection World Space Normals` | — |
-| `Z Projection World Space Normals` | — |
-| `UV2` | If the optimized version is being used this output must be plugged into custom uv 2. |
-| `UV3` | If the optimized version is being used this output must be plugged into custom uv 3. |
-| `UV4` | If the optimized version is being used this output must be plugged into custom uv 4. |
-| `UV5` | If the optimized version is being used this output must be plugged into custom uv 5. |
-| `UV6` | If the optimized version is being used this output must be plugged into custom uv 6. |
-| `UV7` | If the optimized version is being used this output must be plugged into custom uv 7. |
+| 引脚 | 类型 | 说明 |
+|---|---|---|
+| `World Space Normals XYZ` | Float（任意） | — |
+| `XY Flat Top Projection World Space Normals` | Float（任意） | — |
+| `XY Projection World Space Normals` | Unknown | — |
+| `Z Projection World Space Normals` | Unknown | — |
+| `UV2` | Float（任意） | If the optimized version is being used this output must be plugged into custom uv 2. |
+| `UV3` | Float（任意） | If the optimized version is being used this output must be plugged into custom uv 3. |
+| `UV4` | Float（任意） | If the optimized version is being used this output must be plugged into custom uv 4. |
+| `UV5` | Float（任意） | If the optimized version is being used this output must be plugged into custom uv 5. |
+| `UV6` | Float（任意） | If the optimized version is being used this output must be plugged into custom uv 6. |
+| `UV7` | Float（任意） | If the optimized version is being used this output must be plugged into custom uv 7. |
 
 ## 4. 内部构成
 
@@ -47,4 +47,4 @@ Applies normal maps to objects and correctly orients them. See WorldAlignedTextu
 
 ---
 
-*引脚、默认值、描述、节点数实读于 UE 5.8.4 · 引擎原文*
+*引脚、默认值、描述、节点数实读于 UE 5.8.4 · 引擎原文（英文）*

@@ -8,7 +8,7 @@
 
 Unpack Normal/Float3 values from a scalar value
 
-> 以上是引擎写在函数资产上的原文，实读。
+> 引擎写在函数资产上的原文，尚未翻译。
 
 这个函数在材质函数菜单里可以直接拖出。
 
@@ -22,12 +22,12 @@ Unpack Normal/Float3 values from a scalar value
 
 ## 3. 输出引脚（实读）
 
-| 引脚 |
-|---|
-| `( z sign ) XXYY.0` |
-| `XXY.YZZ Normalized Vector` |
-| `XXY.YZZ Vector` |
-| `( z sign ) XXX.YYY Normal` |
+| 引脚 | 类型 |
+|---|---|
+| `( z sign ) XXYY.0` | Float（任意） |
+| `XXY.YZZ Normalized Vector` | Float（任意） |
+| `XXY.YZZ Vector` | Float（任意） |
+| `( z sign ) XXX.YYY Normal` | Float（任意） |
 
 ## 4. 内部构成
 
@@ -35,4 +35,4 @@ Unpack Normal/Float3 values from a scalar value
 
 ---
 
-*引脚、默认值、描述、节点数实读于 UE 5.8.4 · 引擎原文*
+*引脚、默认值、描述、节点数实读于 UE 5.8.4 · 引擎原文（英文）*

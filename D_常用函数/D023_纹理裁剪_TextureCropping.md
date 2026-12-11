@@ -2,7 +2,7 @@
 
 > 路径 `/Engine/Functions/Engine_MaterialFunctions01/Texturing/TextureCropping`
 > 目录 `Engine_MaterialFunctions01/Texturing` · 5 入 4 出 · 27 个内部节点
-> 引擎描述：Crops a texture, useful for Emissives.  Supply the top left and bottom right corners of the crop  in 0-1 range.
+> 引擎描述：裁剪贴图，做自发光图集用。给出裁剪框的左上角和右下角，范围 0–1。
 > 入选依据：入度 5
 
 ---
@@ -17,20 +17,20 @@
 
 | 引脚 | 类型 | 默认 | 内部去向 | 说明 |
 |---|---|---|---|---|
-| `TextureIn` | Texture2D | — | `TextureSample`.Tex | Texture to be positioned and cropped, make sure it's Address is set to Clamp |
-| `UVs` | Vector2 | — | `Add`.A | Default value is texture coordinate 0. |
-| `UpperLeftCorner` | Vector2 | — | `Subtract`.B、`Multiply#26`.B | New UV location for UV value (0,0). |
-| `LowerRightCorner` | Vector2 | — | `Subtract`.A | New location for uv location (1,1). |
-| `ExportFloat4` | Static_Bool | — | `StaticSwitch`.Value | False will export an RGB result and True will export a RGBA result. |
+| `TextureIn` | Texture2D | — | `TextureSample`.Tex | 要定位和裁剪的贴图。采样器地址模式必须设成 Clamp。 |
+| `UVs` | Vector2 | — | `Add`.A | 默认值是 UV0。 |
+| `UpperLeftCorner` | Vector2 | — | `Subtract`.B、`Multiply#26`.B | (0,0) 这个 UV 点的新位置。 |
+| `LowerRightCorner` | Vector2 | — | `Subtract`.A | (1,1) 这个 UV 点的新位置。 |
+| `ExportFloat4` | Static_Bool | — | `StaticSwitch`.Value | 关时输出 RGB，开时输出 RGBA。 |
 
 ## 3. 输出引脚（实读）
 
-| 引脚 | 来源 | 说明 |
-|---|---|---|
-| `Cropped` | `StaticSwitch` | 7 Instructions with parameters 2 without |
-| `CroppedMasked` | `Multiply#30` | 11 instructions with parameter 7 without |
-| `Crop UVs` | `Divide` | 7 Instructions with parameters 2 without |
-| `Crop Mask` | `Multiply#28` | 11 instructions with parameter 7 without |
+| 引脚 | 类型 | 来源 | 说明 |
+|---|---|---|---|
+| `Cropped` | Unknown | `StaticSwitch` | 带参数 7 条指令，不带 2 条。 |
+| `CroppedMasked` | Float（任意） | `Multiply#30` | 带参数 11 条指令，不带 7 条。 |
+| `Crop UVs` | Float（任意） | `Divide` | 带参数 7 条指令，不带 2 条。 |
+| `Crop Mask` | Float（任意） | `Multiply#28` | 带参数 11 条指令，不带 7 条。 |
 
 ## 4. 内部结构
 

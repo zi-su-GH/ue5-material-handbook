@@ -8,7 +8,7 @@
 
 Inverts the green channel in each set of model uvs to place 0,0 in the bottom left hand corner to match 3D Studio Max and Mayas UV layouts. Flipping the values are important if you're storing specific values in the uv channels.
 
-> 以上是引擎写在函数资产上的原文，实读。
+> 引擎写在函数资产上的原文，尚未翻译。
 
 这个函数在材质函数菜单里可以直接拖出。
 
@@ -20,12 +20,12 @@ Inverts the green channel in each set of model uvs to place 0,0 in the bottom le
 
 ## 3. 输出引脚（实读）
 
-| 引脚 | 说明 |
-|---|---|
-| `UVChannel0` | Unreal channel 0, Max channel 1 |
-| `UVChannel1` | Unreal channel 1, Max channel 2 |
-| `UVChannel2` | Unreal channel 2, Max channel 3 |
-| `UVChannel3` | Unreal channel 3, Max channel 4 |
+| 引脚 | 类型 | 说明 |
+|---|---|---|
+| `UVChannel0` | Float（任意） | Unreal channel 0, Max channel 1 |
+| `UVChannel1` | Float（任意） | Unreal channel 1, Max channel 2 |
+| `UVChannel2` | Float（任意） | Unreal channel 2, Max channel 3 |
+| `UVChannel3` | Float（任意） | Unreal channel 3, Max channel 4 |
 
 ## 4. 内部构成
 
@@ -33,4 +33,4 @@ Inverts the green channel in each set of model uvs to place 0,0 in the bottom le
 
 ---
 
-*引脚、默认值、描述、节点数实读于 UE 5.8.4 · 引擎原文*
+*引脚、默认值、描述、节点数实读于 UE 5.8.4 · 引擎原文（英文）*

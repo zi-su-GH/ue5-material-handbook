@@ -8,7 +8,7 @@
 
 Utility to convert local and clip positions to UV / Depth
 
-> 以上是引擎写在函数资产上的原文，实读。
+> 引擎写在函数资产上的原文，尚未翻译。
 
 `expose_to_library = false`，菜单里不出现，只能在别的函数内部调用。
 
@@ -24,10 +24,10 @@ Utility to convert local and clip positions to UV / Depth
 
 ## 3. 输出引脚（实读）
 
-| 引脚 |
-|---|
-| `UV` |
-| `Depth` |
+| 引脚 | 类型 |
+|---|---|
+| `UV` | Float（任意） |
+| `Depth` | Float（任意） |
 
 ## 4. 内部构成
 
@@ -35,4 +35,4 @@ Utility to convert local and clip positions to UV / Depth
 
 ---
 
-*引脚、默认值、描述、节点数实读于 UE 5.8.4 · 引擎原文*
+*引脚、默认值、描述、节点数实读于 UE 5.8.4 · 引擎原文（英文）*

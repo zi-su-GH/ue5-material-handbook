@@ -8,7 +8,7 @@
 
 Processes and organizes world position and angle information stored in the model's uvs by the painter script. The outputs starting with (tree) process the models uv information as it would be stored by the  Pivot Painter MAXScript. The outputs starting with (Leaf) process the uv information as it would be stored by the per object pivot painting section of the script.
 
-> 以上是引擎写在函数资产上的原文，实读。
+> 引擎写在函数资产上的原文，尚未翻译。
 
 这个函数在材质函数菜单里可以直接拖出。
 
@@ -23,33 +23,33 @@ Processes and organizes world position and angle information stored in the model
 
 ## 3. 输出引脚（实读）
 
-| 引脚 | 说明 |
-|---|---|
-| `Branch Piv Position` | Returns the pivot point information for each branch in world space. Leaves return the pivot point information of the branch they're attached to. |
-| `Branch Wind Rot Axis` | Returns a rotation axis for branches to be used with the "RotateAboutAxis" node. Leaves return the same information. Note: The angle is found by transforming a vector along the branch's x-axis from local to world space. Then the cross product is found between the wind direction and the transformed vector. |
-| `Branch-X Axis Vector` | Returns a normalized vector pointing down the branches x-axis. This is not typically needed for foliage animations unless it is needed for custom vector calculations. |
-| `Branch flow Grad` | Returns a gradient value in the direction of the blowing wind. |
-| `Branch flow Grad 90 deg` | Returns a gradient value across world space at a 90 degree angle to the wind. |
-| `------------------------` | Empty |
-| `Leaf Piv Position` | Return the pivot position information in world space for each leaf. Branches return a value of (0,0,0). |
-| `Leaf Rot Axis` | Returns a rotation axis for leaves to be used with the "RotateAboutAxis" node. Branches return (0,0,0). Note: The angle is found by transforming a vector along the leaf's x-axis from local to world space. Then the cross product is found between the wind direction and the transformed vector. |
-| `Leaf X-Axis Vector` | Returns a normalized vector pointing down the branches x-axis. This is not typically needed for foliage animations unless it is needed for custom vector calculations. |
-| `Leaf Mask` | Returns a white mask for leaves. All branches are black. |
-| `Leaf flow Grad` | Returns a gradient value in the direction of the blowing wind. |
-| `Leaf flow Grad 90 deg` | Returns a gradient value across world space at a 90 degree angle to the wind. |
-| `------------------------ ` | Empty |
-| `Object  Pivot Point` | — |
-| `Object Orientation` | — |
-| `Object Rotation Axis` | — |
-| `Object Scale` | — |
-| `Object Flow Grad` | Gradient aligned with the wind vector at object level in world space. |
-| `Object Flow Grad 90 deg` | Gradient aligned to the wind vector at a 90 degree angle at object level in world space. |
-| `------------------------  ` | Empty |
-| `WindStrength` | Returns wind strength. The magnitude of the wind vector found by calculating distance from the wind vector to 0. |
-| `Normalized Wind Vector` | — |
-| `WindSpeed` | Wind speed multiplied by time. |
-| `------------------------   ` | Empty |
-| `Black Mask` | Returns a black value for surfaces that are painted black by the pivot painter tool. This mask only works in the vertex shader. |
+| 引脚 | 类型 | 说明 |
+|---|---|---|
+| `Branch Piv Position` | Float（任意） | Returns the pivot point information for each branch in world space. Leaves return the pivot point information of the branch they're attached to. |
+| `Branch Wind Rot Axis` | Float（任意） | Returns a rotation axis for branches to be used with the "RotateAboutAxis" node. Leaves return the same information. Note: The angle is found by transforming a vector along the branch's x-axis from local to world space. Then the cross product is found between the wind direction and the transformed vector. |
+| `Branch-X Axis Vector` | Float（任意） | Returns a normalized vector pointing down the branches x-axis. This is not typically needed for foliage animations unless it is needed for custom vector calculations. |
+| `Branch flow Grad` | Float（任意） | Returns a gradient value in the direction of the blowing wind. |
+| `Branch flow Grad 90 deg` | Float（任意） | Returns a gradient value across world space at a 90 degree angle to the wind. |
+| `------------------------` | Scalar | Vector2 | Vector3 | Vector4 | Float（任意） | MaterialAttributes | Substrate | Empty |
+| `Leaf Piv Position` | Float（任意） | Return the pivot position information in world space for each leaf. Branches return a value of (0,0,0). |
+| `Leaf Rot Axis` | Float（任意） | Returns a rotation axis for leaves to be used with the "RotateAboutAxis" node. Branches return (0,0,0). Note: The angle is found by transforming a vector along the leaf's x-axis from local to world space. Then the cross product is found between the wind direction and the transformed vector. |
+| `Leaf X-Axis Vector` | Float（任意） | Returns a normalized vector pointing down the branches x-axis. This is not typically needed for foliage animations unless it is needed for custom vector calculations. |
+| `Leaf Mask` | Unknown | Returns a white mask for leaves. All branches are black. |
+| `Leaf flow Grad` | Float（任意） | Returns a gradient value in the direction of the blowing wind. |
+| `Leaf flow Grad 90 deg` | Float（任意） | Returns a gradient value across world space at a 90 degree angle to the wind. |
+| `------------------------ ` | Scalar | Vector2 | Vector3 | Vector4 | Float（任意） | MaterialAttributes | Substrate | Empty |
+| `Object  Pivot Point` | Float（任意） | — |
+| `Object Orientation` | Float（任意） | — |
+| `Object Rotation Axis` | Float（任意） | — |
+| `Object Scale` | Float（任意） | — |
+| `Object Flow Grad` | Float（任意） | Gradient aligned with the wind vector at object level in world space. |
+| `Object Flow Grad 90 deg` | Float（任意） | Gradient aligned to the wind vector at a 90 degree angle at object level in world space. |
+| `------------------------  ` | Scalar | Vector2 | Vector3 | Vector4 | Float（任意） | MaterialAttributes | Substrate | Empty |
+| `WindStrength` | Float（任意） | 返回风力，即风向向量到 0 的距离。 |
+| `Normalized Wind Vector` | Float（任意） | — |
+| `WindSpeed` | Float（任意） | 风速乘时间。 |
+| `------------------------   ` | Scalar | Vector2 | Vector3 | Vector4 | Float（任意） | MaterialAttributes | Substrate | Empty |
+| `Black Mask` | Unknown | Returns a black value for surfaces that are painted black by the pivot painter tool. This mask only works in the vertex shader. |
 
 ## 4. 内部构成
 
@@ -57,4 +57,4 @@ Processes and organizes world position and angle information stored in the model
 
 ---
 
-*引脚、默认值、描述、节点数实读于 UE 5.8.4 · 引擎原文*
+*引脚、默认值、描述、节点数实读于 UE 5.8.4 · 引擎原文（英文）*

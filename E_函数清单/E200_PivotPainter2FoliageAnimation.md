@@ -41,14 +41,14 @@
 
 ## 3. 输出引脚（实读）
 
-| 引脚 |
-|---|
-| `Parent Index Integer` |
-| `World Position Offset` |
-| `Parent UVs` |
-| `Rotated World Space Pixel Normal` |
-| `Final World Position` |
-| `Advanced - Rotation Angle Animation` |
+| 引脚 | 类型 |
+|---|---|
+| `Parent Index Integer` | Float（任意） |
+| `World Position Offset` | Unknown |
+| `Parent UVs` | Float（任意） |
+| `Rotated World Space Pixel Normal` | Unknown |
+| `Final World Position` | Float（任意） |
+| `Advanced - Rotation Angle Animation` | Unknown |
 
 ## 4. 内部构成
 

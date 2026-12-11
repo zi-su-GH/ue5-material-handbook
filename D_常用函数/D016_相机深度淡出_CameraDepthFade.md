@@ -2,7 +2,7 @@
 
 > 路径 `/Engine/Functions/Engine_MaterialFunctions01/Opacity/CameraDepthFade`
 > 目录 `Engine_MaterialFunctions01/Opacity` · 3 入 1 出 · 21 个内部节点
-> 引擎描述：Creates a gradient of 0 near the camera to white at Fade Length. Useful for preventing particles from camera clipping.0
+> 引擎描述：从相机附近的 0 渐变到 Fade Length 处的白，用来避免粒子被相机裁切。
 > 入选依据：入度 2
 
 ---
@@ -17,15 +17,15 @@
 
 | 引脚 | 类型 | 默认 | 内部去向 | 说明 |
 |---|---|---|---|---|
-| `Fade Length` | Scalar | — | `Divide#2`.B、`Divide#3`.B | How many units it takes to fade from 0 to 1 |
-| `Fade Offset` | Scalar | — | `Subtract#3`.B、`Subtract#4`.B | Offsets the fade |
-| `For Vertex Shader` | Static_Bool | — | `StaticSwitch`.Value | Default = False. Computes depth using CameraPos instead of PixelDepth so that it is usable with WorldPositionOffset shaders |
+| `Fade Length` | Scalar | — | `Divide#2`.B、`Divide#3`.B | 从 0 渐变到 1 需要多少单位距离。 |
+| `Fade Offset` | Scalar | — | `Subtract#3`.B、`Subtract#4`.B | 给渐变加偏移。 |
+| `For Vertex Shader` | Static_Bool | — | `StaticSwitch`.Value | 默认关。用相机位置而不是像素深度算深度，这样在用了 WorldPositionOffset 的着色器里也能用。 |
 
 ## 3. 输出引脚（实读）
 
-| 引脚 | 来源 |
-|---|---|
-| `Result` | `Clamp` |
+| 引脚 | 类型 | 来源 |
+|---|---|---|
+| `Result` | Float（任意） | `Clamp` |
 
 ## 4. 内部结构
 

@@ -2,7 +2,7 @@
 
 > 路径 `/Engine/Functions/Engine_MaterialFunctions02/PivotPainter2/ms_PivotPainter2_DecodePostion`
 > 目录 `Engine_MaterialFunctions02/PivotPainter2` · 1 入 1 出 · 3 个内部节点
-> 引擎描述：Transforms Pivot Painter 2.0's local space position information into world position info.
+> 引擎描述：把 Pivot Painter 2.0 的局部空间位置转成世界坐标。
 > 入选依据：入度 2
 
 ---
@@ -17,13 +17,13 @@ Pivot Painter 2 配套：把局部空间位置解码回世界空间。
 
 | 引脚 | 类型 | 默认 | 内部去向 | 说明 |
 |---|---|---|---|---|
-| `Position RGB` | Vector3 | — | `TransformPosition` | Insert the RGB values of a texture that contain Pivot Painter 2 “Pivot Position (16-bit)” data. |
+| `Position RGB` | Vector3 | — | `TransformPosition` | 接含 Pivot Painter 2「Pivot Position (16-bit)」数据的贴图 RGB。 |
 
 ## 3. 输出引脚（实读）
 
-| 引脚 | 来源 | 说明 |
-|---|---|---|
-| `Result` | `TransformPosition` | The output value is the world space location of each model’s pivot point position as it was captured by Pivot Painter. |
+| 引脚 | 类型 | 来源 | 说明 |
+|---|---|---|---|
+| `Result` | Float（任意） | `TransformPosition` | 输出每个模型枢轴点在 Pivot Painter 采集时的世界坐标。 |
 
 ## 4. 内部结构
 

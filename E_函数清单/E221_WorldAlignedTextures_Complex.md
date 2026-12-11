@@ -6,9 +6,9 @@
 
 ## 1. 用途
 
-Tiles a texture in worldspace
+在世界空间平铺贴图。
 
-> 以上是引擎写在函数资产上的原文，实读。
+> 引擎写在函数资产上的说明，实读；中文是译的。
 
 这个函数在材质函数菜单里可以直接拖出。
 
@@ -20,8 +20,8 @@ Tiles a texture in worldspace
 |---|---|---|---|
 | `Diffuse Texture Object` | Texture2D | — | — |
 | `Spec Texture Object` | Texture2D | — | The spec texture is unpacked as Red channel = specular, Green channel = Roughness, Blue Channel = Metallic when referencing the Material Attribute outputs. |
-| `TextureSize` | Vector3 | — | Size of texture in worldspace units |
-| `Texture Size Z projection` | Vector3 | — | Size of texture in worldspace units |
+| `TextureSize` | Vector3 | — | 贴图在世界空间里的尺寸（厘米）。 |
+| `Texture Size Z projection` | Vector3 | — | 贴图在世界空间里的尺寸（厘米）。 |
 | `Use seperate settings for Z projection` | Static_Bool | — | — |
 | `Use seperate texture for Z projection` | Static_Bool | — | — |
 | `Z Plane Diffuse Texture Object` | Texture2D | — | — |
@@ -29,35 +29,35 @@ Tiles a texture in worldspace
 | `ProjectionTransitionContrast` | Scalar | — | — |
 | `Use Texture Alpha Heightmap to Refine the Transistion` | Static_Bool | — | Defaults to false. |
 | `HeightLerpTransitionContrast` | Scalar | — | — |
-| `PickTheDiffuseHeightChannel` | Static_Bool | — | Default = False |
-| `TheDiffuseHeightChannel` | Vector4 | — | (If pick the diffuse height channel == true)  (1,0,0,0) will use the diffuse red channel as the height map. (0,1,0,0) will use the green channel etc. |
+| `PickTheDiffuseHeightChannel` | Static_Bool | — | 默认关。 |
+| `TheDiffuseHeightChannel` | Vector4 | — | (If pick the diffuse height channel == true) (1,0,0,0) will use the diffuse red channel as the height map. (0,1,0,0) will use the green channel etc. |
 | `NormalTextureObject` | Texture2D | — | — |
 | `World Space Normals` | Static_Bool | — | This switch defaults to true. If left true ensure that tangent space normals is turned off in the shaders properties panel. |
-| `Export Float 4 Diffuse` | Static_Bool | — | Default = False |
-| `Export Float 4 Spec` | Static_Bool | — | Default = False |
+| `Export Float 4 Diffuse` | Static_Bool | — | 默认关。 |
+| `Export Float 4 Spec` | Static_Bool | — | 默认关。 |
 | `WorldPosition` | Vector3 | — | — |
 | `World Space Normal` | Vector3 | — | — |
 
 ## 3. 输出引脚（实读）
 
-| 引脚 | 说明 |
-|---|---|
-| `XYZ Diffuse Texture` | — |
-| `XY Diffuse Texture` | — |
-| `Z Diffuse Texture` | — |
-| `-------------------------- ` | — |
-| `XYZ Spec` | — |
-| `XY Spec` | — |
-| `Z Spec` | — |
-| ` --------------------------` | — |
-| `Normal XYZ Texture` | — |
-| `Normal XYZ Flat Top` | — |
-| `Normal XY Texture` | — |
-| `Normal Z Texture` | — |
-| `  --------------------------` | — |
-| `XYZ Mat Attributes - See Tooltip` | The spec texture is unpacked as Red channel = specular, Green channel = Roughness, Blue Channel = Metallic. Diffuse alpha is in the opacity output if export float 4 is set to true. |
-| `XY Mat Attributes - See Tooltip` | The spec texture is unpacked as Red channel = specular, Green channel = Roughness, Blue Channel = Metallic. Diffuse alpha is in the opacity output if export float 4 is set to true. |
-| `Z Mat Attributes - See Tooltip` | The spec texture is unpacked as Red channel = specular, Green channel = Roughness, Blue Channel = Metallic. Diffuse alpha is in the opacity output if export float 4 is set to true. |
+| 引脚 | 类型 | 说明 |
+|---|---|---|
+| `XYZ Diffuse Texture` | Float（任意） | — |
+| `XY Diffuse Texture` | Float（任意） | — |
+| `Z Diffuse Texture` | Unknown | — |
+| `-------------------------- ` | Scalar | Vector2 | Vector3 | Vector4 | Float（任意） | MaterialAttributes | Substrate | — |
+| `XYZ Spec` | Float（任意） | — |
+| `XY Spec` | Float（任意） | — |
+| `Z Spec` | Unknown | — |
+| ` --------------------------` | Scalar | Vector2 | Vector3 | Vector4 | Float（任意） | MaterialAttributes | Substrate | — |
+| `Normal XYZ Texture` | Unknown | — |
+| `Normal XYZ Flat Top` | Unknown | — |
+| `Normal XY Texture` | Unknown | — |
+| `Normal Z Texture` | Unknown | — |
+| `  --------------------------` | Scalar | Vector2 | Vector3 | Vector4 | Float（任意） | MaterialAttributes | Substrate | — |
+| `XYZ Mat Attributes - See Tooltip` | MaterialAttributes | The spec texture is unpacked as Red channel = specular, Green channel = Roughness, Blue Channel = Metallic. Diffuse alpha is in the opacity output if export float 4 is set to true. |
+| `XY Mat Attributes - See Tooltip` | MaterialAttributes | The spec texture is unpacked as Red channel = specular, Green channel = Roughness, Blue Channel = Metallic. Diffuse alpha is in the opacity output if export float 4 is set to true. |
+| `Z Mat Attributes - See Tooltip` | MaterialAttributes | The spec texture is unpacked as Red channel = specular, Green channel = Roughness, Blue Channel = Metallic. Diffuse alpha is in the opacity output if export float 4 is set to true. |
 
 ## 4. 内部构成
 
@@ -65,4 +65,4 @@ Tiles a texture in worldspace
 
 ---
 
-*引脚、默认值、描述、节点数实读于 UE 5.8.4 · 引擎原文*
+*引脚、默认值、描述、节点数实读于 UE 5.8.4 · 引擎原文（中译）*

@@ -30,10 +30,10 @@
 
 ## 3. 输出引脚（实读）
 
-| 引脚 | 说明 |
-|---|---|
-| `Opacity` | — |
-| `World Position Offset - Camera Offset` | Emulates what camera offset does in the particle editor. |
+| 引脚 | 类型 | 说明 |
+|---|---|---|
+| `Opacity` | Float（任意） | — |
+| `World Position Offset - Camera Offset` | Float（任意） | Emulates what camera offset does in the particle editor. |
 
 ## 4. 内部构成
 

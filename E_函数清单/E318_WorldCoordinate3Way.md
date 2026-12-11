@@ -8,7 +8,7 @@
 
 Takes textures and projects them in world-space onto the surface.
 
-> 以上是引擎写在函数资产上的原文，实读。
+> 引擎写在函数资产上的原文，尚未翻译。
 
 这个函数在材质函数菜单里可以直接拖出。
 
@@ -34,12 +34,12 @@ Takes textures and projects them in world-space onto the surface.
 
 ## 3. 输出引脚（实读）
 
-| 引脚 | 说明 |
-|---|---|
-| `XYZ Output` | 3 way blended texturing |
-| `XY` | XY Plane texturing |
-| `XZ` | XZ Plane Texturing |
-| `YZ` | YZ Plane Texturing |
+| 引脚 | 类型 | 说明 |
+|---|---|---|
+| `XYZ Output` | Float（任意） | 3 way blended texturing |
+| `XY` | Vector3 | XY Plane texturing |
+| `XZ` | Vector3 | XZ Plane Texturing |
+| `YZ` | Vector3 | YZ Plane Texturing |
 
 ## 4. 内部构成
 
@@ -47,4 +47,4 @@ Takes textures and projects them in world-space onto the surface.
 
 ---
 
-*引脚、默认值、描述、节点数实读于 UE 5.8.4 · 引擎原文*
+*引脚、默认值、描述、节点数实读于 UE 5.8.4 · 引擎原文（英文）*

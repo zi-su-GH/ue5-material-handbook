@@ -2,7 +2,7 @@
 
 > 路径 `/Engine/Functions/Engine_MaterialFunctions01/Gradient/RadialGradient`
 > 目录 `Engine_MaterialFunctions01/Gradient` · 2 入 1 出 · 5 个内部节点
-> 引擎描述：Uses UV Channel 0 to create a radial gradient
+> 引擎描述：用 UV0 生成径向渐变。
 > 入选依据：目录 Gradient 全收
 
 ---
@@ -17,14 +17,14 @@ UV0 上从中心往外线性衰减的圆形渐变。和指数版相比衰减更�
 
 | 引脚 | 类型 | 默认 | 内部去向 | 说明 |
 |---|---|---|---|---|
-| `CenterPosition` | Vector2 | — | `SphereMask`.B | Position in UV space |
-| `Radius` | Scalar | — | `SphereMask`.Radius | Radius in fraction of UV Space |
+| `CenterPosition` | Vector2 | — | `SphereMask`.B | UV 空间里的位置。 |
+| `Radius` | Scalar | — | `SphereMask`.Radius | 半径，按 UV 空间的比例。 |
 
 ## 3. 输出引脚（实读）
 
-| 引脚 | 来源 |
-|---|---|
-| `RadialGradient` | `SphereMask` |
+| 引脚 | 类型 | 来源 |
+|---|---|---|
+| `RadialGradient` | Float（任意） | `SphereMask` |
 
 ## 4. 内部结构
 

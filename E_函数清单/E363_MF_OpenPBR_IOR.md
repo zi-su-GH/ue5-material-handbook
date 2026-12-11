@@ -8,7 +8,7 @@
 
 Modulate F0 factor according to OpenPBR spec (https://academysoftwarefoundation.github.io/OpenPBR/#mjx-eqn-effective_coat_ior)
 
-> 以上是引擎写在函数资产上的原文，实读。
+> 引擎写在函数资产上的原文，尚未翻译。
 
 `expose_to_library = false`，菜单里不出现，只能在别的函数内部调用。
 
@@ -27,10 +27,10 @@ Modulate F0 factor according to OpenPBR spec (https://academysoftwarefoundation.
 
 ## 3. 输出引脚（实读）
 
-| 引脚 |
-|---|
-| `IOR` |
-| `F0` |
+| 引脚 | 类型 |
+|---|---|
+| `IOR` | Float（任意） |
+| `F0` | Float（任意） |
 
 ## 4. 内部构成
 
@@ -38,4 +38,4 @@ Modulate F0 factor according to OpenPBR spec (https://academysoftwarefoundation.
 
 ---
 
-*引脚、默认值、描述、节点数实读于 UE 5.8.4 · 引擎原文*
+*引脚、默认值、描述、节点数实读于 UE 5.8.4 · 引擎原文（英文）*

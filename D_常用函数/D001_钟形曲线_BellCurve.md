@@ -2,7 +2,7 @@
 
 > 路径 `/Engine/Functions/Engine_MaterialFunctions01/Gradient/BellCurve`
 > 目录 `Engine_MaterialFunctions01/Gradient` · 1 入 2 出 · 16 个内部节点
-> 引擎描述：Gives a Bell Curve also known as a Normal Distribution
+> 引擎描述：输出钟形曲线，也就是正态分布。
 > 入选依据：目录 Gradient 全收
 
 ---
@@ -17,14 +17,14 @@
 
 | 引脚 | 类型 | 默认 | 内部去向 | 说明 |
 |---|---|---|---|---|
-| `x` | Scalar | — | `Multiply#6`.A、`Multiply#6`.B、`Multiply#8`.A | The input to map to the curve |
+| `x` | Scalar | — | `Multiply#6`.A、`Multiply#6`.B、`Multiply#8`.A | 要映射到曲线上的输入。 |
 
 ## 3. 输出引脚（实读）
 
-| 引脚 | 来源 | 说明 |
-|---|---|---|
-| `0-1` | `Power#2` | Takes input on x from -1 to 1 and Returns values of 0-1 |
-| `Standard` | `Divide` | Takes input on x from -pi to pi and Returns values scaled so the 2d area of the curve equals 1. |
+| 引脚 | 类型 | 来源 | 说明 |
+|---|---|---|---|
+| `0-1` | Float（任意） | `Power#2` | 输入 x 取 −1 到 1，输出 0–1。 |
+| `Standard` | Float（任意） | `Divide` | 输入 x 取 −π 到 π，输出经过缩放，使曲线下的二维面积为 1。 |
 
 ## 4. 内部结构
 

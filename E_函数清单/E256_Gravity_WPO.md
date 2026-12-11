@@ -8,7 +8,7 @@
 
 Find the velocity and updated position of an object that's falling on earth.
 
-> 以上是引擎写在函数资产上的原文，实读。
+> 引擎写在函数资产上的原文，尚未翻译。
 
 这个函数在材质函数菜单里可以直接拖出。
 
@@ -24,10 +24,10 @@ Find the velocity and updated position of an object that's falling on earth.
 
 ## 3. 输出引脚（实读）
 
-| 引脚 |
-|---|
-| `Offset From Start Position` |
-| `Instantaneous Velocity` |
+| 引脚 | 类型 |
+|---|---|
+| `Offset From Start Position` | Float（任意） |
+| `Instantaneous Velocity` | Float（任意） |
 
 ## 4. 内部构成
 
@@ -35,4 +35,4 @@ Find the velocity and updated position of an object that's falling on earth.
 
 ---
 
-*引脚、默认值、描述、节点数实读于 UE 5.8.4 · 引擎原文*
+*引脚、默认值、描述、节点数实读于 UE 5.8.4 · 引擎原文（英文）*

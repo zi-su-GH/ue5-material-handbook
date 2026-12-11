@@ -8,7 +8,7 @@
 
 Returns the point of intersection for two lines. The X value for the endpoints of both lines must match. A Y value will be calculated from the interval.
 
-> 以上是引擎写在函数资产上的原文，实读。
+> 引擎写在函数资产上的原文，尚未翻译。
 
 这个函数在材质函数菜单里可以直接拖出。
 
@@ -23,15 +23,15 @@ Returns the point of intersection for two lines. The X value for the endpoints o
 | `Line2 - A.y` | Scalar | — | The Y value of point A on the second line |
 | `Line2 - B.y` | Scalar | — | The Y value of point B on the second line |
 | `A.x` | Scalar | — | The x value of both A points to sample from. In most cases leave at 0. |
-| `B.x` | Scalar | — | The x value of both B points to sample from.  In most cases leave at 1. |
+| `B.x` | Scalar | — | The x value of both B points to sample from. In most cases leave at 1. |
 
 ## 3. 输出引脚（实读）
 
-| 引脚 |
-|---|
-| `xy` |
-| `x` |
-| `y` |
+| 引脚 | 类型 |
+|---|---|
+| `xy` | Float（任意） |
+| `x` | Float（任意） |
+| `y` | Float（任意） |
 
 ## 4. 内部构成
 
@@ -39,4 +39,4 @@ Returns the point of intersection for two lines. The X value for the endpoints o
 
 ---
 
-*引脚、默认值、描述、节点数实读于 UE 5.8.4 · 引擎原文*
+*引脚、默认值、描述、节点数实读于 UE 5.8.4 · 引擎原文（英文）*

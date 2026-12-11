@@ -8,7 +8,7 @@
 
 remaps the output of a sine wave to two colors/vectors specified by the user.
 
-> 以上是引擎写在函数资产上的原文，实读。
+> 引擎写在函数资产上的原文，尚未翻译。
 
 这个函数在材质函数菜单里可以直接拖出。
 
@@ -24,9 +24,9 @@ remaps the output of a sine wave to two colors/vectors specified by the user.
 
 ## 3. 输出引脚（实读）
 
-| 引脚 | 说明 |
-|---|---|
-| `Remapped Sine` | Returns 0-1 linear sine with a period of 1 |
+| 引脚 | 类型 | 说明 |
+|---|---|---|
+| `Remapped Sine` | Float（任意） | 输出 0–1 的线性正弦，周期为 1。 |
 
 ## 4. 内部构成
 
@@ -34,4 +34,4 @@ remaps the output of a sine wave to two colors/vectors specified by the user.
 
 ---
 
-*引脚、默认值、描述、节点数实读于 UE 5.8.4 · 引擎原文*
+*引脚、默认值、描述、节点数实读于 UE 5.8.4 · 引擎原文（英文）*

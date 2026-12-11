@@ -22,14 +22,14 @@
 
 ## 3. 输出引脚（实读）
 
-| 引脚 |
-|---|
-| `Range` |
-| `UV` |
-| `Corrected Y` |
-| `Gradient Height` |
-| `x` |
-| `y` |
+| 引脚 | 类型 |
+|---|---|
+| `Range` | Vector4 |
+| `UV` | Float（任意） |
+| `Corrected Y` | Float（任意） |
+| `Gradient Height` | Float（任意） |
+| `x` | Float（任意） |
+| `y` | Float（任意） |
 
 ## 4. 内部构成
 

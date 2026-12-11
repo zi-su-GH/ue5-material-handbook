@@ -22,13 +22,13 @@
 
 ## 3. 输出引脚（实读）
 
-| 引脚 |
-|---|
-| `Position and Parent Index` |
-| `X axis vector and X extent` |
-| `Parent Index` |
-| `Parent UVs` |
-| `Is Child?` |
+| 引脚 | 类型 |
+|---|---|
+| `Position and Parent Index` | Float（任意） |
+| `X axis vector and X extent` | Float（任意） |
+| `Parent Index` | Float（任意） |
+| `Parent UVs` | Float（任意） |
+| `Is Child?` | Float（任意） |
 
 ## 4. 内部构成
 

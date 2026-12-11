@@ -2,7 +2,7 @@
 
 > 路径 `/Engine/Functions/Engine_MaterialFunctions02/Math/InverseTransformMatrix`
 > 目录 `Engine_MaterialFunctions02/Math` · 4 入 1 出 · 10 个内部节点
-> 引擎描述：Transform a vector into a new basis
+> 引擎描述：把向量转换到一个新基（坐标系）下。
 > 入选依据：入度 4
 
 ---
@@ -24,9 +24,9 @@
 
 ## 3. 输出引脚（实读）
 
-| 引脚 | 来源 |
-|---|---|
-| `Transformed Vector 3` | `AppendVector#8` |
+| 引脚 | 类型 | 来源 |
+|---|---|---|
+| `Transformed Vector 3` | Float（任意） | `AppendVector#8` |
 
 ## 4. 内部结构
 

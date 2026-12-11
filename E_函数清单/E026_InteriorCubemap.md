@@ -8,7 +8,7 @@
 
 Interior Cubemap conforms a cubemap to be in the form of a box shape inset from the surface UVs. It is useful for giving parallax to rooms visible through windows on city buildings.
 
-> 以上是引擎写在函数资产上的原文，实读。
+> 引擎写在函数资产上的原文，尚未翻译。
 
 这个函数在材质函数菜单里可以直接拖出。
 
@@ -24,9 +24,9 @@ Interior Cubemap conforms a cubemap to be in the form of a box shape inset from 
 
 ## 3. 输出引脚（实读）
 
-| 引脚 |
-|---|
-| `UVW` |
+| 引脚 | 类型 |
+|---|---|
+| `UVW` | Unknown |
 
 ## 4. 内部构成
 
@@ -34,4 +34,4 @@ Interior Cubemap conforms a cubemap to be in the form of a box shape inset from 
 
 ---
 
-*引脚、默认值、描述、节点数实读于 UE 5.8.4 · 引擎原文*
+*引脚、默认值、描述、节点数实读于 UE 5.8.4 · 引擎原文（英文）*

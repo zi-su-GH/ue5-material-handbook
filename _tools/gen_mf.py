@@ -117,12 +117,49 @@ def escape(s):
     return (s or "").replace("|", "\\|").replace("\n", " ").strip()
 
 
+try:
+    sys.path.insert(0, DATA)
+    from mf_zh import ZH
+except Exception as _e:
+    print("  [WARN] 中文对照表加载失败:", _e)
+    ZH = {}
+
+
+def zh(text):
+    """引擎说明转中文。查不到回退英文，不静默丢。"""
+    t = " ".join((text or "").split())
+    if not t:
+        return ""
+    return ZH.get(t, t)
+
+
 def const_name(v):
     """把常见常量换成符号，读起来省事。"""
     for val, sym in ((2.718281828, "e"), (3.14159265, "π"), (6.2831853, "2π")):
         if abs(abs(v) - val) < 1e-3:
             return ("-" if v < 0 else "") + sym
     return f"{v:g}"
+
+
+
+VALUE_TYPES = {
+    1: "Scalar", 2: "Vector2", 4: "Vector3", 8: "Vector4", 15: "Float（任意）",
+    16: "Texture2D", 32: "TextureCube", 64: "Texture2DArray", 128: "TextureCubeArray",
+    256: "VolumeTexture", 512: "StaticBool", 1024: "Unknown", 2048: "MaterialAttributes",
+    4096: "TextureExternal", 8192: "TextureVirtual", 16384: "SparseVolumeTexture",
+    131072: "Substrate", 262144: "LWCScalar", 524288: "LWCVector2",
+    1048576: "LWCVector3", 2097152: "LWCVector4",
+}
+
+
+def type_name(code):
+    """EMaterialValueType 是位标志，15 是 Float1|2|3|4 = 任意浮点。"""
+    if code in VALUE_TYPES:
+        return VALUE_TYPES[code]
+    if code <= 0:
+        return "—"
+    names = [n for bit, n in VALUE_TYPES.items() if code & bit]
+    return " | ".join(names) if names else f"0x{code:x}"
 
 
 def label_of(n, dup=None):
@@ -211,23 +248,24 @@ def inputs_table(ins, usage=None):
             use_s = "未接线"
         row = f"| `{r['n']}` | {t} | {d} | {use_s} |"
         if has_desc:
-            row += f" {escape(r['x']) or '—'} |"
+            row += f" {escape(zh(r['x'])) or '—'} |"
         out.append(row)
     return note + "\n".join(out)
 
 
-def outputs_table(outs, src=None):
+def outputs_table(outs, src=None, types=None):
     if not outs:
         return "无输出引脚。"
     src = src or {}
+    types = types or {}
     has_desc = any((r["x"] or "").strip() for r in outs)
-    head = "| 引脚 | 来源 |" + (" 说明 |" if has_desc else "")
-    sep = "|---|---|" + ("---|" if has_desc else "")
+    head = "| 引脚 | 类型 | 来源 |" + (" 说明 |" if has_desc else "")
+    sep = "|---|---|---|" + ("---|" if has_desc else "")
     out = [head, sep]
     for r in outs:
-        row = f"| `{r['n']}` | {src.get(r['n'], '—')} |"
+        row = f"| `{r['n']}` | {type_name(types.get(r['n'], 0))} | {src.get(r['n'], '—')} |"
         if has_desc:
-            row += f" {escape(r['x']) or '—'} |"
+            row += f" {escape(zh(r['x'])) or '—'} |"
         out.append(row)
     return "\n".join(out)
 
@@ -310,22 +348,23 @@ def e_inputs_table(ins):
         d = "—" if no_default else fmt_default(x["d"])
         row = f"| `{x['n']}` | {t} | {d} |"
         if has_desc:
-            row += f" {escape(x['x']) or '—'} |"
+            row += f" {escape(zh(x['x'])) or '—'} |"
         out.append(row)
     return "\n".join(out)
 
 
-def e_outputs_table(outs):
+def e_outputs_table(outs, types=None):
     if not outs:
         return "无输出引脚。"
+    types = types or {}
     has_desc = any((x["x"] or "").strip() for x in outs)
-    head = "| 引脚 |" + (" 说明 |" if has_desc else "")
-    sep = "|---|" + ("---|" if has_desc else "")
+    head = "| 引脚 | 类型 |" + (" 说明 |" if has_desc else "")
+    sep = "|---|---|" + ("---|" if has_desc else "")
     out = [head, sep]
     for x in outs:
-        row = f"| `{x['n']}` |"
+        row = f"| `{x['n']}` | {type_name(types.get(x['n'], 0))} |"
         if has_desc:
-            row += f" {escape(x['x']) or '—'} |"
+            row += f" {escape(zh(x['x'])) or '—'} |"
         out.append(row)
     return "\n".join(out)
 
@@ -337,7 +376,10 @@ def e_purpose(r, indeg):
     outs = [x["n"] for x in r["outputs"]]
     calls = sorted(set(r["calls"]))
     if desc:
-        return escape(desc) + "\n\n> 以上是引擎写在函数资产上的原文，实读。", "引擎原文"
+        t = " ".join(desc.split())
+        if t in ZH:
+            return escape(ZH[t]) + "\n\n> 引擎写在函数资产上的说明，实读；中文是译的。", "引擎原文（中译）"
+        return escape(desc) + "\n\n> 引擎写在函数资产上的原文，尚未翻译。", "引擎原文（英文）"
 
     def listing(names, limit=6):
         if not names:
@@ -383,6 +425,8 @@ def main():
     sel = load("mf_d_select.json")
     gpath = os.path.join(DATA, "mf_graph.json")
     graph = json.load(open(gpath, encoding="utf-8")) if os.path.exists(gpath) else {}
+    tp = os.path.join(DATA, "mf_outtypes.json")
+    outtypes = json.load(open(tp, encoding="utf-8")) if os.path.exists(tp) else {}
     global rows_all
     rows_all = list(rows.values())
 
@@ -438,9 +482,9 @@ def main():
             body = D_BODY.format(
                 no=no, cn=cn, en=n, pkg=r["pkg"], dir=dir_of(r["pkg"]),
                 nin=len(ins), nout=len(r["outputs"]), nodes=r["nodes"],
-                desc=escape(r["desc"]) or "（引擎未填）", why=why,
+                desc=escape(zh(r["desc"])) or "（引擎未填）", why=why,
                 purpose=purpose, inputs=inputs_table(r["inputs"], usage),
-                outputs=outputs_table(r["outputs"], out_src),
+                outputs=outputs_table(r["outputs"], out_src, outtypes.get(n)),
                 structure=structure_section(nodes, r["calls"], notes))
             open(path, "w", encoding="utf-8", newline="").write(body)
             written_d += 1
@@ -467,7 +511,7 @@ def main():
                              expose=str(bool(r["expose"])).lower(),
                              purpose=purpose, entry=entry, note=note,
                              inputs=e_inputs_table(r["inputs"]),
-                             outputs=e_outputs_table(r["outputs"]),
+                             outputs=e_outputs_table(r["outputs"], outtypes.get(n)),
                              structure=structure, src=src)
         open(path, "w", encoding="utf-8", newline="").write(body)
         written_e += 1

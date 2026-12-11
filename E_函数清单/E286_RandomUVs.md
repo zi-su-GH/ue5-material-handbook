@@ -8,7 +8,7 @@
 
 Uses a DynamicParameter with U_Offset and V_Offset as parameter names to move UV coordinates around.  Set up as a uniform distribution, at spawn time only, with a 0-1 distribution per-channel.
 
-> 以上是引擎写在函数资产上的原文，实读。
+> 引擎写在函数资产上的原文，尚未翻译。
 
 `expose_to_library = false`，菜单里不出现，只能在别的函数内部调用。
 
@@ -22,9 +22,9 @@ Uses a DynamicParameter with U_Offset and V_Offset as parameter names to move UV
 
 ## 3. 输出引脚（实读）
 
-| 引脚 | 说明 |
-|---|---|
-| `UV out` | 2-vector UV coordinates offset by DynamicParameter |
+| 引脚 | 类型 | 说明 |
+|---|---|---|
+| `UV out` | Float（任意） | 2-vector UV coordinates offset by DynamicParameter |
 
 ## 4. 内部构成
 
@@ -32,4 +32,4 @@ Uses a DynamicParameter with U_Offset and V_Offset as parameter names to move UV
 
 ---
 
-*引脚、默认值、描述、节点数实读于 UE 5.8.4 · 引擎原文*
+*引脚、默认值、描述、节点数实读于 UE 5.8.4 · 引擎原文（英文）*

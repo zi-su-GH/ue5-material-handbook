@@ -2,7 +2,7 @@
 
 > 路径 `/Engine/Functions/Engine_MaterialFunctions01/Gradient/BoxMask-3D`
 > 目录 `Engine_MaterialFunctions01/Gradient` · 4 入 1 出 · 15 个内部节点
-> 引擎描述：Draws a box in 3D Space. Controls for size and falloff.
+> 引擎描述：在三维空间画方框，尺寸和羽化可调。
 > 入选依据：目录 Gradient 全收
 
 ---
@@ -17,16 +17,16 @@
 
 | 引脚 | 类型 | 默认 | 内部去向 | 说明 |
 |---|---|---|---|---|
-| `A` | Vector3 | — | `Subtract#4`.A | The Position Coordinates to measure the box. Default is World Position and can be left default in most cases. |
-| `B` | Vector3 | — | `Subtract#4`.B | The Center Point location of the box |
-| `Bounds` | Vector3 | — | `Multiply`.A | The bounds of the cube in X Y Z. |
-| `Edge Falloff` | Scalar | — | `Divide`.B | Falloff of the edge gradient in units. |
+| `A` | Vector3 | — | `Subtract#4`.A | 量方框用的位置坐标。默认世界坐标，多数情况不用改。 |
+| `B` | Vector3 | — | `Subtract#4`.B | 方框的中心点位置。 |
+| `Bounds` | Vector3 | — | `Multiply`.A | 立方体在 XYZ 三个方向的边界。 |
+| `Edge Falloff` | Scalar | — | `Divide`.B | 边缘渐变的羽化宽度，单位是距离。 |
 
 ## 3. 输出引脚（实读）
 
-| 引脚 | 来源 |
-|---|---|
-| `Result` | `OneMinus` |
+| 引脚 | 类型 | 来源 |
+|---|---|---|
+| `Result` | Float（任意） | `OneMinus` |
 
 ## 4. 内部结构
 

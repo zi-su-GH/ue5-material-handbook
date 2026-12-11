@@ -2,7 +2,7 @@
 
 > 路径 `/Engine/Functions/Engine_MaterialFunctions03/Blends/Blend_LinearLight`
 > 目录 `Engine_MaterialFunctions03/Blends` · 2 入 1 出 · 30 个内部节点
-> 引擎描述：Linear version of Overlay blend mode, harsh results.
+> 引擎描述：叠加模式的线性版，结果偏硬。
 > 入选依据：目录 Blends 全收
 
 ---
@@ -17,14 +17,14 @@ Overlay 的线性版本，结果偏硬。
 
 | 引脚 | 类型 | 默认 | 内部去向 | 说明 |
 |---|---|---|---|---|
-| `Blend` | Vector3 | — | `Add#2`.A、`Add#0`.B、`ComponentMask#7` 等 5 处 | Blend texture input |
-| `Base` | Vector3 | — | `Add#4`.A、`Add#1`.A | Base texture input |
+| `Blend` | Vector3 | — | `Add#2`.A、`Add#0`.B、`ComponentMask#7` 等 5 处 | 混合贴图输入。 |
+| `Base` | Vector3 | — | `Add#4`.A、`Add#1`.A | 底色贴图输入。 |
 
 ## 3. 输出引脚（实读）
 
-| 引脚 | 来源 | 说明 |
-|---|---|---|
-| `Result` | `AppendVector#2` | Linear version of Overlay blend mode, harsh results. |
+| 引脚 | 类型 | 来源 | 说明 |
+|---|---|---|---|
+| `Result` | Float（任意） | `AppendVector#2` | 叠加模式的线性版，结果偏硬。 |
 
 ## 4. 内部结构
 

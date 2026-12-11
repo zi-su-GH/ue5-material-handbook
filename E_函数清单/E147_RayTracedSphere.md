@@ -23,15 +23,15 @@
 
 ## 3. 输出引脚（实读）
 
-| 引脚 |
-|---|
-| `Ray Intersection Position ` |
-| `Intersection Surface Normal` |
-| `Ray Hit Bool` |
-| `Intersection End World Position` |
-| `Intersection End Depth ` |
-| `0-1 Sphere density` |
-| `Projected Capture Vector ` |
+| 引脚 | 类型 |
+|---|---|
+| `Ray Intersection Position ` | Float（任意） |
+| `Intersection Surface Normal` | Float（任意） |
+| `Ray Hit Bool` | Unknown |
+| `Intersection End World Position` | Float（任意） |
+| `Intersection End Depth ` | Float（任意） |
+| `0-1 Sphere density` | Float（任意） |
+| `Projected Capture Vector ` | Float（任意） |
 
 ## 4. 内部构成
 

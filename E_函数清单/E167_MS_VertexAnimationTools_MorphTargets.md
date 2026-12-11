@@ -8,7 +8,7 @@
 
 This material function will apply the VertexAnimationTools morph target to an appropriate static mesh.
 
-> 以上是引擎写在函数资产上的原文，实读。
+> 引擎写在函数资产上的原文，尚未翻译。
 
 这个函数在材质函数菜单里可以直接拖出。
 
@@ -27,14 +27,14 @@ This material function will apply the VertexAnimationTools morph target to an ap
 
 ## 3. 输出引脚（实读）
 
-| 引脚 | 说明 |
-|---|---|
-| `Pixel Shader World Vertex Normal (See tooltip)` | Note: Due to certain limitations, this output pin should be used instead of tangent space normals. Transforming the normals to tangent space should be avoided. Plug this output pin directly into the materials normal input and UNCHECK Tangent Space  Normals in the materials properties.   This value only puts out the meshes deformed vertex normal if the custom uv inputs are attached.  Also, one mustn't use vertex normal in their base shader when applying this technique. The vertex normals do not get updated and therefore that node will produce incorrect results. |
-| `Pixel Shader Tangent Vertex Normal (See tooltip)` | Note: Tangent Space normals may create surface artifacts. Ideally, one should use the world space  normal output above and plug it directly into the normals material input. Tangent Space Normals should be unchecked in the shader when using world space normals.   This value only puts out the meshes deformed vertex normal if the custom uv inputs are attached.   Also, one mustn't use vertex normal in their base shader when applying this technique. The vertex normals do not get updated and therefore that node will produce incorrect results. |
-| `World Position Offset` | Outputs morph target offsets |
-| `Custom UV 2 (Needed)` | Connecting this Output pin to Custom UV 2 will enable the normal output pin to work correctly.  This will allow you to sample the noraml texture in the vertex shader and then pass it to the normal input in the pixel shader. |
-| `Custom UV 3 (Needed)` | — |
-| `Vert shader Normal (Advanced)` | This feature won't be needed for most uses. If you do however need the deformed normal in the vertex shader, then you should use this value instead of the other normal output. This cannot be used in the pixel shader. |
+| 引脚 | 类型 | 说明 |
+|---|---|---|
+| `Pixel Shader World Vertex Normal (See tooltip)` | Float（任意） | Note: Due to certain limitations, this output pin should be used instead of tangent space normals. Transforming the normals to tangent space should be avoided. Plug this output pin directly into the materials normal input and UNCHECK Tangent Space Normals in the materials properties. This value only puts out the meshes deformed vertex normal if the custom uv inputs are attached. Also, one mustn't use vertex normal in their base shader when applying this technique. The vertex normals do not get updated and therefore that node will produce incorrect results. |
+| `Pixel Shader Tangent Vertex Normal (See tooltip)` | Float（任意） | Note: Tangent Space normals may create surface artifacts. Ideally, one should use the world space normal output above and plug it directly into the normals material input. Tangent Space Normals should be unchecked in the shader when using world space normals. This value only puts out the meshes deformed vertex normal if the custom uv inputs are attached. Also, one mustn't use vertex normal in their base shader when applying this technique. The vertex normals do not get updated and therefore that node will produce incorrect results. |
+| `World Position Offset` | Float（任意） | Outputs morph target offsets |
+| `Custom UV 2 (Needed)` | Float（任意） | Connecting this Output pin to Custom UV 2 will enable the normal output pin to work correctly. This will allow you to sample the noraml texture in the vertex shader and then pass it to the normal input in the pixel shader. |
+| `Custom UV 3 (Needed)` | Float（任意） | — |
+| `Vert shader Normal (Advanced)` | Float（任意） | This feature won't be needed for most uses. If you do however need the deformed normal in the vertex shader, then you should use this value instead of the other normal output. This cannot be used in the pixel shader. |
 
 ## 4. 内部构成
 
@@ -42,4 +42,4 @@ This material function will apply the VertexAnimationTools morph target to an ap
 
 ---
 
-*引脚、默认值、描述、节点数实读于 UE 5.8.4 · 引擎原文*
+*引脚、默认值、描述、节点数实读于 UE 5.8.4 · 引擎原文（英文）*

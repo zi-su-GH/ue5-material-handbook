@@ -2,7 +2,7 @@
 
 > 路径 `/Engine/Functions/Engine_MaterialFunctions02/Math/AddComponents`
 > 目录 `Engine_MaterialFunctions02/Math` · 3 入 3 出 · 21 个内部节点
-> 引擎描述：Input a float 2, 3 or 4 and retrieve the sum of the component values.
+> 引擎描述：输入 float2/3/4，返回各分量之和。
 > 入选依据：入度 7
 
 ---
@@ -23,11 +23,11 @@
 
 ## 3. 输出引脚（实读）
 
-| 引脚 | 来源 |
-|---|---|
-| `f2` | `Add#0` |
-| `f3` | `Add#4` |
-| `f4` | `Add#10` |
+| 引脚 | 类型 | 来源 |
+|---|---|---|
+| `f2` | Float（任意） | `Add#0` |
+| `f3` | Float（任意） | `Add#4` |
+| `f4` | Float（任意） | `Add#10` |
 
 ## 4. 内部结构
 

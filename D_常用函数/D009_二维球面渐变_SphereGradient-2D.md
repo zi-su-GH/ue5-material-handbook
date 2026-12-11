@@ -2,7 +2,7 @@
 
 > 路径 `/Engine/Functions/Engine_MaterialFunctions01/Gradient/SphereGradient-2D`
 > 目录 `Engine_MaterialFunctions01/Gradient` · 3 入 3 出 · 21 个内部节点
-> 引擎描述：Generates a gradient representing the depth of a shere centered on the desired point.
+> 引擎描述：生成一个渐变，表示以指定点为中心的球体深度。
 > 入选依据：目录 Gradient 全收
 
 ---
@@ -17,17 +17,17 @@ UV 空间里模拟球面深度：中心最亮、边缘按球面法线衰减。�
 
 | 引脚 | 类型 | 默认 | 内部去向 | 说明 |
 |---|---|---|---|---|
-| `UVs` | Vector2 | — | `Distance`.A | Position in UV space |
-| `CenterPosition` | Vector2 | — | `Distance`.B | Position in UV space |
-| `Radius` | Scalar | — | `Multiply#32`.A、`Multiply#32`.B、`Clamp#11`.Max 等 7 处 | Radius in fraction of UV Space |
+| `UVs` | Vector2 | — | `Distance`.A | UV 空间里的位置。 |
+| `CenterPosition` | Vector2 | — | `Distance`.B | UV 空间里的位置。 |
+| `Radius` | Scalar | — | `Multiply#32`.A、`Multiply#32`.B、`Clamp#11`.Max 等 7 处 | 半径，按 UV 空间的比例。 |
 
 ## 3. 输出引脚（实读）
 
-| 引脚 | 来源 |
-|---|---|
-| `Result 0-1` | `Clamp#12` |
-| `Result Diameter` | `Multiply#1` |
-| `Result Radius` | `Multiply#74` |
+| 引脚 | 类型 | 来源 |
+|---|---|---|
+| `Result 0-1` | Float（任意） | `Clamp#12` |
+| `Result Diameter` | Float（任意） | `Multiply#1` |
+| `Result Radius` | Float（任意） | `Multiply#74` |
 
 ## 4. 内部结构
 

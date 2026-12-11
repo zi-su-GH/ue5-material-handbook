@@ -24,12 +24,12 @@
 
 ## 3. 输出引脚（实读）
 
-| 引脚 | 说明 |
-|---|---|
-| `UVs` | — |
-| `Texture Sample` | — |
-| `Tangent Space Camera Vector` | — |
-| `Normal Flip` | This contains the flipping factor for normal maps. XY is the flip, Z is the swizzle mask. Only used for Parallax Occlusion Mapping |
+| 引脚 | 类型 | 说明 |
+|---|---|---|
+| `UVs` | Float（任意） | — |
+| `Texture Sample` | Unknown | — |
+| `Tangent Space Camera Vector` | Float（任意） | — |
+| `Normal Flip` | Float（任意） | This contains the flipping factor for normal maps. XY is the flip, Z is the swizzle mask. Only used for Parallax Occlusion Mapping |
 
 ## 4. 内部构成
 

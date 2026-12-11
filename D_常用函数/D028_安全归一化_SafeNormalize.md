@@ -2,7 +2,7 @@
 
 > 路径 `/Engine/Functions/Engine_MaterialFunctions02/SafeNormalize`
 > 目录 `Engine_MaterialFunctions02` · 2 入 2 出 · 14 个内部节点
-> 引擎描述：If the input vectors length == 0 then return 0 else return the normalized vector by default. This avoids returning NAN or NULL. Optionally, one can pass in a default vector that should be used when the vector
+> 引擎描述：输入向量长度为 0 时返回 0，否则返回归一化向量，避免出现 NaN 或空值。也可以指定一个兜底向量。
 > 入选依据：入度 10
 
 ---
@@ -18,14 +18,14 @@
 | 引脚 | 类型 | 默认 | 内部去向 | 说明 |
 |---|---|---|---|---|
 | `Vector` | Vector3 | — | `DotProduct`.A、`DotProduct`.B、`Normalize`.VectorInput | — |
-| `Default` | Vector3 | — | `AppendVector#1`.A | Vector to be used when the normalized vector reaches 0 in length. |
+| `Default` | Vector3 | — | `AppendVector#1`.A | 归一化后长度为 0 时用的兜底向量。 |
 
 ## 3. 输出引脚（实读）
 
-| 引脚 | 来源 | 说明 |
-|---|---|---|
-| `Result` | `ComponentMask#0` | — |
-| `Length==0` | `ComponentMask#1` | Returns 1 if the vector's length was 0. Otherwise, this output returns 0. |
+| 引脚 | 类型 | 来源 | 说明 |
+|---|---|---|---|
+| `Result` | Float（任意） | `ComponentMask#0` | — |
+| `Length==0` | Float（任意） | `ComponentMask#1` | 向量长度为 0 时输出 1，否则输出 0。 |
 
 ## 4. 内部结构
 

@@ -2,7 +2,7 @@
 
 > 路径 `/Engine/Functions/Engine_MaterialFunctions02/FixRotateAboutAxisNormals`
 > 目录 `Engine_MaterialFunctions02` · 5 入 4 出 · 19 个内部节点
-> 引擎描述：Use this material function in conjunction with a rotate about axis based vertex shader to update the vertex normals so they rotate with and match the vertex shaders motion.
+> 引擎描述：配合绕轴旋转的顶点着色器使用，让顶点法线跟着一起转。
 > 入选依据：入度 2
 
 ---
@@ -17,20 +17,20 @@
 
 | 引脚 | 类型 | 默认 | 内部去向 | 说明 |
 |---|---|---|---|---|
-| `Rotation Axis` | Vector3 | — | `RotateAboutAxis`.NormalizedRotationAxis | Use the same rotation axis used to rotate your models vertices. |
-| `Rotation Angle` | Vector3 | — | `RotateAboutAxis`.RotationAngle | Use the same rotation angle used to rotate your models vertices. |
-| `World Space Vertex Normals` | Vector3 | — | `RotateAboutAxis`.Position、`Reroute` | Filled by VertexNormalWS by default |
-| `Movement Mask` | Scalar | — | `Multiply`.A | This value modulates the amount of normal deformation. Which means it can be used as a mask. |
-| `Normals Pivot` | Vector3 | — | `RotateAboutAxis`.PivotPoint | When transforming normalized vectors, the pivot for this function should be at the coordinate origin. In most cases this would be 0,0,0 |
+| `Rotation Axis` | Vector3 | — | `RotateAboutAxis`.NormalizedRotationAxis | 用和旋转模型顶点时相同的旋转轴。 |
+| `Rotation Angle` | Vector3 | — | `RotateAboutAxis`.RotationAngle | 用和旋转模型顶点时相同的旋转角。 |
+| `World Space Vertex Normals` | Vector3 | — | `RotateAboutAxis`.Position、`Reroute` | 默认由 VertexNormalWS 填充。 |
+| `Movement Mask` | Scalar | — | `Multiply`.A | 控制法线形变量，可以当遮罩用。 |
+| `Normals Pivot` | Vector3 | — | `RotateAboutAxis`.PivotPoint | 变换归一化向量时，枢轴要放在原点，多数情况就是 (0,0,0)。 |
 
 ## 3. 输出引脚（实读）
 
-| 引脚 | 来源 | 说明 |
-|---|---|---|
-| `New Tangent Space Vertex Normal` | `Transform` | It's recommended that this be calculated in the custom uvs input. The resulting output data should then be used as the "BaseNormal" in the BlendAngleCorrectedNormals material function. Your Normal map should be used as the "AdditionalNormal" input. The result should go into the material normal input. |
-| `New Tangent Space Vertex Normal RG` | `ComponentMask#2` | It's recommended that this be calculated in the custom uvs input. The resulting output data should then be used as the |
-| `New Tangent Space Vertex Normal B` | `ComponentMask#3` | It's recommended that this be calculated in the custom uvs input. The resulting output data should then be used as the |
-| `New World Space Vertex Normal` | `Normalize` | It's recommended that this be calculated in the custom uvs input. The resulting output data should then be used as the |
+| 引脚 | 类型 | 来源 | 说明 |
+|---|---|---|---|
+| `New Tangent Space Vertex Normal` | Float（任意） | `Transform` | 建议在 custom uvs 输入里算好。输出接到 BlendAngleCorrectedNormals 的 BaseNormal，你的法线图接 AdditionalNormal，结果进材质的法线输入。 |
+| `New Tangent Space Vertex Normal RG` | Float（任意） | `ComponentMask#2` | 建议在 custom uvs 输入里算好，输出结果接到后续节点对应的输入。 |
+| `New Tangent Space Vertex Normal B` | Float（任意） | `ComponentMask#3` | 建议在 custom uvs 输入里算好，输出结果接到后续节点对应的输入。 |
+| `New World Space Vertex Normal` | Float（任意） | `Normalize` | 建议在 custom uvs 输入里算好，输出结果接到后续节点对应的输入。 |
 
 ## 4. 内部结构
 

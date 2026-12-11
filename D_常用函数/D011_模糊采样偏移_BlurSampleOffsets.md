@@ -2,7 +2,7 @@
 
 > 路径 `/Engine/Functions/Engine_MaterialFunctions01/ImageAdjustment/BlurSampleOffsets`
 > 目录 `Engine_MaterialFunctions01/ImageAdjustment` · 1 入 8 出 · 25 个内部节点
-> 引擎描述：Multiplies an input offset by a number of 2d vectors.
+> 引擎描述：把输入的偏移乘以若干个二维向量。
 > 入选依据：入度 5
 
 ---
@@ -21,16 +21,16 @@
 
 ## 3. 输出引脚（实读）
 
-| 引脚 | 来源 |
-|---|---|
-| `0,1` | `Multiply#112` |
-| `1,0` | `Multiply#110` |
-| `0,-1` | `Multiply#113` |
-| `-1,0` | `Multiply#111` |
-| `-.5,.5` | `Multiply#116` |
-| `.5,.5` | `Multiply#114` |
-| `.5,-.5` | `Multiply#117` |
-| `-.5,-.5` | `Multiply#115` |
+| 引脚 | 类型 | 来源 |
+|---|---|---|
+| `0,1` | Float（任意） | `Multiply#112` |
+| `1,0` | Float（任意） | `Multiply#110` |
+| `0,-1` | Float（任意） | `Multiply#113` |
+| `-1,0` | Float（任意） | `Multiply#111` |
+| `-.5,.5` | Float（任意） | `Multiply#116` |
+| `.5,.5` | Float（任意） | `Multiply#114` |
+| `.5,-.5` | Float（任意） | `Multiply#117` |
+| `-.5,-.5` | Float（任意） | `Multiply#115` |
 
 ## 4. 内部结构
 

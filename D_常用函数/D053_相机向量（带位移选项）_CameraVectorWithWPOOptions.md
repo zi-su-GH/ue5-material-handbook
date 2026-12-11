@@ -2,7 +2,7 @@
 
 > 路径 `/Engine/Functions/Engine_MaterialFunctions02/Utility/CameraVectorWithWPOOptions`
 > 目录 `Engine_MaterialFunctions02/Utility` · 1 入 1 出 · 10 个内部节点
-> 引擎描述：Retrieves the camera vector with or without vertex shader offsets.
+> 引擎描述：取相机向量，可选是否含顶点着色器偏移。
 > 入选依据：入度 2
 
 ---
@@ -17,13 +17,13 @@
 
 | 引脚 | 类型 | 默认 | 内部去向 | 说明 |
 |---|---|---|---|---|
-| `Use World Position Offsets` | Static_Bool | — | `StaticSwitch`.Value | Defaults to true |
+| `Use World Position Offsets` | Static_Bool | — | `StaticSwitch`.Value | 默认开。 |
 
 ## 3. 输出引脚（实读）
 
-| 引脚 | 来源 |
-|---|---|
-| `Result` | `Normalize` |
+| 引脚 | 类型 | 来源 |
+|---|---|---|
+| `Result` | Float（任意） | `Normalize` |
 
 ## 4. 内部结构
 

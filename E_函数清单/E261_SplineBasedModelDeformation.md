@@ -8,7 +8,7 @@
 
 Deform a model around a spline that is created with the four control point inputs. P0 through P3. P0 and P3 are tangent handles.
 
-> 以上是引擎写在函数资产上的原文，实读。
+> 引擎写在函数资产上的原文，尚未翻译。
 
 这个函数在材质函数菜单里可以直接拖出。
 
@@ -31,17 +31,17 @@ Deform a model around a spline that is created with the four control point input
 
 ## 3. 输出引脚（实读）
 
-| 引脚 | 说明 |
-|---|---|
-| `World Position Offset` | — |
-| `Local Position Offset` | — |
-| `BiNormal (X)` | local x axis |
-| `Normal (Y)` | local Y axis |
-| `Tangent (Z)` | local z |
-| `World T Position` | — |
-| `Pixel normal (WS Cylindrical)` | In world and does not include transform the original normals |
-| `Pixel normal (WS Texture)` | In world and does not include transform the original normals |
-| `Debug Gradient` | This returns the spline length values being used to drive the spline deformation (t). The values should stat at 0 (at the pivot location) and gradually become 1 near the furthest extent of the object from the pivot point in the direction of the deformation vector. |
+| 引脚 | 类型 | 说明 |
+|---|---|---|
+| `World Position Offset` | Float（任意） | — |
+| `Local Position Offset` | Float（任意） | — |
+| `BiNormal (X)` | Float（任意） | local x axis |
+| `Normal (Y)` | Float（任意） | local Y axis |
+| `Tangent (Z)` | Float（任意） | local z |
+| `World T Position` | Float（任意） | — |
+| `Pixel normal (WS Cylindrical)` | Float（任意） | In world and does not include transform the original normals |
+| `Pixel normal (WS Texture)` | Float（任意） | In world and does not include transform the original normals |
+| `Debug Gradient` | Float（任意） | This returns the spline length values being used to drive the spline deformation (t). The values should stat at 0 (at the pivot location) and gradually become 1 near the furthest extent of the object from the pivot point in the direction of the deformation vector. |
 
 ## 4. 内部构成
 
@@ -49,4 +49,4 @@ Deform a model around a spline that is created with the four control point input
 
 ---
 
-*引脚、默认值、描述、节点数实读于 UE 5.8.4 · 引擎原文*
+*引脚、默认值、描述、节点数实读于 UE 5.8.4 · 引擎原文（英文）*

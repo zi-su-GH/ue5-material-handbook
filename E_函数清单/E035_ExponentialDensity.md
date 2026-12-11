@@ -8,7 +8,7 @@
 
 Uses the D3DFOG_EXP function to map exponential density. The result is inverted so that 0 is returned when depth = 0 and approaches 1 as depth increases.
 
-> 以上是引擎写在函数资产上的原文，实读。
+> 引擎写在函数资产上的原文，尚未翻译。
 
 这个函数在材质函数菜单里可以直接拖出。
 
@@ -24,9 +24,9 @@ Uses the D3DFOG_EXP function to map exponential density. The result is inverted 
 
 ## 3. 输出引脚（实读）
 
-| 引脚 |
-|---|
-| `Result` |
+| 引脚 | 类型 |
+|---|---|
+| `Result` | Unknown |
 
 ## 4. 内部构成
 
@@ -34,4 +34,4 @@ Uses the D3DFOG_EXP function to map exponential density. The result is inverted 
 
 ---
 
-*引脚、默认值、描述、节点数实读于 UE 5.8.4 · 引擎原文*
+*引脚、默认值、描述、节点数实读于 UE 5.8.4 · 引擎原文（英文）*

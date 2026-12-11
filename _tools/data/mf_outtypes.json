@@ -1,0 +1,1954 @@
+{
+"CameraDepthFade": {
+"Result": 15
+},
+"BreakOutFloat2Components": {
+"R": 15,
+"G": 15
+},
+"ComputeMipLevel": {
+"MipLevel": 15
+},
+"TextureCropping": {
+"CroppedMasked": 15,
+"Cropped": 1024,
+"Crop UVs": 15,
+"Crop Mask": 15
+},
+"DebugScalarValues": {
+"Result": 15
+},
+"DebugFloat2Values": {
+"ColorCodedOutput": 15,
+"GreyScaleOutput": 15
+},
+"FlipBook": {
+"Result": 1024,
+"UVs": 15,
+"Alpha": 1024,
+"UV Center": 15
+},
+"ScaleUVsByCenter": {
+"UVs": 15,
+"0-1 mask": 15
+},
+"ScreenResolution": {
+"Visible Resolution": 15,
+"Buffer Resolution": 15
+},
+"ScreenAlignedUVs": {
+"X 100%, Y 100%": 15,
+"X Scale to Ratio, Y 100%": 15,
+"X 100%, Y Scale to Ratio": 15
+},
+"CameraDirectionVector": {
+"Result": 15
+},
+"MakeFloat2": {
+"Result": 15
+},
+"MakeFloat3": {
+"Result": 15
+},
+"SplitComponents": {
+"R": 15,
+"G": 15,
+"B": 15,
+"RGB": 4
+},
+"BreakOutFloat3Components": {
+"R": 15,
+"G": 15,
+"B": 15
+},
+"Transform3x3Matrix": {
+"Transformed Vector": 15
+},
+"VectorLength": {
+"V3 Length": 15,
+"V2 Length": 15
+},
+"MakeFloat4": {
+"Result": 15
+},
+"MulM4V4": {
+"Result": 15
+},
+"CameraOffset": {
+"Camera Offset": 15,
+"Clamped Camera Offset": 15
+},
+"AppendMany": {
+"RG": 15,
+"RGB": 15,
+"RGBA": 15
+},
+"LinearGradient": {
+"VGradient": 15,
+"UGradient": 15
+},
+"CheapContrast": {
+"Result": 15
+},
+"WorldAlignedTexture": {
+"XYZ Texture": 15,
+"XY Texture": 15,
+"Z Texture": 1024
+},
+"ObjectScale": {
+"Scale Z": 15,
+"Scale X": 15,
+"Scale Y": 15,
+"Scale XYZ": 15
+},
+"ObjectLocalBounds": {
+"Local Bounds Minimum": 4,
+"Local Bounds Max": 4,
+"Local Bounds Size": 15
+},
+"SafeNormalize": {
+"Result": 15,
+"Length==0": 15
+},
+"BoundingBoxBased_0-1_UVW": {
+"RGB": 15,
+"R": 15,
+"G": 15,
+"B": 15
+},
+"FOV": {
+"FOV angle in degrees": 15,
+"FOV in radians": 15,
+"FOV ": 15
+},
+"MF_OrthoWidth": {
+"Result": 15
+},
+"ProjectVectorOntoPlane": {
+"Result": 15
+},
+"SCurve": {
+"Result": 15
+},
+"ComputeFilterWidth": {
+"Result": 15
+},
+"Blend_Screen": {
+"Result": 15
+},
+"ComponentPivotLocation": {
+"Result": 15
+},
+"Sprite": {
+"World position offset": 1024,
+"Normals": 15
+},
+"WithinRangeFloat2": {
+"AnyComponentsWithinRange": 15,
+"AllComponentsWithinRange": 15
+},
+"DebugIntValues": {
+"Result": 15
+},
+"LocalPosition": {
+"Local Position": 4,
+"Local Position (Excluding Offsets)": 4,
+"Instance Local Position (Excluding Offsets)": 4,
+"Instance Local Position": 4
+},
+"ConvertFromDiffSpec": {
+"BaseColor": 15,
+"Metallic": 15,
+"Specular": 15
+},
+"Blend_Overlay": {
+"Result": 15
+},
+"Substrate-StandardSurface-Translucent": {
+"Substrate StandardSurface Opaque": 131072,
+"Geometry Opacity": 15,
+"Refraction (IOR)": 1024
+},
+"Substrate-StandardSurface-Opaque": {
+"Substrate StandardSurface Opaque": 131072,
+"Geometry Opacity": 15
+},
+"MF_SchlickInternal": {
+"Result": 15
+},
+"Substrate-ConductorIOR-To-F0": {
+"Result": 4
+},
+"MF_Substrate_UsdPreviewSurface": {
+"Substrate UsdPreviewSurface": 131072,
+"Displacement": 15,
+"Occlusion": 15,
+"Refraction (IOR)": 1024
+},
+"MF_Substrate_OpenPBR_Translucent": {
+"OpenPBR_FrontMaterial": 131072,
+"OpacityMask": 15,
+"Refraction (IOR)": 1024
+},
+"MF_TransmittanceToMeanFreePath": {
+"MeanFreePath": 1024
+},
+"MF_Substrate_OpenPBR_Opaque": {
+"OpenPBR_FrontMaterial": 131072,
+"OpacityMask": 15
+},
+"MF_OpenPBR_CoatDarkening": {
+"Result": 15
+},
+"MF_SchlickApprox": {
+"Result": 15
+},
+"MF_AverageAlbedo": {
+"Result": 15
+},
+"MF_OpenPBR_IOR": {
+"IOR": 15,
+"F0": 15
+},
+"Substrate-IOR-To-F0": {
+"F0": 15
+},
+"ApplyDBuffer": {
+"OutMaterial": 2048
+},
+"AddComponents": {
+"f2": 15,
+"f3": 15,
+"f4": 15
+},
+"HeightToNormalSmooth": {
+"WorldSpaceNormal": 15
+},
+"BlendAngleCorrectedNormals": {
+"Result": 15
+},
+"PlotFunctionOnGraph_Setup_Input": {
+"f(x) = y": 1024
+},
+"PlotFunctionOnGraph_Derivative": {
+"f(x) = y": 15,
+"x": 15,
+"x + Δx": 15,
+"d(x)": 15
+},
+"PlotFunctionOnGraph": {
+"f(x) = y": 1024,
+"x": 15
+},
+"FunctionGraphSetup": {
+"UV": 15,
+"x": 15,
+"y": 15,
+"Gradient Height": 15,
+"Corrected Y": 15,
+"Range": 8
+},
+"DebugBinaryValues-Int": {
+"Result": 15
+},
+"DebugBinaryValues-Float": {
+"Result": 15
+},
+"InteriorCubemap": {
+"UVW": 1024
+},
+"WorldUnitsInPixel": {
+"PIxels": 15
+},
+"WorldPosition-XY": {
+"Result": 15
+},
+"VirtualPlaneCoordinates": {
+"World Position": 15,
+"UVs": 15,
+"World Position - Centered": 15
+},
+"UVToLongLat": {
+"Result": 4
+},
+"UVRemap_0-1_ToRange": {
+"UV": 15,
+"x": 15,
+"y": 15,
+"Range": 8
+},
+"PixelInWorldUnits": {
+"PixelInWorldUnits": 15
+},
+"LongLatToUV": {
+"Result": 2
+},
+"DrawLine-3D": {
+"Result": 1024
+},
+"Km-to-Cm": {
+"Cm": 15
+},
+"BreakOutFloat4Components": {
+"R": 15,
+"G": 15,
+"B": 15,
+"A": 15
+},
+"BlinnPhongSpecular": {
+"Result": 15
+},
+"Pi": {
+"Result": 15
+},
+"InverseTransformMatrix": {
+"Transformed Vector 3": 15
+},
+"ValueStep": {
+"Result": 1024
+},
+"BoxMask-2D": {
+"Result": 15
+},
+"AlphaOffset": {
+"Result": 15
+},
+"TimeWithSpeedVariable": {
+"Time": 15,
+"Frac Time": 15
+},
+"HeightLerp": {
+"Results": 15,
+"Alpha": 15,
+"Lerp Alpha No Contrast": 15
+},
+"MakeVectorsOrthogonal": {
+"Vector1": 15,
+"Vector2": 15,
+"Vector3": 15
+},
+"LinearSine": {
+"Linear Sine": 1024,
+"Rounded Linear Sine ": 1024,
+"Direction": 15
+},
+"FlowMaps": {
+"Diffuse": 15,
+"Diffuse Alpha": 15,
+"Normal": 15,
+"Distortion": 15,
+"UVs": 15
+},
+"ScreenAlignedPixelToPixelUVs": {
+"Result": 15
+},
+"SpiralBlur-SceneTexture": {
+"Result": 4,
+"SceneColor clamp to 0": 15
+},
+"SpiralBlur_DDX_DDY_Texture": {
+"Result": 4
+},
+"DrawLine-2D": {
+"Result": 1024
+},
+"Swizzle": {
+"YX": 15,
+"YXZ": 15
+},
+"3Dto1DIndex": {
+"1D Index": 15,
+"Centered UVW Position": 15
+},
+"2Dto1DIndex": {
+"1D Index": 15,
+"Centered UV Position": 15
+},
+"1Dto3DIndex": {
+"3D Index": 15,
+"Centered UV Position": 15
+},
+"1Dto2DIndex": {
+"2D Index": 15,
+"Centered UV Position": 15
+},
+"TransformToZVector": {
+"Result": 15
+},
+"DiffColorKeyerErodeSinglePass": {
+"RGB": 15,
+"Alpha": 15
+},
+"DiffColorKeyer": {
+"RGBA": 8
+},
+"DespillManual": {
+"Result": 15
+},
+"DespillByHue": {
+"Result": 15
+},
+"SmoothStep": {
+"Result": 15
+},
+"RGBtoHSV": {
+"RGB to HSV (0-1)": 15
+},
+"DespillByAvg": {
+"Result": 15
+},
+"WorldAlignedBlend": {
+"Alpha": 1024,
+"w/ Explicit Normal": 1024,
+"w/Vertex Normals": 1024
+},
+"DistanceField_Sphere": {
+"Result": 15
+},
+"DistanceField_Cylinder": {
+"Result": 15
+},
+"DistanceField_Capsule": {
+"Result": 15
+},
+"DistanceField_Union": {
+"Result": 15
+},
+"DistanceField_Subtract": {
+"Result": 15
+},
+"DistanceField_Intersection": {
+"Result": 15
+},
+"FlattenNormal": {
+"Result": 15
+},
+"TriplanarCameraVector": {
+"Result": 15
+},
+"DetailTexturing": {
+"Diffuse": 15,
+"Normal": 15
+},
+"WorldAlignedNormal": {
+"Z Texture": 1024,
+"XY Texture": 1024,
+"XYZ Texture": 1024,
+"XYZFlatTop": 1024
+},
+"WorldAlignedNormals_HighQuality": {
+"World Space Normals XYZ": 15,
+"Z Projection World Space Normals": 15,
+"XY Projection World Space Normals": 15,
+"XY Flat Top Projection World Space Normals": 15
+},
+"CreateThirdOrthogonalVector": {
+"Vector1": 15,
+"Vector2": 15,
+"Vector3": 15
+},
+"RadialGradientExponential": {
+"RadialGradientExponential": 1024
+},
+"ExponentialDensity": {
+"Result": 1024
+},
+"ParallaxOcclusionMapping": {
+"Parallax UVs": 1024,
+"Pixel Depth Offset": 1024,
+"Offset Only": 1024,
+"Shadow": 1024,
+"Material Complexity - Steps Debug": 4,
+"Tangent Light Vector": 15,
+"World Position": 15
+},
+"BoxIntersection": {
+"Ray Entry Position": 15,
+"Ray Exit Position": 15,
+"Box Thickness": 15,
+"T1": 15,
+"T0": 15
+},
+"BeersLaw": {
+"Result": 15
+},
+"RayMarchHeightMap": {
+"Light Energy": 15,
+"Step Complexity": 4,
+"Raw Heightmap Value": 15
+},
+"BellCurve": {
+"0-1": 15,
+"Standard": 15
+},
+"BoxMask-3D": {
+"Result": 15
+},
+"DiamondGradient": {
+"DiamondGradient": 15
+},
+"GeneratedRoundRect": {
+"Result": 15
+},
+"RadialGradient": {
+"RadialGradient": 15
+},
+"SphereGradient-2D": {
+"Result 0-1": 15,
+"Result Diameter": 15,
+"Result Radius": 15
+},
+"WorldPositionWithScale": {
+"XYZ": 15,
+"XY": 15,
+"Z": 15
+},
+"WorldPositionBehindTranslucency": {
+"Result": 15
+},
+"SphereGradient-3D": {
+"Result 0-1": 15,
+"Result Diameter": 15,
+"Result Radius": 15
+},
+"3ColorBlend": {
+"Result": 15
+},
+"BlurSampleOffsets": {
+"1,0": 15,
+"-1,0": 15,
+"0,1": 15,
+"0,-1": 15,
+".5,.5": 15,
+"-.5,-.5": 15,
+"-.5,.5": 15,
+".5,-.5": 15
+},
+"CheapContrast_RGB": {
+"Result": 15
+},
+"HueShift": {
+"Result": 15
+},
+"ColorCorrection": {
+"Result": 15
+},
+"Contrast_Preserve_Color": {
+"Result": 15
+},
+"DeriveHDRfromLDR": {
+"RemappedRange": 15
+},
+"HighPassFunction": {
+"Result": 15,
+"Offset +X": 15,
+"Offset -X": 15,
+"Offset +Y": 15,
+"Offset -Y": 15,
+"Offset +Z": 15,
+"Offset -Z": 15
+},
+"HighPassTexture": {
+"Result": 15,
+"Result No Contrast": 15
+},
+"LinearTosRGB": {
+"sRGB": 1024
+},
+"Luminosity_And_Color": {
+"Result": 15
+},
+"SceneTextureAverage": {
+"8 Samples": 15
+},
+"sRGBToLinear": {
+"Linear": 1024
+},
+"UnSharpMaskFunction": {
+"Result": 15,
+"Offset +X": 15,
+"Offset -X": 15,
+"Offset +Y": 15,
+"Offset -Y": 15,
+"Offset +Z": 15,
+"Offset -Z": 15
+},
+"UnSharpMaskTexture": {
+"Result": 15
+},
+"Landscape_Manual_UVW": {
+"UVW": 15
+},
+"GGXSpecular": {
+"Result": 15
+},
+"FoliageScaleFactor": {
+"Result": 15
+},
+"PixelDepthOffset_Foliage": {
+"World Position Offset": 15,
+"Custom UVs": 15,
+"Pixel Depth Offset": 15
+},
+"QuadraticFormula": {
+"T0": 15,
+"T1": 15,
+"Discriminant": 15
+},
+"CylinderIntersection": {
+"Ray Entry Position": 15,
+"Normal": 15,
+"Opacity Mask": 1024,
+"Cylinder Thickness": 1024,
+"T0": 1024,
+"T1": 1024,
+"Ray Exit Position": 15
+},
+"DegreesToRadians": {
+"Radians": 15
+},
+"RadiansToDegrees": {
+"Degrees": 15
+},
+"SmoothCeil": {
+"Result": 15
+},
+"Chroma_Key_Alpha": {
+"Alpha": 15,
+"Raw Comparison": 15,
+"Despill Alpha": 15
+},
+"SoftOpacity": {
+"OutputUsesDepthBias": 15,
+"OutputNoDepthBias": 15
+},
+"DistanceLimitedReflections": {
+"Result": 1024,
+"Sphere Hit Mask": 15
+},
+"CustomReflectionVector": {
+"Reflection Vector": 15
+},
+"ReflectionVectorSoft": {
+"Result": 15
+},
+"ViewAlignedReflection": {
+"Texture": 4,
+"UVs": 15
+},
+"WorldAlignedReflection": {
+"WorldReflection": 4,
+"WorldReflectionShadowed": 15
+},
+"AxisAlignedFresnel": {
+"Fresnel": 15,
+"Cylinder Thickness": 15
+},
+"CalcLightsourceAngle": {
+"Degrees": 15,
+"Radians": 15
+},
+"Spherical-Cap-Intersection": {
+"Illumination": 15,
+"Area of intersection": 1024
+},
+"Ellipsoid-ConeShadow-Texture": {
+"Result": 1024
+},
+"FuzzyShading": {
+"Result": 15
+},
+"FuzzyShadingGrass": {
+"Result": 15
+},
+"MetallicShading": {
+"Result": 15
+},
+"PowerToRoughness": {
+"Roughness": 15
+},
+"Sphere-ConeShadow-Texture": {
+"Result": 1024
+},
+"pythagoreanTheorum": {
+"Side 2 Length": 15
+},
+"Sphere_AO": {
+"AO Value": 15
+},
+"TextureDefinedSpecularShape": {
+"Result": 15
+},
+"SpeedTreeBillboardNormals": {
+"NormalWS": 15
+},
+"SpeedTreeColorVariation": {
+"Result": 15
+},
+"SpeedTreeCrossfadeBillboard": {
+"OpacityMask": 15,
+"CustomUV": 15
+},
+"AbberatedBlur-Texture": {
+"Result With Abberation": 4
+},
+"BakedDisplacement": {
+"Result": 15
+},
+"BitMask": {
+"Result": 1024
+},
+"BrickAndTileUVs": {
+"DiffuseUVs": 15,
+"MacroUVs": 15,
+"TileUVs": 15,
+"Macro Offsets only": 2
+},
+"VectorToRadialValue": {
+"Radial Coordinates": 1024,
+"Vector Converted to Angle": 15,
+"Linear Distance": 15
+},
+"CameraVectorToLatLongUV": {
+"Uvs": 15
+},
+"CylindricalUVs": {
+"Cylinder Projection w Top": 15,
+"Cylinder Projection": 4
+},
+"DeriveTangentBasis": {
+"Tangent": 15,
+"World Space Normal": 15,
+"Binormal": 15
+},
+"DistanceField": {
+"Result": 4
+},
+"LocalAlignedTexture": {
+"Z Texture": 4,
+"XY Texture": 15,
+"XYZ Texture": 15
+},
+"LocalAlignedTexture_TransformedWorldSpace": {
+"Z Texture": 4,
+"XY Texture": 15,
+"XYZ Texture": 15
+},
+"MosaicUVs": {
+"Result": 15
+},
+"MotionBlur-Texture": {
+"Result": 4,
+"Results with Chromatic Shift": 4
+},
+"SubUV_Function": {
+"RGB": 15,
+"Alpha": 15,
+"UVs": 2
+},
+"PackedDistanceField": {
+"Result": 15
+},
+"ParallaxOcclusionMapping_BoundedUVs": {
+"Parallax UVs": 1024,
+"Pixel Depth Offset": 1024,
+"Offset Only": 1024,
+"Material Complexity - Steps Debug": 4,
+"World Position": 15,
+"Intersection Mask": 1024
+},
+"Parallax_For_Bomb": {
+"Parallax UVs": 15,
+"Pixel Depth Offset": 1024,
+"Offset Only": 1024,
+"Shadow": 1024,
+"Material Complexity - Steps Debug": 4,
+"Tangent Light Vector": 15,
+"World Position": 15
+},
+"PointSampledUVs": {
+"Result": 15
+},
+"ScaleUVsAroundPoint": {
+"UVs": 15,
+"0-1 mask": 15
+},
+"SkyAtmosphereImage": {
+"Result": 4,
+"Alpha": 15,
+"Mask": 15
+},
+"RotateVector": {
+"Result": 15
+},
+"SkyboxImage": {
+"RGB": 4,
+"Mask": 15,
+"Alpha": 15
+},
+"SlopeMask": {
+"Result": 15
+},
+"SpiralBlur-Texture": {
+"Result": 4
+},
+"TangentSpaceFlow": {
+"Result": 15
+},
+"TangentSpaceFlowComplex": {
+"Result": 15
+},
+"TextureBomb_SingleSample": {
+"UVs": 15,
+"Texture Sample": 1024,
+"Tangent Space Camera Vector": 15,
+"Normal Flip": 15
+},
+"DitherTemporalAA": {
+"Result": 15
+},
+"TextureBomb_SingleSample_POM": {
+"UVs": 15,
+"Texture Sample": 1024
+},
+"Texture_Bombing": {
+"Result": 15
+},
+"Texture_Bombing_POM": {
+"Result": 15
+},
+"UVCropping": {
+"Result": 15
+},
+"VectorDisplacement": {
+"Result": 15
+},
+"WorldAlignedNormal2": {
+"Z Texture": 15,
+"XY Texture": 15,
+"XYZ Texture": 15,
+"XYZFlatTop": 15
+},
+"WorldAlignedTexture_MipBias": {
+"XYZ Texture": 15,
+"XY Texture": 15,
+"Z Texture": 1024
+},
+"WorldAlignedTexture_SeperateChannels": {
+"XYZ Texture (R)": 15,
+"XY Texture (R)": 15,
+"Z Texture (R)": 15,
+"XYZ Texture (G)": 15,
+"XY Texture (G)": 15,
+"Z Texture (G)": 15,
+"XYZ Texture (B)": 15,
+"XY Texture (B)": 15,
+"Z Texture (B)": 15
+},
+"ZWorldSpaceFlow": {
+"Result": 15
+},
+"Cm-to-Km": {
+"Km": 15
+},
+"MF_RotateVector_90": {
+"CW X": 15,
+"CCW X": 15,
+"CW Y": 15,
+"CCW Y": 15,
+"CW Z": 15,
+"CCW Z": 15
+},
+"OctahedronToUnitVector": {
+"Unit Vector": 4
+},
+"Refract": {
+"Result": 15
+},
+"UnitVectorToOctahedron": {
+"Octahedron": 2
+},
+"Henyey-Greenstein-Phase": {
+"Result": 15
+},
+"SchlickPhase": {
+"Result": 15
+},
+"TangentBasis": {
+"X U": 15,
+"Y V": 15,
+"Z W": 15
+},
+"CanopyCreator_Branches": {
+"Normal": 1024,
+"WorldPositionOffset": 15,
+"UVs with Parallax": 15
+},
+"ConstantScalebyDistance": {
+"Result": 15
+},
+"SimpleGrassWind": {
+"Result": 15
+},
+"SplineThicken": {
+"Normal": 1024,
+"WorldPositionOffset": 15,
+"UVs with Parallax": 15
+},
+"3PointLevels": {
+"Result": 15
+},
+"AlignFacingParticlesByVelocity2D": {
+"Result": 15
+},
+"CenterPivotAroundVector": {
+"WorldPosition": 15,
+"LocalPosition": 15
+},
+"TransformToClipSpace": {
+"Result": 15
+},
+"DepthFromWorldPosition": {
+"Result": 15
+},
+"CheckOcclusion": {
+"Screen Edge And Occlusion": 15,
+"Screen Edge": 15,
+"Occlusion": 15
+},
+"FixRotateAboutAxisNormals": {
+"New Tangent Space Vertex Normal": 15,
+"New Tangent Space Vertex Normal RG": 15,
+"New Tangent Space Vertex Normal B": 15,
+"New World Space Vertex Normal": 15
+},
+"FixRotateAboutAxisNormals2": {
+"New Tangent Space Vertex Normal": 15,
+"New Tangent Space Vertex Normal RG": 15,
+"New Tangent Space Vertex Normal B": 15,
+"New World Space Vertex Normal": 15
+},
+"Fresnel_Function": {
+"Result": 1024
+},
+"HighPrecisionWorldPosTextureSampling": {
+"High Precision World Position": 15,
+"Texture (F4)": 15
+},
+"Lerp_3Color": {
+"Result": 15
+},
+"Lerp_Multiple_Float": {
+"Lerp 3 Inputs": 15,
+"Lerp 4 Inputs": 15
+},
+"Lerp_Multiple_Float2": {
+"Lerp 3 Inputs": 15,
+"Lerp 4 Inputs": 15
+},
+"Lerp_Multiple_Float3": {
+"Lerp 3 Inputs": 15,
+"Lerp 4 Inputs": 15
+},
+"Lerp_Multiple_Float4": {
+"Lerp 3 Inputs": 15,
+"Lerp 4 Inputs": 15
+},
+"LumensFromLightSource": {
+"Result": 15
+},
+"MacroUVs": {},
+"MatLayerBlend_BreakOpacity": {
+"Result": 15
+},
+"ms_PivotPainter2_UnpackIntegerAsFloat": {
+"Result": 15
+},
+"ObjectLocalToWorldData": {
+"Object Scale": 15,
+"World Vector": 15,
+"Object Pivot Location": 15,
+"Object Scale XYZ": 15
+},
+"OffsetAndScaleTo1": {
+"Result": 15
+},
+"PassThrough": {
+"V3": 4,
+"V2": 2,
+"S": 15,
+"V4": 8
+},
+"Posterize": {
+"Result": 15
+},
+"RayTracedSphere": {
+"Ray Intersection Position ": 15,
+"Intersection End Depth ": 15,
+"0-1 Sphere density": 15,
+"Projected Capture Vector ": 15,
+"Intersection End World Position": 15,
+"Ray Hit Bool": 1024,
+"Intersection Surface Normal": 15
+},
+"SampleSceneDepth": {
+"Depth Using Pixel Offset": 1024,
+"Depth Using Fraction Offset": 1024
+},
+"SmoothThreshold": {
+"Result": 1024
+},
+"Step": {
+"Result": 1024
+},
+"SteppingPannerTime": {
+"Result": 15
+},
+"WorldAlignedNormals_HighQuality_optimizationAttempt": {
+"World Space Normals XYZ": 15,
+"Z Projection World Space Normals": 1024,
+"XY Projection World Space Normals": 1024,
+"XY Flat Top Projection World Space Normals": 15,
+"UV3": 15,
+"UV4": 15,
+"UV2": 15,
+"UV6": 15,
+"UV7": 15,
+"UV5": 15
+},
+"GetGradientMapRow": {
+"Result": 15
+},
+"GradientMap_Multi": {
+"RGB": 4,
+"A": 15
+},
+"GradientMap_Multi_TexObjSamplerType": {
+"RGB": 4,
+"A": 15
+},
+"RayTraceSphereFalloff": {
+"Clamped Falloff": 15,
+"Unclamped Results": 15
+},
+"SmoothCurve": {
+"Result": 15
+},
+"StretchGradient": {
+"Resulting Gradient": 15,
+"Clamped area": 15
+},
+"ComponentWise_SphereMask": {
+"Result": 15
+},
+"ThresholdWithRange": {
+"Result": 15
+},
+"AngleBetweenVectors": {
+"Angle In Degrees": 15,
+"0-1": 15
+},
+"ArrangePointsEvenlyAroundABox": {
+"Point Around Box": 15,
+"World normal": 15
+},
+"ConcatenateMatrices": {
+"X": 15,
+"Y": 15,
+"Z": 15,
+"W": 15
+},
+"CameraVectorWithWPOOptions": {
+"Result": 15
+},
+"CorrectPixelDepthOffsetValue": {
+"Angle Correct Depth Value": 15
+},
+"DeleteReference4x4Matrix": {
+"Transformed Vector 4": 15
+},
+"DeriveNormalZ_Function": {
+"Result": 15
+},
+"FindSaturation": {
+"Saturation": 1024
+},
+"LineIntervalIntersection": {
+"xy": 15,
+"x": 15,
+"y": 15
+},
+"ManualWorldToScreenUVsTransform": {
+"Screen UVs": 15
+},
+"MultiplyAdd": {
+"Result": 15
+},
+"QuatAxisAngleConversions": {
+"Axis Angle As Quat": 15,
+"Quat as Axis Angle": 15
+},
+"DebugFloat3Values": {
+"ColorCodedOutput": 15,
+"GreyScaleOutput": 15
+},
+"TransformNormals_Tangent_to_Vertex": {
+"Result": 15
+},
+"MS_CanopyCreatorMeshExpansion": {
+"Normal": 15,
+"WorldPositionOffset": 15,
+"Black=Spline Thicken White=Normal": 1024,
+"Branch Radius": 15,
+"white = knots black = everything else": 15
+},
+"MS_MultiNormal_UVnormals": {
+"Tangent Space UVs": 15,
+"Custom UV 4": 15,
+"Custom UV 5": 15
+},
+"MS_MultiNormal_VertexColorNormals": {
+"Vertex Color Based Tangent Normals": 15
+},
+"MS_SequencePainter_Sequence": {
+"Result": 503316495
+},
+"MS_SequencePainter_SequenceFlipbook": {
+"World Position Offset": 15
+},
+"ms_StaticMeshSkeletalAnimation": {
+"World Position Offset": 15,
+"World Space Normals": 15,
+"Advanced: Mesh Rotation Axis And Angle": 15
+},
+"ms_StaticMeshSkeletalAnimationHighQuality": {
+"World Position Offset": 15,
+"World Space Normals": 15,
+"Updated Vertex Shader X Vector": 15,
+"Updated Vertex Shader Y Vector": 15,
+"Updated Vertex Shader Z Vector": 15,
+"Custom UV 2": 15,
+"Custom UV 3": 15,
+"Custom UV 4": 15,
+"Custom UV 5": 15,
+"Custom UV 6": 15,
+"Updated Pixel Shader X Vector": 15,
+"Updated Pixel Shader Y Vector": 15,
+"Updated Pixel Shader Z Vector": 15
+},
+"DebugFloat4Values": {
+"ColorCodedOutput": 15,
+"GreyScaleOutput": 15
+},
+"UnpackNormalFromFloat": {
+"XXY.YZZ Vector": 15,
+"XXY.YZZ Normalized Vector": 15,
+"( z sign ) XXX.YYY Normal": 15,
+"( z sign ) XXYY.0": 15
+},
+"MS_VertexAnimationTools_MorphTargets": {
+"Pixel Shader Tangent Vertex Normal (See tooltip)": 15,
+"World Position Offset": 15,
+"Custom UV 2 (Needed)": 15,
+"Custom UV 3 (Needed)": 15,
+"Vert shader Normal (Advanced)": 15,
+"Pixel Shader World Vertex Normal (See tooltip)": 15
+},
+"DynamicNormalFromDistanceField": {
+"Normal": 15,
+"Mask": 15,
+"Normal XY (Advanced)": 15,
+"Thresholded Gradients (Advanced)": 15
+},
+"RotateNormalWhileMasking": {
+"Normal": 15
+},
+"ParticleSizeByPixelUnits": {
+"World Position Offset": 15,
+"Normals": 15,
+"World Position Offset With Pivot Support": 15
+},
+"ProtectFrom0": {
+"RGB": 15,
+"R": 1024,
+"G": 1024,
+"B": 1024
+},
+"PivotPainter_HierarchyData": {
+"Child Piv Position": 15,
+"Parent Piv Position": 15,
+"Parent X Axis Vector": 15,
+"Child X-Axis Vector": 15,
+"Object Scale": 15,
+"Object  Pivot Point": 15,
+"Object Orientation": 15,
+"------------------------": 133135,
+"Black Mask": 1024,
+"------------------------ ": 133135
+},
+"PivotPainter_PerObjectData": {
+"Pivot Position": 15,
+"Custom Alpha Values": 15,
+"Random Value Per Element": 15,
+"X-Axis Vector": 15,
+"Object Scale": 15,
+"Black Mask": 1024
+},
+"Wind": {
+"WindSpeed": 15,
+"Wind Strength": 15,
+"Normalized Wind Vector": 15,
+"WindActor": 8
+},
+"PivotPainter_PerObjectFoliageData": {
+"Piv Position": 15,
+"Custom Alpha Values": 15,
+"Random Value Per Element": 15,
+"Element X-Axis": 15,
+"Element Rot Axis": 15,
+"Normalized Wind Vector": 15,
+"Wind Accumulator": 15,
+"Wind Strength": 15,
+"Uniform Object Scale": 15,
+"Object Scale XYZ": 15,
+"Wind Speed": 15,
+"Object PIvot Location": 15
+},
+"PivotPainter_TreeData": {
+"Leaf Rot Axis": 15,
+"Leaf Piv Position": 15,
+"Branch Piv Position": 15,
+"Branch Wind Rot Axis": 15,
+"Branch-X Axis Vector": 15,
+"WindSpeed": 15,
+"WindStrength": 15,
+"Leaf X-Axis Vector": 15,
+"Normalized Wind Vector": 15,
+"Object Scale": 15,
+"Object  Pivot Point": 15,
+"Object Orientation": 15,
+"Object Rotation Axis": 15,
+"Branch flow Grad": 15,
+"Branch flow Grad 90 deg": 15,
+"Leaf flow Grad": 15,
+"Leaf flow Grad 90 deg": 15,
+"------------------------": 133135,
+"------------------------ ": 133135,
+"------------------------  ": 133135,
+"Object Flow Grad": 15,
+"Object Flow Grad 90 deg": 15,
+"------------------------   ": 133135,
+"Black Mask": 1024,
+"Leaf Mask": 1024
+},
+"TreeAnimationSines": {
+"Result": 15
+},
+"2dArrayLookupByIndex": {
+"UVs": 15
+},
+"ms_PivotPainter2_CalculateMeshElementIndex": {
+"Index": 15
+},
+"ms_PivotPainter2_Decode8BitAlphaAxisExtent": {
+"Rescaled Extent": 15
+},
+"ms_PivotPainter2_DecodeAxisVector": {
+"Result": 15
+},
+"ms_PivotPainter2_DecodePostion": {
+"Result": 15
+},
+"ms_PivotPainter2_ReturnParentTextureInfo": {
+"Parent UVs": 15,
+"Is Child? (See note)": 15
+},
+"ms_PivotPainter2_SampleLayerData": {
+"Parent UVs": 15,
+"X axis vector and X extent": 15,
+"Position and Parent Index": 15,
+"Parent Index": 15,
+"Is Child?": 15
+},
+"PivotPainter2FoliageAnimation": {
+"Parent Index Integer": 15,
+"World Position Offset": 1024,
+"Parent UVs": 15,
+"Rotated World Space Pixel Normal": 1024,
+"Final World Position": 15,
+"Advanced - Rotation Angle Animation": 1024
+},
+"PivotPainter2FoliageShader": {
+"World Position Offset Component": 15,
+"Modified World Space Normal Component": 15,
+"Final Material with World Space Normals": 1024
+},
+"ComponentBasisVectors": {
+"X": 15,
+"Y": 15,
+"Z": 15
+},
+"ObjectPivotPoint": {
+"Object Pivot Location": 15,
+"Mesh Particle Pivot Location": 15
+},
+"StaticMeshDecal_Function": {
+"0-1 RGB UVW": 15,
+"Extent bounds masks": 15,
+"Camera Clip Mask": 15,
+"Projection Angle Mask": 15,
+"Combined Mask": 15
+},
+"3dParticleOpacity": {
+"Opacity": 15,
+"World Position Offset - Camera Offset": 15
+},
+"3DParticleUVs": {
+"Uvs": 15
+},
+"3DSandMayaUVCoordinates": {
+"UVChannel0": 15,
+"UVChannel1": 15,
+"UVChannel2": 15,
+"UVChannel3": 15
+},
+"CustomRotator": {
+"Rotated Values": 15
+},
+"FlipBook_MotionVectors": {
+"Result": 15,
+"Alpha": 15,
+"Blend Phase": 15,
+"Forward Motion Vectors": 15,
+"CustomUV Output": 15,
+"CustomUV2 Output": 15
+},
+"Sign": {
+"Result": 15
+},
+"Round": {
+"Result": 1024
+},
+"FlipBook_UniformNonUniform": {
+"Result": 4,
+"UVs": 15,
+"Alpha": 15,
+"Blend Phase": 15,
+"Y Row": 15
+},
+"Flowmaps_2D": {
+"Result RGB": 15,
+"Result RGBA": 15
+},
+"Flowmaps_3D": {
+"Result RGB": 15,
+"Result RGBA": 15
+},
+"FlowMaps_Simple": {
+"Diffuse": 15,
+"Diffuse Alpha": 15,
+"Normal": 15,
+"Distortion": 15
+},
+"FlowMaps_UV1": {
+"Diffuse": 15,
+"Diffuse Alpha": 15,
+"Normal": 15,
+"Distortion": 15
+},
+"HeightLerpWithTwoHeightMaps": {
+"Results": 15,
+"Alpha": 15,
+"Lerp Alpha No Contrast": 15,
+"Resulting Height Map": 15
+},
+"RaiseBlackLevelsByPercentage": {
+"Result": 15
+},
+"WorldAlignedTextures_Complex": {
+"XYZ Diffuse Texture": 15,
+"XY Diffuse Texture": 15,
+"Z Diffuse Texture": 1024,
+"Normal Z Texture": 1024,
+"Normal XY Texture": 1024,
+"Normal XYZ Texture": 1024,
+"Normal XYZ Flat Top": 1024,
+"-------------------------- ": 133135,
+"XYZ Spec": 15,
+"XY Spec": 15,
+"Z Spec": 1024,
+" --------------------------": 133135,
+"XYZ Mat Attributes - See Tooltip": 2048,
+"XY Mat Attributes - See Tooltip": 2048,
+"Z Mat Attributes - See Tooltip": 2048,
+"  --------------------------": 133135
+},
+"WorldAlignedTextures_Complex_OptimizationAttempt": {
+"XYZ Diffuse Texture": 15,
+"XY Diffuse Texture": 15,
+"Z Diffuse Texture": 1024,
+"Normal Z Texture": 1024,
+"Normal XY Texture": 1024,
+"Normal XYZ Texture": 1024,
+"Normal XYZ Flat Top": 1024,
+"-------------": 133135,
+"Opti Normal - Custom UV 6": 133135,
+"Opti Normal - Custom UV 5": 133135,
+"Opti Normal - Custom UV 4": 133135,
+"-------": 133135,
+"Opti Normal - Custom UV 7": 133135,
+"Opti Normal - Custom UV 3": 133135,
+"Opti Normal - Custom UV 2": 133135
+},
+"BlendAngleCorrectedNormals_WS": {
+"Result": 4
+},
+"BumpOffset_advanced": {
+"UVs": 15,
+"Distortion": 15,
+"Undeformed UVs": 2
+},
+"DebugOnOff": {
+"Result": 15
+},
+"DebugTimeSine": {
+"Result": 15
+},
+"DynamicBranch": {
+"Result": 1024
+},
+"IsFloatValid": {
+"Result": 15
+},
+"Sine_Remapped": {
+"Remapped Sine": 15
+},
+"StencilMaskCompare": {
+"Result": 1024
+},
+"SumOfAConsecutiveNumberSequence": {
+"Result": 15
+},
+"ObjectAlignedVirtualPlaneCoordinates": {
+"Center Aligned UV Plane": 15,
+"Non Biased Coordinates": 15
+},
+"PanTextureCoordinateChannelfrom-1ton+1": {
+"UV Channel output": 15
+},
+"PanTextureCoordinateFrom-1toN+1": {
+"UVs": 15
+},
+"UVBrickPatterns": {
+"Non-frac": 15,
+"Frac": 15
+},
+"WorldPositionBehindFromDepth_experimental": {
+"Result": 15
+},
+"WorldSpaceAlignedScreenCoordinates": {
+"Offset UVs": 15,
+"Offset and Scaled UVS": 15
+},
+"AlignMeshToTheCamera": {
+"World Position Offset": 15,
+"Rotated Normals": 15,
+"Undeformed Pixel Shader World Position": 15,
+"test WPO": 15,
+"CameraXVector": 15
+},
+"AttachMeshToTheCamera": {
+"World Position Offset": 15
+},
+"DropletParticleVertexShader": {
+"Result": 15
+},
+"GenerateASpline": {
+"T position": 15,
+"T Tangent": 15,
+"T Bi-normal": 15,
+"T Normal": 15,
+"UnnormalizedTangent": 15
+},
+"Gravity_WPO": {
+"Offset From Start Position": 15,
+"Instantaneous Velocity": 15
+},
+"PivotAxis": {
+"Pivot": 15
+},
+"RotateAboutWorldAxis_cheap": {
+"Z-Axis": 15,
+"Y-Axis": 15,
+"X-Axis": 15
+},
+"SineWithNormalSupport": {
+"Sine Wave World Normal": 15,
+"SineWave": 15
+},
+"SplineBasedModelDeformation": {
+"World Position Offset": 15,
+"Debug Gradient": 15,
+"BiNormal (X)": 15,
+"Normal (Y)": 15,
+"Tangent (Z)": 15,
+"World T Position": 15,
+"Pixel normal (WS Cylindrical)": 15,
+"Local Position Offset": 15,
+"Pixel normal (WS Texture)": 15
+},
+"Sprite_Capsule": {
+"World Position Offset": 1024,
+"World Space Normals": 15,
+"Opacity Mask": 15,
+"Texture Coordinates": 15,
+"Pixel Depth Offset": 15,
+"Scale Factor": 15,
+"Front Face Mask": 15
+},
+"Sprite_Ellipsoid": {
+"World Position Offset": 15,
+"World Space Normal": 15,
+"Opacity Mask": 4
+},
+"Sprite_TearDrop": {
+"World Position Offset": 15,
+"World Space Normals": 15,
+"Opacity Mask": 15,
+"Texture Coordinates": 15
+},
+"StaticMeshMorphTargets": {
+"Morph Target 1 WPO": 15,
+"Morph Target 2 WPO": 15,
+"Morph Target 1 Normals": 15,
+"---------------": 133135,
+"Pivot Position WS": 15
+},
+"UVLayoutToWorldSpacePosition": {
+"World Positon": 15
+},
+"Blend_ColorBurn": {
+"Result": 15
+},
+"Blend_ColorDodge": {
+"Result": 15
+},
+"Blend_Darken": {
+"Result": 4
+},
+"Blend_Difference": {
+"Result": 15
+},
+"Blend_Exclusion": {
+"Result": 15
+},
+"Blend_HardLight": {
+"Result": 15
+},
+"Blend_Lighten": {
+"Result": 4
+},
+"Blend_LinearBurn": {
+"Result": 15
+},
+"Blend_LinearDodge": {
+"Result": 15
+},
+"Blend_LinearLight": {
+"Result": 15
+},
+"Blend_PinLight": {
+"Result": 15
+},
+"Blend_SoftLight": {
+"Result": 15
+},
+"Lerp_ScratchGrime": {
+"Result": 15
+},
+"Lerp_ScratchGrime2": {
+"Result": 15
+},
+"Motion_4WayChaos": {
+"Result": 15
+},
+"Motion_4WayChaos_Normal": {
+"Result": 15
+},
+"MultiplyVectorWithQuaternion": {
+"Result": 15
+},
+"PackTwoNormalizedFloats": {
+"PackedFloat": 15
+},
+"RemapValueRange": {
+"Result": 15
+},
+"RemapValueRangeNormalized": {
+"Result": 15
+},
+"UnpackTwoNormalizedFloats": {
+"NormalizedFloatA": 15,
+"NormalizedFloatB": 15
+},
+"WithinRange": {
+"AllComponentsWithinRange": 15
+},
+"WithinRangeFloat3": {
+"AnyComponentsWithinRange": 15,
+"AllComponentsWithinRange": 15
+},
+"WithinRangeFloat4": {
+"AnyComponentsWithinRange": 15,
+"AllComponentsWithinRange": 15
+},
+"WrapFloat": {
+"Result": 15
+},
+"WrapFloat2": {
+"Result": 15
+},
+"WrapFloat3": {
+"Result": 15
+},
+"WrapFloat4": {
+"Result": 15
+},
+"Distance_Blend": {
+"Result": 15
+},
+"ParticleDOF": {
+"WorldPositionOffset": 15,
+"Opacity": 15
+},
+"RandomUVs": {
+"UV out": 15
+},
+"Compute3DDeriv": {
+"dx": 15,
+"dy": 15,
+"dz": 15,
+"Value": 15
+},
+"CurlFrom3DDeriv": {
+"Curl": 15
+},
+"GeneratedBand": {
+"Result": 15
+},
+"GeneratedOffsetBands": {
+"Result": 15
+},
+"GradFrom3DDeriv": {
+"Gradient": 15
+},
+"NormalFromFunction": {
+"Normal": 15,
+"UV1": 2,
+"UV2": 15,
+"UV3": 15
+},
+"NormalFromHeightmap": {
+"Result": 15
+},
+"NormalFromHeightmapChaos": {
+"Result": 15
+},
+"ObjectSpaceFalloff": {
+"Result": 15
+},
+"PerturbNormalHQ": {
+"WS Normal": 15
+},
+"PerturbNormalLQ": {
+"WS Normal": 15
+},
+"Prepare3DDeriv": {
+"Offset1": 15,
+"Offset2": 15,
+"Offset3": 15,
+"Offset4": 15
+},
+"PreparePerturbNormalHQ": {
+"Value one pixel right": 15,
+"Value": 4,
+"Value one pixel down": 15,
+"FilterWidth": 15
+},
+"ClipSpaceToUVZ": {
+"UV": 15,
+"Depth": 15
+},
+"ShadowPCF": {
+"AdjustedUV": 15,
+"Lerp": 15,
+"SlopeBias": 15,
+"Backface": 15,
+"Clip": 1024
+},
+"ShadowPCFSample": {
+"Result": 15
+},
+"ShadowPCF2x2": {
+"Result": 15
+},
+"ShadowPCF4x4": {
+"Result": 15
+},
+"ShadowPCF6x6": {
+"Result": 15
+},
+"ShadowPCF8x8": {
+"Result": 15
+},
+"CameraWorldBlend": {
+"YZ True": 15,
+"XZ True": 15,
+"XY True": 15
+},
+"LocalSpaceSurfaceMirroring": {
+"Local Z": 15,
+"Local Y": 15,
+"Local X": 15
+},
+"PeriodicWorldPosition": {
+"XYZ": 15,
+"XY": 15,
+"Z": 15
+},
+"SubUV_Function_MipDerivative": {
+"RGB": 15,
+"Alpha": 15,
+"UVs": 15
+},
+"TextureVariation_RotateUV": {
+"Result": 15
+},
+"TextureVariation": {
+"Shifted UVs": 15,
+"Raw UVs": 2,
+"DDX": 15,
+"Random Offset": 15,
+"DDY": 15
+},
+"TextureVariation_RotateNormals": {
+"Result": 15
+},
+"TwoSidedTexturing": {
+"Texture Blend Output": 15,
+"Mask": 15
+},
+"WorldCoordinate3Way": {
+"XYZ Output": 15,
+"XY": 4,
+"XZ": 4,
+"YZ": 4
+},
+"MF_OrthoHeight": {
+"Result": 15
+},
+"GetAmbientCubemapIntensity": {
+"AmbientCubemapIntensity": 15
+},
+"GetAmbientCubemapTint": {
+"AmbientCubemapTint": 8
+},
+"MatLayerBlend_AddWorldPositionOffset": {
+"Blended Material": 2048
+},
+"MatLayerBlend_AO": {
+"Blended Material": 2048
+},
+"MatLayerBlend_BakedNormal": {
+"Blended Material": 2048
+},
+"MatLayerBlend_BakedNormal_SimpleAdd": {
+"Blended Material": 2048
+},
+"MatLayerBlend_BlendAngleCorrectedNormals": {
+"Blended Material": 2048
+},
+"MatLayerBlend_BreakBaseColor": {
+"BaseColor": 15
+},
+"MatLayerBlend_BreakNormal": {
+"Normal": 15
+},
+"MatLayerBlend_Decal": {
+"Blended Material": 2048
+},
+"MatLayerBlend_Decal_UV3": {
+"Blended Material": 2048
+},
+"MatLayerBlend_Displacement": {
+"Blended Material": 2048
+},
+"MatLayerBlend_Emissive": {
+"Blended Material": 2048
+},
+"MatLayerBlend_LightmassReplace": {
+"Blended Material": 2048
+},
+"MatLayerBlend_ModulateRoughness": {
+"Blended Material": 2048
+},
+"MatLayerBlend_ModulateSpecular": {
+"Blended Material": 2048
+},
+"MatLayerBlend_Multiply": {
+"Blended Material": 2048
+},
+"MatLayerBlend_MultiplyBaseColor": {
+"Blended Material": 2048
+},
+"MatLayerBlend_NormalBlend": {
+"Blended Material": 2048
+},
+"MatLayerBlend_NormalFlatten": {
+"Blended Material": 2048
+},
+"MatLayerBlend_OverrideBaseColor": {
+"Blended Material": 2048
+},
+"MatLayerBlend_OverrideDisplacement": {
+"Blended Material": 2048
+},
+"MatLayerBlend_OverrideMetalness": {
+"Blended Material": 2048
+},
+"MatLayerBlend_OverrideOpacity": {
+"Blended Material": 2048
+},
+"MatLayerBlend_OverrideOpacityMask": {
+"Blended Material": 2048
+},
+"MatLayerBlend_OverrideSubSurface": {
+"Blended Material": 2048
+},
+"MatLayerBlend_OverrideWorldPositionOffset": {
+"Blended Material": 2048
+},
+"MatLayerBlend_ReplaceNormals": {
+"Result": 2048
+},
+"MatLayerBlend_RoughnessOverride": {
+"Blended Material": 2048
+},
+"MatLayerBlend_SeparateNormalandColorClamps": {
+"Blended Material": 2048,
+"Displacement": 133135
+},
+"MatLayerBlend_Simple": {
+"Blended Material": 2048
+},
+"MatLayerBlend_Stain": {
+"Blended Material": 2048
+},
+"MatLayerBlend_Standard": {
+"Blended Material": 2048
+},
+"MatLayerBlend_StandardWithDisplacement": {
+"Blended Material": 2048,
+"Displacement": 15
+},
+"MatLayerBlend_StandardWithMaskEdgeTint": {
+"Blended Material": 2048,
+"Displacement": 15
+},
+"MatLayerBlend_TenLayerBlend": {
+"Blended Material": 15
+},
+"MatLayerBlend_Tint": {
+"Blended Material": 2048
+},
+"MatLayerBlend_TintAllChannels": {
+"Blended Material": 2048
+},
+"MatLayerBlend_TopNormal": {
+"Blended Material": 2048
+},
+"ML_ExampleMaterialLayer": {
+"Result": 2048
+},
+"MF_SchlickApprox1": {
+"Result": 15
+},
+"MF_SchlickInternal1": {
+"Result": 15
+},
+"MF_SmoothMin": {
+"SmoothMin": 1024
+},
+"MF_SmoothMax": {
+"SmoothMax": 15
+},
+"MF_SmoothMin1": {
+"SmoothMin": 1024
+},
+"MF_SmoothMax1": {
+"SmoothMax": 15
+},
+"SMF_Coated": {
+"Result": 131072
+},
+"SMF_GlintConversion": {
+"OutDensity": 1024
+},
+"SMF_UE4Legacy": {
+"Result": 131072
+},
+"SMF_UE4Unlit": {
+"Result": 131072
+},
+"Substrate-FlipFlop": {
+"Result": 4,
+"LerpFactor": 15
+},
+"Substrate-Rotation-To-Tangent": {
+"Tangent": 4
+},
+"Substrate-View-Dependent-Coverage": {
+"Thickness": 15,
+"Coverage": 15
+},
+"GetSlatePost0": {
+"RGB": 4,
+"RGBA": 8,
+"LinearRGB": 15,
+"LinearRGBA": 15
+},
+"GetSlatePost1": {
+"RGB": 4,
+"RGBA": 8,
+"LinearRGB": 15,
+"LinearRGBA": 15
+},
+"GetSlatePost2": {
+"RGB": 4,
+"RGBA": 8,
+"LinearRGB": 15,
+"LinearRGBA": 15
+},
+"GetSlatePost3": {
+"RGB": 4,
+"RGBA": 8,
+"LinearRGB": 15,
+"LinearRGBA": 15
+},
+"GetSlatePost4": {
+"RGB": 4,
+"RGBA": 8,
+"LinearRGB": 15,
+"LinearRGBA": 15
+},
+"GetUserInterfaceUV": {
+"9-Slice UV": 15,
+"Tiling": 15,
+"9-Slice UV (No Tiling)": 15,
+"Pixel Size": 15,
+"Normalized UV": 15
+},
+"MF_UI_CursorPosition": {
+"Result": 2
+}
+}

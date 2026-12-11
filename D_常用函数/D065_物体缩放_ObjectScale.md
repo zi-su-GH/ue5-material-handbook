@@ -2,7 +2,7 @@
 
 > 路径 `/Engine/Functions/Engine_MaterialFunctions02/WorldPositionOffset/V2/ObjectScale`
 > 目录 `Engine_MaterialFunctions02/WorldPositionOffset/V2` · 0 入 4 出 · 15 个内部节点
-> 引擎描述：Returns the object's XYZ scale together and seperately.This is not compatible with the pixel shader.
+> 引擎描述：返回物体的 XYZ 缩放，合在一起和分开都有。不能在像素着色器里用。
 > 入选依据：入度 9
 
 ---
@@ -17,12 +17,12 @@
 
 ## 3. 输出引脚（实读）
 
-| 引脚 | 来源 | 说明 |
-|---|---|---|
-| `Scale XYZ` | `AppendVector#9` | Returns a float3 value that is equal to the objects XYZ scale. This is not compatible with the pixel shader. |
-| `Scale X` | `MaterialFunctionCall#12` | Returns a scalar value that is equal to the object's X-scale. This is not compatible with the pixel shader. |
-| `Scale Y` | `MaterialFunctionCall#13` | Returns a scalar value that is equal to the object's Y-scale. This is not compatible with the pixel shader. |
-| `Scale Z` | `MaterialFunctionCall#14` | Returns a scalar value that is equal to the object's Z-scale. This is not compatible with the pixel shader. |
+| 引脚 | 类型 | 来源 | 说明 |
+|---|---|---|---|
+| `Scale XYZ` | Float（任意） | `AppendVector#9` | 返回等于物体 XYZ 缩放的 float3。不能在像素着色器里用。 |
+| `Scale X` | Float（任意） | `MaterialFunctionCall#12` | 返回等于物体 X 轴缩放的标量。不能在像素着色器里用。 |
+| `Scale Y` | Float（任意） | `MaterialFunctionCall#13` | 返回等于物体 Y 轴缩放的标量。不能在像素着色器里用。 |
+| `Scale Z` | Float（任意） | `MaterialFunctionCall#14` | 返回等于物体 Z 轴缩放的标量。不能在像素着色器里用。 |
 
 ## 4. 内部结构
 

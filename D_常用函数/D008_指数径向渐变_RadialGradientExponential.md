@@ -2,7 +2,7 @@
 
 > 路径 `/Engine/Functions/Engine_MaterialFunctions01/Gradient/RadialGradientExponential`
 > 目录 `Engine_MaterialFunctions01/Gradient` · 5 入 1 出 · 24 个内部节点
-> 引擎描述：Creates a radial gradient using the input UV coordinates and applies exponential density with specified density.
+> 引擎描述：用输入 UV 做径向渐变，按指定密度做指数衰减。
 > 入选依据：目录 Gradient 全收
 
 ---
@@ -17,17 +17,17 @@
 
 | 引脚 | 类型 | 默认 | 内部去向 | 说明 |
 |---|---|---|---|---|
-| `UVs` | Vector2 | — | `Distance`.A、`Divide#0`.A | Position in UV space |
-| `CenterPosition` | Vector2 | — | `Distance`.B | Position in UV space |
-| `Radius` | Scalar | — | `Multiply#29`.A、`Multiply#29`.B、`Divide#0`.B 等 4 处 | Radius in fraction of UV Space |
+| `UVs` | Vector2 | — | `Distance`.A、`Divide#0`.A | UV 空间里的位置。 |
+| `CenterPosition` | Vector2 | — | `Distance`.B | UV 空间里的位置。 |
+| `Radius` | Scalar | — | `Multiply#29`.A、`Multiply#29`.B、`Divide#0`.B 等 4 处 | 半径，按 UV 空间的比例。 |
 | `Density` | Scalar | — | `MaterialFunctionCall#37`.Density、`MaterialFunctionCall#38`.Density | — |
 | `Invert Density` | Static_Bool | — | `StaticSwitch`.Value | — |
 
 ## 3. 输出引脚（实读）
 
-| 引脚 | 来源 |
-|---|---|
-| `RadialGradientExponential` | `StaticSwitch` |
+| 引脚 | 类型 | 来源 |
+|---|---|---|
+| `RadialGradientExponential` | Unknown | `StaticSwitch` |
 
 ## 4. 内部结构
 

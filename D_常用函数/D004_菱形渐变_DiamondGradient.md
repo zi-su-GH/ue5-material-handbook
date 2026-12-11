@@ -2,7 +2,7 @@
 
 > 路径 `/Engine/Functions/Engine_MaterialFunctions01/Gradient/DiamondGradient`
 > 目录 `Engine_MaterialFunctions01/Gradient` · 1 入 1 出 · 15 个内部节点
-> 引擎描述：Uses UV Channel 0 to generate a Diamond Gradient
+> 引擎描述：用 UV0 生成菱形渐变。
 > 入选依据：目录 Gradient 全收
 
 ---
@@ -17,13 +17,13 @@ UV0 上的菱形渐变。四个角是 1，中心到边中点线性下降。做�
 
 | 引脚 | 类型 | 默认 | 内部去向 | 说明 |
 |---|---|---|---|---|
-| `Falloff` | Scalar | — | `Power`.Exp | Power Exponent for the Diamond |
+| `Falloff` | Scalar | — | `Power`.Exp | 菱形的幂次。 |
 
 ## 3. 输出引脚（实读）
 
-| 引脚 | 来源 |
-|---|---|
-| `DiamondGradient` | `Power` |
+| 引脚 | 类型 | 来源 |
+|---|---|---|
+| `DiamondGradient` | Float（任意） | `Power` |
 
 ## 4. 内部结构
 

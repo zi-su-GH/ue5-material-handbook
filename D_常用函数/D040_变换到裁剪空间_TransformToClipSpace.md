@@ -2,7 +2,7 @@
 
 > 路径 `/Engine/Functions/Engine_MaterialFunctions02/Math/TransformToClipSpace`
 > 目录 `Engine_MaterialFunctions02/Math` · 1 入 1 出 · 7 个内部节点
-> 引擎描述：Transforms a world position into clip space (render buffer uv space).
+> 引擎描述：把世界坐标转到裁剪空间（渲染缓冲的 UV 空间）。
 > 入选依据：入度 3
 
 ---
@@ -21,9 +21,9 @@
 
 ## 3. 输出引脚（实读）
 
-| 引脚 | 来源 |
-|---|---|
-| `Result` | `Divide` |
+| 引脚 | 类型 | 来源 |
+|---|---|---|
+| `Result` | Float（任意） | `Divide` |
 
 ## 4. 内部结构
 

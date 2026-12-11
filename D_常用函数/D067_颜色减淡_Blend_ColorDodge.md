@@ -2,7 +2,7 @@
 
 > 路径 `/Engine/Functions/Engine_MaterialFunctions03/Blends/Blend_ColorDodge`
 > 目录 `Engine_MaterialFunctions03/Blends` · 2 入 1 出 · 7 个内部节点
-> 引擎描述：Divides the Base texture by the inverted Blend texture.
+> 引擎描述：底色除以取反后的混合色。
 > 入选依据：目录 Blends 全收
 
 ---
@@ -17,14 +17,14 @@
 
 | 引脚 | 类型 | 默认 | 内部去向 | 说明 |
 |---|---|---|---|---|
-| `Base` | Vector3 | — | `Divide`.A | Base texture input |
-| `Blend` | Vector3 | — | `OneMinus` | Blend texture input |
+| `Base` | Vector3 | — | `Divide`.A | 底色贴图输入。 |
+| `Blend` | Vector3 | — | `OneMinus` | 混合贴图输入。 |
 
 ## 3. 输出引脚（实读）
 
-| 引脚 | 来源 | 说明 |
-|---|---|---|
-| `Result` | `Divide` | Divides the Base texture by the inverted Blend texture. |
+| 引脚 | 类型 | 来源 | 说明 |
+|---|---|---|---|
+| `Result` | Float（任意） | `Divide` | 底色除以取反后的混合色。 |
 
 ## 4. 内部结构
 

@@ -2,7 +2,7 @@
 
 > 路径 `/Engine/Functions/Substrate/Substrate-IOR-To-F0`
 > 目录 `Substrate` · 1 入 1 出 · 3 个内部节点
-> 引擎描述：Convert a dieletric IOR into a F0 value.
+> 引擎描述：把电介质的 IOR 转成 F0。
 > 入选依据：入度 6
 
 ---
@@ -21,9 +21,9 @@
 
 ## 3. 输出引脚（实读）
 
-| 引脚 | 来源 | 说明 |
-|---|---|---|
-| `F0` | `Custom` | F0 value based on input IOR |
+| 引脚 | 类型 | 来源 | 说明 |
+|---|---|---|---|
+| `F0` | Float（任意） | `Custom` | 由输入 IOR 算出的 F0。 |
 
 ## 4. 内部结构
 

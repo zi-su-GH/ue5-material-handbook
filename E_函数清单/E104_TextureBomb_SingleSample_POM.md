@@ -26,10 +26,10 @@
 
 ## 3. 输出引脚（实读）
 
-| 引脚 |
-|---|
-| `UVs` |
-| `Texture Sample` |
+| 引脚 | 类型 |
+|---|---|
+| `UVs` | Float（任意） |
+| `Texture Sample` | Unknown |
 
 ## 4. 内部构成
 

@@ -2,7 +2,7 @@
 
 > 路径 `/Engine/Functions/Engine_MaterialFunctions03/Blends/Lerp_ScratchGrime2`
 > 目录 `Engine_MaterialFunctions03/Blends` · 5 入 1 出 · 10 个内部节点
-> 引擎描述：Use to creat Material layers that have scratches and grime
+> 引擎描述：用来做带划痕和污渍的材质层。
 > 入选依据：目录 Blends 全收
 
 ---
@@ -25,9 +25,9 @@
 
 ## 3. 输出引脚（实读）
 
-| 引脚 | 来源 |
-|---|---|
-| `Result` | `LinearInterpolate#5` |
+| 引脚 | 类型 | 来源 |
+|---|---|---|
+| `Result` | Float（任意） | `LinearInterpolate#5` |
 
 ## 4. 内部结构
 

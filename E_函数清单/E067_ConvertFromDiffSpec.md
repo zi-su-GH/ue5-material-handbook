@@ -21,11 +21,11 @@
 
 ## 3. 输出引脚（实读）
 
-| 引脚 |
-|---|
-| `BaseColor` |
-| `Metallic` |
-| `Specular` |
+| 引脚 | 类型 |
+|---|---|
+| `BaseColor` | Float（任意） |
+| `Metallic` | Float（任意） |
+| `Specular` | Float（任意） |
 
 ## 4. 内部构成
 

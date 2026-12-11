@@ -18,11 +18,11 @@
 
 ## 3. 输出引脚（实读）
 
-| 引脚 |
-|---|
-| `Local Bounds Minimum` |
-| `Local Bounds Max` |
-| `Local Bounds Size` |
+| 引脚 | 类型 |
+|---|---|
+| `Local Bounds Minimum` | Vector3 |
+| `Local Bounds Max` | Vector3 |
+| `Local Bounds Size` | Float（任意） |
 
 ## 4. 内部构成
 

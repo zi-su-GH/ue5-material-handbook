@@ -2,7 +2,7 @@
 
 > 路径 `/Engine/Functions/Engine_MaterialFunctions02/Math/TimeWithSpeedVariable`
 > 目录 `Engine_MaterialFunctions02/Math` · 2 入 2 出 · 7 个内部节点
-> 引擎描述：Time multiplied by speed with an option to use the remainder or time itself.
+> 引擎描述：时间乘速度，可选取余数还是用原始时间。
 > 入选依据：入度 14
 
 ---
@@ -22,10 +22,10 @@
 
 ## 3. 输出引脚（实读）
 
-| 引脚 | 来源 |
-|---|---|
-| `Time` | `Multiply` |
-| `Frac Time` | `Frac` |
+| 引脚 | 类型 | 来源 |
+|---|---|---|
+| `Time` | Float（任意） | `Multiply` |
+| `Frac Time` | Float（任意） | `Frac` |
 
 ## 4. 内部结构
 

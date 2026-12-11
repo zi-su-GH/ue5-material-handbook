@@ -2,7 +2,7 @@
 
 > 路径 `/Engine/Functions/Engine_MaterialFunctions02/Utility/CameraDirectionVector`
 > 目录 `Engine_MaterialFunctions02/Utility` · 0 入 1 出 · 3 个内部节点
-> 引擎描述：World space vector of the camera direction.
+> 引擎描述：相机朝向的世界空间向量。
 > 入选依据：入度 10
 
 ---
@@ -17,9 +17,9 @@
 
 ## 3. 输出引脚（实读）
 
-| 引脚 | 来源 |
-|---|---|
-| `Result` | `Transform` |
+| 引脚 | 类型 | 来源 |
+|---|---|---|
+| `Result` | Float（任意） | `Transform` |
 
 ## 4. 内部结构
 

@@ -8,7 +8,7 @@
 
 Similar to fmod with support for negative floats : returns a value between 0 and Wrap
 
-> 以上是引擎写在函数资产上的原文，实读。
+> 引擎写在函数资产上的原文，尚未翻译。
 
 这个函数在材质函数菜单里可以直接拖出。
 
@@ -23,9 +23,9 @@ Similar to fmod with support for negative floats : returns a value between 0 and
 
 ## 3. 输出引脚（实读）
 
-| 引脚 | 说明 |
-|---|---|
-| `Result` | Wrapped around value |
+| 引脚 | 类型 | 说明 |
+|---|---|---|
+| `Result` | Float（任意） | Wrapped around value |
 
 ## 4. 内部构成
 
@@ -33,4 +33,4 @@ Similar to fmod with support for negative floats : returns a value between 0 and
 
 ---
 
-*引脚、默认值、描述、节点数实读于 UE 5.8.4 · 引擎原文*
+*引脚、默认值、描述、节点数实读于 UE 5.8.4 · 引擎原文（英文）*

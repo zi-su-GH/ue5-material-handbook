@@ -2,7 +2,7 @@
 
 > 路径 `/Engine/Functions/Engine_MaterialFunctions03/Texturing/TextureVariation`
 > 目录 `Engine_MaterialFunctions03/Texturing` · 9 入 5 出 · 119 个内部节点
-> 引擎描述：Gives Texture UV variation that can be used to break up tiling of repetitive textures. It is designed to use displacement maps to create an intersection based on height, and then does a temporal dither. This avoids needing to pass in every texture to be randomized as a texture object and instead the "Shifted UVs" output can be used for regular texture samples. Make sure to set texture samples to MipValueMode: Derivative. Additional Parameters such as Dithering and Scale Variance can be adjusted by creating a material instance of this material.
+> 引擎描述：给贴图 UV 加变化，打破重复平铺的规律。用位移图按高度做交界，再做时域抖动。这样不用把每张贴图都当参数传进来，把 Shifted UVs 接到普通采样节点上就行。采样节点必须设 MipValueMode: Derivative。抖动、缩放变化等参数可以在材质实例里调。
 > 入选依据：用户指定（Texturing 目录 119 节点，expose 可拖出）
 
 ---
@@ -17,25 +17,25 @@
 
 | 引脚 | 类型 | 默认 | 内部去向 | 说明 |
 |---|---|---|---|---|
-| `Heightmap` | Texture2D | — | `Reroute#6` | This should contain a Texture Object with a Displacement map. Make sure to specify the Height Channel to match your texture. |
-| `UVs` | Vector2 | — | 输出 `Raw UVs`、`Divide#0`.A | The base input UVs |
-| `Variation Scale` | Scalar | — | `Divide#0`.B | This is how large the variation pattern should be relative to the base texture. |
-| `Variation Levels` | Scalar | — | `Multiply#5`.B | This inputs allows you to change how many random variation bands there are. |
-| `Heightmap Influence` | Scalar | — | `Multiply#7`.A | How much the displacement affects the blend edge location. |
-| `Mask Channel` | Vector4 | — | `DotProduct`.B | Which channel to use |
-| `Random Rotation and Scale` | Static_Bool | — | `StaticSwitch#0`.Value、`StaticSwitch#1`.Value | Whether to randomly rotate the texture samples. When enabled, this can cause issues with anisotropic Mip Maps. If this causes issues, consider using the function "Compute Mip Level" as an alternative to DDX,DDY. |
-| `Use Dither` | Static_Bool | — | `StaticSwitch#2`.Value | Enabling Dither uses a pattern to alternate between layers in a way that Temporal Anti Aliasing can smooth out. |
-| `HQ Edge Comparison` | Static_Bool | — | `StaticSwitch#3`.Value | Reads a second displacement sample so that at cell boundaries, both heights will be used when making a height comparison for a more accurate intersection. When false, only one displacement value is used. |
+| `Heightmap` | Texture2D | — | `Reroute#6` | 这里放位移图。记得把高度通道设成和你贴图一致的。 |
+| `UVs` | Vector2 | — | 输出 `Raw UVs`、`Divide#0`.A | 基础 UV。 |
+| `Variation Scale` | Scalar | — | `Divide#0`.B | 变化图案相对基础贴图的大小。 |
+| `Variation Levels` | Scalar | — | `Multiply#5`.B | 随机变化带的数量。 |
+| `Heightmap Influence` | Scalar | — | `Multiply#7`.A | 位移对交界位置的影响程度。 |
+| `Mask Channel` | Vector4 | — | `DotProduct`.B | 用哪个通道。 |
+| `Random Rotation and Scale` | Static_Bool | — | `StaticSwitch#0`.Value、`StaticSwitch#1`.Value | 是否随机旋转采样。开启后可能和各向异性 mip 冲突，遇到问题改用 Compute Mip Level。 |
+| `Use Dither` | Static_Bool | — | `StaticSwitch#2`.Value | 开启后用图案在两层间交替，由 TAA 抹平。 |
+| `HQ Edge Comparison` | Static_Bool | — | `StaticSwitch#3`.Value | 多读一次位移采样，让格子边界处两个高度都参与比较，交界更准。关时只用一个位移值。 |
 
 ## 3. 输出引脚（实读）
 
-| 引脚 | 来源 | 说明 |
-|---|---|---|
-| `Shifted UVs` | `ComponentMask#10` | The randomly shifted UVs. Plug this pin into your texture UVs. |
-| `Raw UVs` | 输入 `UVs` | To fix mip map artifacts, set your texture samples to MipValueMode: Derivative and use DDX, DDY from this Raw UVs pin. This will ensure the mip maps are calculated from clean unmodified UVs. |
-| `DDX` | `DDX#0` | — |
-| `Random Offset` | `LinearInterpolate#7` | This is the random UV offset given to each random sample. The B channel contains the raondom Rotation used to fix up Normals. |
-| `DDY` | `DDY#0` | — |
+| 引脚 | 类型 | 来源 | 说明 |
+|---|---|---|---|
+| `Shifted UVs` | Float（任意） | `ComponentMask#10` | 随机偏移后的 UV，接到你的贴图采样 UV 上。 |
+| `Raw UVs` | Vector2 | 输入 `UVs` | 修 mip 瑕疵：采样节点设 MipValueMode = Derivative，DDX/DDY 接这里。这样 mip 用未偏移的干净 UV 算。 |
+| `DDX` | Float（任意） | `DDX#0` | — |
+| `Random Offset` | Float（任意） | `LinearInterpolate#7` | 每次随机采样的 UV 偏移量。B 通道存的是修正法线用的随机旋转角。 |
+| `DDY` | Float（任意） | `DDY#0` | — |
 
 ## 4. 内部结构
 

@@ -2,7 +2,7 @@
 
 > 路径 `/Engine/Functions/Engine_MaterialFunctions02/ms_PivotPainter2_UnpackIntegerAsFloat`
 > 目录 `Engine_MaterialFunctions02` · 1 入 1 出 · 3 个内部节点
-> 引擎描述：Decodes Pivot Painter Integer As Float Data
+> 引擎描述：解码 Pivot Painter 里「整数存成浮点」的数据。
 > 入选依据：入度 3
 
 ---
@@ -21,9 +21,9 @@ Pivot Painter 2 配套：把打包进整数的浮点数据还原出来，读贴�
 
 ## 3. 输出引脚（实读）
 
-| 引脚 | 来源 |
-|---|---|
-| `Result` | `Custom` |
+| 引脚 | 类型 | 来源 |
+|---|---|---|
+| `Result` | Float（任意） | `Custom` |
 
 ## 4. 内部结构
 

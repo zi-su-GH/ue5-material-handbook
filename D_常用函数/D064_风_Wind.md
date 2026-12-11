@@ -2,7 +2,7 @@
 
 > 路径 `/Engine/Functions/Engine_MaterialFunctions02/WorldPositionOffset/Wind`
 > 目录 `Engine_MaterialFunctions02/WorldPositionOffset` · 1 入 4 出 · 12 个内部节点
-> 引擎描述：Seperate outputs for wind strength, speed multiplied by time and a normalized wind vector.
+> 引擎描述：分别输出风力、速度乘时间、归一化风向。
 > 入选依据：入度 2
 
 ---
@@ -17,16 +17,16 @@
 
 | 引脚 | 类型 | 默认 | 内部去向 | 说明 |
 |---|---|---|---|---|
-| `WindActor` | Vector4 | — | `ComponentMask#18`、`ComponentMask#19`、输出 `WindActor` | Needs tp be replaced with the wind actor when it becomes available |
+| `WindActor` | Vector4 | — | `ComponentMask#18`、`ComponentMask#19`、输出 `WindActor` | 有风 Actor 之后要换成它。 |
 
 ## 3. 输出引脚（实读）
 
-| 引脚 | 来源 | 说明 |
-|---|---|---|
-| `Normalized Wind Vector` | `Normalize` | Normalize Wind Vector |
-| `Wind Strength` | `Distance` | Returns wind strength. The magnitude of the wind vector found by calculating distance from the wind vector to 0. |
-| `WindSpeed` | `Multiply` | Wind speed multiplied by time. |
-| `WindActor` | 输入 `WindActor` | Standard WindActor node. |
+| 引脚 | 类型 | 来源 | 说明 |
+|---|---|---|---|
+| `Normalized Wind Vector` | Float（任意） | `Normalize` | 归一化风向。 |
+| `Wind Strength` | Float（任意） | `Distance` | 返回风力，即风向向量到 0 的距离。 |
+| `WindSpeed` | Float（任意） | `Multiply` | 风速乘时间。 |
+| `WindActor` | Vector4 | 输入 `WindActor` | 标准 WindActor 节点。 |
 
 ## 4. 内部结构
 

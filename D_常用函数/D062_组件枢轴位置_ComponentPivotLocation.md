@@ -2,7 +2,7 @@
 
 > 路径 `/Engine/Functions/Engine_MaterialFunctions02/WorldPositionOffset/ComponentPivotLocation`
 > 目录 `Engine_MaterialFunctions02/WorldPositionOffset` · 0 入 1 出 · 3 个内部节点
-> 引擎描述：Returns the world position of the components origin.
+> 引擎描述：返回组件原点的世界坐标。
 > 入选依据：入度 4
 
 ---
@@ -17,9 +17,9 @@
 
 ## 3. 输出引脚（实读）
 
-| 引脚 | 来源 |
-|---|---|
-| `Result` | `TransformPosition` |
+| 引脚 | 类型 | 来源 |
+|---|---|---|
+| `Result` | Float（任意） | `TransformPosition` |
 
 ## 4. 内部结构
 

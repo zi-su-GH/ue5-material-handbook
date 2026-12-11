@@ -23,10 +23,10 @@
 
 ## 3. 输出引脚（实读）
 
-| 引脚 | 说明 |
-|---|---|
-| `Result` | The resulting specular color. |
-| `LerpFactor` | The linear interpolation factor used to interpolate facing and tangent colors. |
+| 引脚 | 类型 | 说明 |
+|---|---|---|
+| `Result` | Vector3 | The resulting specular color. |
+| `LerpFactor` | Float（任意） | The linear interpolation factor used to interpolate facing and tangent colors. |
 
 ## 4. 内部构成
 

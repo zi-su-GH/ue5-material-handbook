@@ -8,7 +8,7 @@
 
 Uses positions offset in a tetrahedral pattern to compute 3D derivatives. Evaluate the same 3D function at each offset position produced by this function, then feed the resulting values into Compute3DDeriv.
 
-> 以上是引擎写在函数资产上的原文，实读。
+> 引擎写在函数资产上的原文，尚未翻译。
 
 这个函数在材质函数菜单里可以直接拖出。
 
@@ -23,12 +23,12 @@ Uses positions offset in a tetrahedral pattern to compute 3D derivatives. Evalua
 
 ## 3. 输出引脚（实读）
 
-| 引脚 | 说明 |
-|---|---|
-| `Offset1` | First offset position for computing 3D derivatives. |
-| `Offset2` | Second offset position for computing 3D derivatives. |
-| `Offset3` | Third offset position for computing 3D derivatives. |
-| `Offset4` | Fourth offset position for computing 3D derivatives. |
+| 引脚 | 类型 | 说明 |
+|---|---|---|
+| `Offset1` | Float（任意） | First offset position for computing 3D derivatives. |
+| `Offset2` | Float（任意） | Second offset position for computing 3D derivatives. |
+| `Offset3` | Float（任意） | Third offset position for computing 3D derivatives. |
+| `Offset4` | Float（任意） | Fourth offset position for computing 3D derivatives. |
 
 ## 4. 内部构成
 
@@ -36,4 +36,4 @@ Uses positions offset in a tetrahedral pattern to compute 3D derivatives. Evalua
 
 ---
 
-*引脚、默认值、描述、节点数实读于 UE 5.8.4 · 引擎原文*
+*引脚、默认值、描述、节点数实读于 UE 5.8.4 · 引擎原文（英文）*

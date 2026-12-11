@@ -8,7 +8,7 @@
 
 Use this function within the world position offset input to align plane meshes with the screen at any location.
 
-> 以上是引擎写在函数资产上的原文，实读。
+> 引擎写在函数资产上的原文，尚未翻译。
 
 这个函数在材质函数菜单里可以直接拖出。
 
@@ -26,10 +26,10 @@ Use this function within the world position offset input to align plane meshes w
 
 ## 3. 输出引脚（实读）
 
-| 引脚 | 说明 |
-|---|---|
-| `World position offset` | Plug this into the world position offset input. Please note that world position is already subtracted from the output. |
-| `Normals` | This will output transformed tangent space normals. |
+| 引脚 | 类型 | 说明 |
+|---|---|---|
+| `World position offset` | Unknown | Plug this into the world position offset input. Please note that world position is already subtracted from the output. |
+| `Normals` | Float（任意） | This will output transformed tangent space normals. |
 
 ## 4. 内部构成
 
@@ -37,4 +37,4 @@ Use this function within the world position offset input to align plane meshes w
 
 ---
 
-*引脚、默认值、描述、节点数实读于 UE 5.8.4 · 引擎原文*
+*引脚、默认值、描述、节点数实读于 UE 5.8.4 · 引擎原文（英文）*

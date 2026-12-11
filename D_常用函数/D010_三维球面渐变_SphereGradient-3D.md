@@ -2,7 +2,7 @@
 
 > 路径 `/Engine/Functions/Engine_MaterialFunctions01/Gradient/SphereGradient-3D`
 > 目录 `Engine_MaterialFunctions01/Gradient` · 6 入 3 出 · 82 个内部节点
-> 引擎描述：Generates a gradient representing the depth of a shere centered on the desired point.
+> 引擎描述：生成一个渐变，表示以指定点为中心的球体深度。
 > 入选依据：目录 Gradient 全收
 
 ---
@@ -20,17 +20,17 @@
 | `Location` | Vector3 | — | `Add#37`.A | — |
 | `Offset` | Vector3 | — | `Add#37`.B | — |
 | `Radius` | Scalar | — | `Multiply#50`.A、`Multiply#50`.B、`Multiply#52`.A 等 5 处 | — |
-| `Calculate Camera Inside` | Static_Bool | — | `StaticSwitch#1`.Value、`StaticSwitch#6`.Value | Extra calculations need to be done to calculate sphere intersection when the camera is inside and use real world depths for intersection. |
-| `Depth Biased Alpha` | Static_Bool | — | `StaticSwitch#5`.Value | Extra calculations need to be done to calculate sphere intersection when the camera is inside, so enable only when needed. |
-| `FadeDistance` | Scalar | — | `Divide#7`.B | Extra calculations need to be done to calculate sphere intersection when the camera is inside, so enable only when needed. |
+| `Calculate Camera Inside` | Static_Bool | — | `StaticSwitch#1`.Value、`StaticSwitch#6`.Value | 相机在内部且要用真实世界深度求交时，需要多做计算。 |
+| `Depth Biased Alpha` | Static_Bool | — | `StaticSwitch#5`.Value | 相机在球体内部时要多做计算才能求交，只在需要时开。 |
+| `FadeDistance` | Scalar | — | `Divide#7`.B | 相机在球体内部时要多做计算才能求交，只在需要时开。 |
 
 ## 3. 输出引脚（实读）
 
-| 引脚 | 来源 |
-|---|---|
-| `Result 0-1` | `Multiply#0` |
-| `Result Diameter` | `Multiply#1` |
-| `Result Radius` | `Multiply#3` |
+| 引脚 | 类型 | 来源 |
+|---|---|---|
+| `Result 0-1` | Float（任意） | `Multiply#0` |
+| `Result Diameter` | Float（任意） | `Multiply#1` |
+| `Result Radius` | Float（任意） | `Multiply#3` |
 
 ## 4. 内部结构
 

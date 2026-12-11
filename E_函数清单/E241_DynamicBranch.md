@@ -8,7 +8,7 @@
 
 The code connected to the "Color Input 1" will be executed if the alpha is greater than 0 and the "Color Input 0" input code will be evaluated  if the alpha is 0. Dynamic branches are best used when masking 20 or more instructions or a texture sample.
 
-> 以上是引擎写在函数资产上的原文，实读。
+> 引擎写在函数资产上的原文，尚未翻译。
 
 这个函数在材质函数菜单里可以直接拖出。
 
@@ -24,9 +24,9 @@ The code connected to the "Color Input 1" will be executed if the alpha is great
 
 ## 3. 输出引脚（实读）
 
-| 引脚 |
-|---|
-| `Result` |
+| 引脚 | 类型 |
+|---|---|
+| `Result` | Unknown |
 
 ## 4. 内部构成
 
@@ -34,4 +34,4 @@ The code connected to the "Color Input 1" will be executed if the alpha is great
 
 ---
 
-*引脚、默认值、描述、节点数实读于 UE 5.8.4 · 引擎原文*
+*引脚、默认值、描述、节点数实读于 UE 5.8.4 · 引擎原文（英文）*

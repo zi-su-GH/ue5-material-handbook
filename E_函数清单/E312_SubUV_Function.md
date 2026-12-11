@@ -8,7 +8,7 @@
 
 Allows SubUV blending of multiple texture frames in a single texture
 
-> 以上是引擎写在函数资产上的原文，实读。
+> 引擎写在函数资产上的原文，尚未翻译。
 
 这个函数在材质函数菜单里可以直接拖出。
 
@@ -25,11 +25,11 @@ Allows SubUV blending of multiple texture frames in a single texture
 
 ## 3. 输出引脚（实读）
 
-| 引脚 |
-|---|
-| `RGB` |
-| `Alpha` |
-| `UVs` |
+| 引脚 | 类型 |
+|---|---|
+| `RGB` | Float（任意） |
+| `Alpha` | Float（任意） |
+| `UVs` | Vector2 |
 
 ## 4. 内部构成
 
@@ -37,4 +37,4 @@ Allows SubUV blending of multiple texture frames in a single texture
 
 ---
 
-*引脚、默认值、描述、节点数实读于 UE 5.8.4 · 引擎原文*
+*引脚、默认值、描述、节点数实读于 UE 5.8.4 · 引擎原文（英文）*

@@ -2,7 +2,7 @@
 
 > 路径 `/Engine/Functions/Engine_MaterialFunctions02/Utility/VectorToRadialValue`
 > 目录 `Engine_MaterialFunctions02/Utility` · 2 入 3 出 · 28 个内部节点
-> 引擎描述：The input coordinates or vector will be transformed into radial coordinates. In the case of a vector the angle will be output in one channel and the length of the vector in the other.
+> 引擎描述：把输入坐标或向量转成极坐标：向量时一个通道出角度，另一个出长度。
 > 入选依据：入度 5
 
 ---
@@ -17,16 +17,16 @@
 
 | 引脚 | 类型 | 默认 | 内部去向 | 说明 |
 |---|---|---|---|---|
-| `Swizzle Coordinate Output` | Static_Bool | — | `StaticSwitch`.Value | Switch the order of the channels exported from the "radial coordinates" output. |
-| `Vector or UVs` | Vector2 | — | `ComponentMask#20`、`ComponentMask#21`、`Multiply`.A 等 4 处 | Insert a vector 2 value to retrieve the vectors angle or insert uvs to retrieve radial coordinates. Note that (0,0) is not an acceptable number. |
+| `Swizzle Coordinate Output` | Static_Bool | — | `StaticSwitch`.Value | 交换「极坐标」输出里两个通道的顺序。 |
+| `Vector or UVs` | Vector2 | — | `ComponentMask#20`、`ComponentMask#21`、`Multiply`.A 等 4 处 | 接 Vector2 取角度，或接 UV 取极坐标。注意 (0,0) 不行。 |
 
 ## 3. 输出引脚（实读）
 
-| 引脚 | 来源 | 说明 |
-|---|---|---|
-| `Radial Coordinates` | `StaticSwitch` | The input coordinates or vector will be transformed into radial coordinates. In the case of a vector the angle will be output in one channel and the length of the vector in the other. |
-| `Vector Converted to Angle` | `Frac` | This will return the angle of of the input vector or a radial gradient in the case of input uvs. |
-| `Linear Distance` | `SquareRoot` | Returns the linear length of the input vector or a gradient of distances in the case of uvs. |
+| 引脚 | 类型 | 来源 | 说明 |
+|---|---|---|---|
+| `Radial Coordinates` | Unknown | `StaticSwitch` | 把输入坐标或向量转成极坐标：向量时一个通道出角度，另一个出长度。 |
+| `Vector Converted to Angle` | Float（任意） | `Frac` | 输入向量时返回角度；输入 UV 时返回径向渐变。 |
+| `Linear Distance` | Float（任意） | `SquareRoot` | 输入向量时返回长度；输入 UV 时返回距离渐变。 |
 
 ## 4. 内部结构
 

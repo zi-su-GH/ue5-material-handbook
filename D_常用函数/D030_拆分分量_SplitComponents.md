@@ -21,12 +21,12 @@
 
 ## 3. 输出引脚（实读）
 
-| 引脚 | 来源 | 说明 |
-|---|---|---|
-| `RGB` | 输入 `Color` | Passthrough |
-| `R` | `ComponentMask#64` | — |
-| `G` | `ComponentMask#65` | — |
-| `B` | `ComponentMask#66` | — |
+| 引脚 | 类型 | 来源 | 说明 |
+|---|---|---|---|
+| `RGB` | Vector3 | 输入 `Color` | 直通。 |
+| `R` | Float（任意） | `ComponentMask#64` | — |
+| `G` | Float（任意） | `ComponentMask#65` | — |
+| `B` | Float（任意） | `ComponentMask#66` | — |
 
 ## 4. 内部结构
 

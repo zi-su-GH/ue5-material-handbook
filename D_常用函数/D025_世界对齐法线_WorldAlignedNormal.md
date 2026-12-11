@@ -2,7 +2,7 @@
 
 > 路径 `/Engine/Functions/Engine_MaterialFunctions01/Texturing/WorldAlignedNormal`
 > 目录 `Engine_MaterialFunctions01/Texturing` · 7 入 4 出 · 72 个内部节点
-> 引擎描述：Tiles a texture in worldspace
+> 引擎描述：在世界空间平铺贴图。
 > 入选依据：人工判断（已有篇目）
 
 ---
@@ -19,20 +19,20 @@
 |---|---|---|---|---|
 | `Normal` | Vector3 | — | `Transform#0` | — |
 | `TextureObject` | Texture2D | — | `TextureSample#5`.Tex、`TextureSample#0`.Tex、`TextureSample#3`.Tex 等 4 处 | — |
-| `TextureSize` | Vector3 | — | `Abs#1` | Size of texture in worldspace units |
-| `WorldSpace` | Static_Bool | — | `StaticSwitch#0`.Value、`StaticSwitch#2`.Value、`StaticSwitch#4`.Value 等 4 处 | This switch defaults to false. |
+| `TextureSize` | Vector3 | — | `Abs#1` | 贴图在世界空间里的尺寸（厘米）。 |
+| `WorldSpace` | Static_Bool | — | `StaticSwitch#0`.Value、`StaticSwitch#2`.Value、`StaticSwitch#4`.Value 等 4 处 | 这个开关默认关。 |
 | `ProjectionTransitionContrast` | Scalar | — | `MaterialFunctionCall#0`.Contrast、`MaterialFunctionCall#2`.Contrast | — |
 | `WorldPosition` | Vector3 | — | `Divide`.A、`MaterialFunctionCall#39`.World Position | — |
-| `Use High Quality Normals` | Static_Bool | — | `StaticSwitch#1`.Value、`StaticSwitch#5`.Value、`StaticSwitch#8`.Value 等 4 处 | Default is true. Adds ~ 20 instructions. |
+| `Use High Quality Normals` | Static_Bool | — | `StaticSwitch#1`.Value、`StaticSwitch#5`.Value、`StaticSwitch#8`.Value 等 4 处 | 默认开，多约 20 条指令。 |
 
 ## 3. 输出引脚（实读）
 
-| 引脚 | 来源 |
-|---|---|
-| `Z Texture` | `StaticSwitch#6` |
-| `XY Texture` | `StaticSwitch#4` |
-| `XYZ Texture` | `StaticSwitch#0` |
-| `XYZFlatTop` | `StaticSwitch#2` |
+| 引脚 | 类型 | 来源 |
+|---|---|---|
+| `Z Texture` | Unknown | `StaticSwitch#6` |
+| `XY Texture` | Unknown | `StaticSwitch#4` |
+| `XYZ Texture` | Unknown | `StaticSwitch#0` |
+| `XYZFlatTop` | Unknown | `StaticSwitch#2` |
 
 ## 4. 内部结构
 

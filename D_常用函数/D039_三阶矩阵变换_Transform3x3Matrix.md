@@ -2,7 +2,7 @@
 
 > 路径 `/Engine/Functions/Engine_MaterialFunctions02/Math/Transform3x3Matrix`
 > 目录 `Engine_MaterialFunctions02/Math` · 5 入 1 出 · 13 个内部节点
-> 引擎描述：Transform a vector into a new basis
+> 引擎描述：把向量转换到一个新基（坐标系）下。
 > 入选依据：入度 19
 
 ---
@@ -17,7 +17,7 @@
 
 | 引脚 | 类型 | 默认 | 内部去向 | 说明 |
 |---|---|---|---|---|
-| `VectorToTransform` | Vector3 | — | `MaterialFunctionCall`.Float3 | The alpha can be a 1 if the vector contains a position and a 0 if the basis contains direction. |
+| `VectorToTransform` | Vector3 | — | `MaterialFunctionCall`.Float3 | 向量装的是位置时 Alpha 给 1，装的是方向时给 0。 |
 | `BasisX` | Vector3 | — | `Multiply#56`.A | — |
 | `BasisY` | Vector3 | — | `Multiply#58`.A | — |
 | `BasisZ` | Vector3 | — | `Multiply#59`.A | — |
@@ -25,9 +25,9 @@
 
 ## 3. 输出引脚（实读）
 
-| 引脚 | 来源 |
-|---|---|
-| `Transformed Vector` | `Add#40` |
+| 引脚 | 类型 | 来源 |
+|---|---|---|
+| `Transformed Vector` | Float（任意） | `Add#40` |
 
 ## 4. 内部结构
 

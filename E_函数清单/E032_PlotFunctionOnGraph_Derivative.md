@@ -8,7 +8,7 @@
 
 Plots f(x) = y to visualize the output of another function. This version includes the derivative which requires running the function twice, once with  x + Δx as the input.
 
-> 以上是引擎写在函数资产上的原文，实读。
+> 引擎写在函数资产上的原文，尚未翻译。
 
 这个函数在材质函数菜单里可以直接拖出。
 
@@ -28,12 +28,12 @@ Plots f(x) = y to visualize the output of another function. This version include
 
 ## 3. 输出引脚（实读）
 
-| 引脚 |
-|---|
-| `f(x) = y` |
-| `d(x)` |
-| `x` |
-| `x + Δx` |
+| 引脚 | 类型 |
+|---|---|
+| `f(x) = y` | Float（任意） |
+| `d(x)` | Float（任意） |
+| `x` | Float（任意） |
+| `x + Δx` | Float（任意） |
 
 ## 4. 内部构成
 
@@ -41,4 +41,4 @@ Plots f(x) = y to visualize the output of another function. This version include
 
 ---
 
-*引脚、默认值、描述、节点数实读于 UE 5.8.4 · 引擎原文*
+*引脚、默认值、描述、节点数实读于 UE 5.8.4 · 引擎原文（英文）*

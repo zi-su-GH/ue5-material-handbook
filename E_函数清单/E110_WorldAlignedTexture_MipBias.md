@@ -6,9 +6,9 @@
 
 ## 1. 用途
 
-Tiles a texture in worldspace
+在世界空间平铺贴图。
 
-> 以上是引擎写在函数资产上的原文，实读。
+> 引擎写在函数资产上的说明，实读；中文是译的。
 
 这个函数在材质函数菜单里可以直接拖出。
 
@@ -20,19 +20,19 @@ Tiles a texture in worldspace
 |---|---|---|---|
 | `World Space Normal` | Vector3 | — | — |
 | `TextureObject` | Texture2D | — | — |
-| `TextureSize` | Vector3 | — | Size of texture in worldspace units |
+| `TextureSize` | Vector3 | — | 贴图在世界空间里的尺寸（厘米）。 |
 | `WorldPosition` | Vector3 | — | — |
-| `Export Float 4` | Static_Bool | — | Default = False |
+| `Export Float 4` | Static_Bool | — | 默认关。 |
 | `ProjectionTransitionContrast` | Scalar | — | — |
 | `MipBias` | Scalar | — | — |
 
 ## 3. 输出引脚（实读）
 
-| 引脚 |
-|---|
-| `XYZ Texture` |
-| `XY Texture` |
-| `Z Texture` |
+| 引脚 | 类型 |
+|---|---|
+| `XYZ Texture` | Float（任意） |
+| `XY Texture` | Float（任意） |
+| `Z Texture` | Unknown |
 
 ## 4. 内部构成
 
@@ -40,4 +40,4 @@ Tiles a texture in worldspace
 
 ---
 
-*引脚、默认值、描述、节点数实读于 UE 5.8.4 · 引擎原文*
+*引脚、默认值、描述、节点数实读于 UE 5.8.4 · 引擎原文（中译）*

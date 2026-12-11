@@ -20,12 +20,12 @@
 
 ## 3. 输出引脚（实读）
 
-| 引脚 |
-|---|
-| `Value one pixel right` |
-| `Value` |
-| `Value one pixel down` |
-| `FilterWidth` |
+| 引脚 | 类型 |
+|---|---|
+| `Value one pixel right` | Float（任意） |
+| `Value` | Vector3 |
+| `Value one pixel down` | Float（任意） |
+| `FilterWidth` | Float（任意） |
 
 ## 4. 内部构成
 

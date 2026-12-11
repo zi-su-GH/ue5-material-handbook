@@ -8,7 +8,7 @@
 
 This function replaces the vertex shader for sprite particles with screen space sprites. The particles XY dimension are interpretted as the number of pixels that the particle should span rather than the number of world space units that the particle should occupy.
 
-> 以上是引擎写在函数资产上的原文，实读。
+> 引擎写在函数资产上的原文，尚未翻译。
 
 这个函数在材质函数菜单里可以直接拖出。
 
@@ -25,11 +25,11 @@ This function replaces the vertex shader for sprite particles with screen space 
 
 ## 3. 输出引脚（实读）
 
-| 引脚 | 说明 |
-|---|---|
-| `Normals` | This will output transformed tangent space normals. |
-| `World Position Offset` | Takes the particles' dimensions and transforms those values into the world space positions needed to expand particles out to that number of pixels. I.e. a particle with a scale of (1,2) would appear to be 1 pixel wide by 2 pixels tall at any distance. |
-| `World Position Offset With Pivot Support` | — |
+| 引脚 | 类型 | 说明 |
+|---|---|---|
+| `Normals` | Float（任意） | This will output transformed tangent space normals. |
+| `World Position Offset` | Float（任意） | Takes the particles' dimensions and transforms those values into the world space positions needed to expand particles out to that number of pixels. I.e. a particle with a scale of (1,2) would appear to be 1 pixel wide by 2 pixels tall at any distance. |
+| `World Position Offset With Pivot Support` | Float（任意） | — |
 
 ## 4. 内部构成
 
@@ -37,4 +37,4 @@ This function replaces the vertex shader for sprite particles with screen space 
 
 ---
 
-*引脚、默认值、描述、节点数实读于 UE 5.8.4 · 引擎原文*
+*引脚、默认值、描述、节点数实读于 UE 5.8.4 · 引擎原文（英文）*

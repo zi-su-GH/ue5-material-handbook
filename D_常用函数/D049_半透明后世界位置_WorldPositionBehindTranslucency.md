@@ -2,7 +2,7 @@
 
 > 路径 `/Engine/Functions/Engine_MaterialFunctions02/UVs/WorldPositionBehindTranslucency`
 > 目录 `Engine_MaterialFunctions02/UVs` · 2 入 1 出 · 20 个内部节点
-> 引擎描述：This will recreate the scenes world position behind a translucent surface.
+> 引擎描述：重建半透明表面背后的场景世界坐标。
 > 入选依据：入度 2
 
 ---
@@ -17,14 +17,14 @@
 
 | 引脚 | 类型 | 默认 | 内部去向 | 说明 |
 |---|---|---|---|---|
-| `SceneDepth` | Scalar | — | `Divide`.A | Allows overriding scene depth with custom sampling. |
-| `Exclude WPO Offsets` | Static_Bool | — | `StaticSwitch`.Value | False by default. |
+| `SceneDepth` | Scalar | — | `Divide`.A | 允许用自定义采样覆盖场景深度。 |
+| `Exclude WPO Offsets` | Static_Bool | — | `StaticSwitch`.Value | 默认关。 |
 
 ## 3. 输出引脚（实读）
 
-| 引脚 | 来源 |
-|---|---|
-| `Result` | `Add` |
+| 引脚 | 类型 | 来源 |
+|---|---|---|
+| `Result` | Float（任意） | `Add` |
 
 ## 4. 内部结构
 

@@ -17,14 +17,14 @@
 
 | 引脚 | 类型 | 默认 | 内部去向 | 说明 |
 |---|---|---|---|---|
-| `Texture Size` | Vector2 | — | `ComponentMask` | Custom Mip math needs to know the size of your texture in Pixels |
-| `UVs` | Vector2 | — | `DDX`.Value、`DDY`.Value | UVs to compute Mips from |
+| `Texture Size` | Vector2 | — | `ComponentMask` | 自己算 mip 时要知道贴图的像素尺寸。 |
+| `UVs` | Vector2 | — | `DDX`.Value、`DDY`.Value | 用来算 mip 的 UV。 |
 
 ## 3. 输出引脚（实读）
 
-| 引脚 | 来源 |
-|---|---|
-| `MipLevel` | `Custom` |
+| 引脚 | 类型 | 来源 |
+|---|---|---|
+| `MipLevel` | Float（任意） | `Custom` |
 
 ## 4. 内部结构
 

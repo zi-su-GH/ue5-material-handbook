@@ -8,7 +8,7 @@
 
 Processes and organizes world position and angle information stored in the model's uvs by the Pivot Painter MAXScript.
 
-> 以上是引擎写在函数资产上的原文，实读。
+> 引擎写在函数资产上的原文，尚未翻译。
 
 这个函数在材质函数菜单里可以直接拖出。
 
@@ -22,18 +22,18 @@ Processes and organizes world position and angle information stored in the model
 
 ## 3. 输出引脚（实读）
 
-| 引脚 | 说明 |
-|---|---|
-| `Parent Piv Position` | Returns the pivot point information for each parent in world space. Children return the pivot point information of the parent they're attached to. |
-| `Parent X Axis Vector` | Returns a normalized vector pointing down the parent's x-axis. |
-| `------------------------` | Empty |
-| `Child Piv Position` | Return the pivot position information in world space for each child. Parents return a value of (0,0,0). |
-| `Child X-Axis Vector` | Returns a normalized vector pointing down the parent's x-axis. |
-| `------------------------ ` | Empty |
-| `Object  Pivot Point` | — |
-| `Object Orientation` | — |
-| `Object Scale` | — |
-| `Black Mask` | Returns a black value for surfaces that are painted black by the pivot painter tool. This mask only works in the vertex shader. |
+| 引脚 | 类型 | 说明 |
+|---|---|---|
+| `Parent Piv Position` | Float（任意） | Returns the pivot point information for each parent in world space. Children return the pivot point information of the parent they're attached to. |
+| `Parent X Axis Vector` | Float（任意） | Returns a normalized vector pointing down the parent's x-axis. |
+| `------------------------` | Scalar | Vector2 | Vector3 | Vector4 | Float（任意） | MaterialAttributes | Substrate | Empty |
+| `Child Piv Position` | Float（任意） | Return the pivot position information in world space for each child. Parents return a value of (0,0,0). |
+| `Child X-Axis Vector` | Float（任意） | Returns a normalized vector pointing down the parent's x-axis. |
+| `------------------------ ` | Scalar | Vector2 | Vector3 | Vector4 | Float（任意） | MaterialAttributes | Substrate | Empty |
+| `Object  Pivot Point` | Float（任意） | — |
+| `Object Orientation` | Float（任意） | — |
+| `Object Scale` | Float（任意） | — |
+| `Black Mask` | Unknown | Returns a black value for surfaces that are painted black by the pivot painter tool. This mask only works in the vertex shader. |
 
 ## 4. 内部构成
 
@@ -41,4 +41,4 @@ Processes and organizes world position and angle information stored in the model
 
 ---
 
-*引脚、默认值、描述、节点数实读于 UE 5.8.4 · 引擎原文*
+*引脚、默认值、描述、节点数实读于 UE 5.8.4 · 引擎原文（英文）*

@@ -8,7 +8,7 @@
 
 Enter a float 4 vector into the function and retrieve individual channels back through the scalar outputs.
 
-> 以上是引擎写在函数资产上的原文，实读。
+> 引擎写在函数资产上的原文，尚未翻译。
 
 `expose_to_library = false`，菜单里不出现，只能在别的函数内部调用。
 
@@ -22,12 +22,12 @@ Enter a float 4 vector into the function and retrieve individual channels back t
 
 ## 3. 输出引脚（实读）
 
-| 引脚 |
-|---|
-| `R` |
-| `G` |
-| `B` |
-| `A` |
+| 引脚 | 类型 |
+|---|---|
+| `R` | Float（任意） |
+| `G` | Float（任意） |
+| `B` | Float（任意） |
+| `A` | Float（任意） |
 
 ## 4. 内部构成
 
@@ -35,4 +35,4 @@ Enter a float 4 vector into the function and retrieve individual channels back t
 
 ---
 
-*引脚、默认值、描述、节点数实读于 UE 5.8.4 · 引擎原文*
+*引脚、默认值、描述、节点数实读于 UE 5.8.4 · 引擎原文（英文）*

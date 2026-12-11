@@ -2,7 +2,7 @@
 
 > 路径 `/Engine/Functions/Engine_MaterialFunctions02/PivotPainter2/ms_PivotPainter2_ReturnParentTextureInfo`
 > 目录 `Engine_MaterialFunctions02/PivotPainter2` · 3 入 2 出 · 10 个内部节点
-> 引擎描述：Read a parent sub object's texture data using Pivot Painter 2.0 parent index integer as float texture data.
+> 引擎描述：用 Pivot Painter 2.0 的父级索引，读取父物体的贴图数据。
 > 入选依据：入度 3
 
 ---
@@ -17,16 +17,16 @@ Pivot Painter 2 配套：读取子物体父级的贴图数据，做层级式风�
 
 | 引脚 | 类型 | 默认 | 内部去向 | 说明 |
 |---|---|---|---|---|
-| `Parent Index As Float (See note)` | Scalar | — | `MaterialFunctionCall`.Index、`If`.A | This input assumes that the data is in FLOAT form. If you're reading from a parent index int as float texture please first decode the asset using MaterialFunction'/Engine/Functions/Engine_MaterialFunctions02/ms_PivotPainter2_UnpackIntegerAsFloat.ms_PivotPainter2_UnpackIntegerAsFloat'. |
+| `Parent Index As Float (See note)` | Scalar | — | `MaterialFunctionCall`.Index、`If`.A | 这个输入要求数据已是浮点形式。如果读的是「整数存成浮点」的父级索引，先用 ms_PivotPainter2_UnpackIntegerAsFloat 解码。 |
 | `Texture Dimensions` | Vector2 | — | `MaterialFunctionCall`.Array Dimensions | — |
-| `Current Index (see note)` | Vector3 | — | `If`.B | Providing this value is only nessesary if one would like to determine if this asset is a child of another component. |
+| `Current Index (see note)` | Vector3 | — | `If`.B | 只有想判断这个物体是不是别的组件的子物体时才需要接。 |
 
 ## 3. 输出引脚（实读）
 
-| 引脚 | 来源 | 说明 |
-|---|---|---|
-| `Parent UVs` | `MaterialFunctionCall` | Returns the UV coordinates for the parent object's data location. |
-| `Is Child? (See note)` | `ComponentMask` | Returns 1 if the object is a child of another object. Returns 0 otherwise. This requires that the current index be entered in the current index input. The current index can be found using the ms_PivotPainter2_CalculateMeshElementIndex material function if you are referencing your textures using the models uvs. |
+| 引脚 | 类型 | 来源 | 说明 |
+|---|---|---|---|
+| `Parent UVs` | Float（任意） | `MaterialFunctionCall` | 返回父物体数据位置对应的 UV。 |
+| `Is Child? (See note)` | Float（任意） | `ComponentMask` | 物体是子物体时输出 1，否则 0。需要把当前索引接进 current index。用 UV 引用贴图时，当前索引可以用 ms_PivotPainter2_CalculateMeshElementIndex 算。 |
 
 ## 4. 内部结构
 

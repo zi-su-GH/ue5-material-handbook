@@ -8,7 +8,7 @@
 
 Use this function with "1x1x1_Box_Pivot_-XYZ" to draw decal like projections on to surfaces. The material should use shader domains other than the decal domain.
 
-> 以上是引擎写在函数资产上的原文，实读。
+> 引擎写在函数资产上的原文，尚未翻译。
 
 这个函数在材质函数菜单里可以直接拖出。
 
@@ -24,13 +24,13 @@ Use this function with "1x1x1_Box_Pivot_-XYZ" to draw decal like projections on 
 
 ## 3. 输出引脚（实读）
 
-| 引脚 |
-|---|
-| `0-1 RGB UVW` |
-| `Combined Mask` |
-| `Extent bounds masks` |
-| `Camera Clip Mask` |
-| `Projection Angle Mask` |
+| 引脚 | 类型 |
+|---|---|
+| `0-1 RGB UVW` | Float（任意） |
+| `Combined Mask` | Float（任意） |
+| `Extent bounds masks` | Float（任意） |
+| `Camera Clip Mask` | Float（任意） |
+| `Projection Angle Mask` | Float（任意） |
 
 ## 4. 内部构成
 
@@ -38,4 +38,4 @@ Use this function with "1x1x1_Box_Pivot_-XYZ" to draw decal like projections on 
 
 ---
 
-*引脚、默认值、描述、节点数实读于 UE 5.8.4 · 引擎原文*
+*引脚、默认值、描述、节点数实读于 UE 5.8.4 · 引擎原文（英文）*

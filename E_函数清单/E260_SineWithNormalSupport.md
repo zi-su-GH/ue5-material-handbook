@@ -8,7 +8,7 @@
 
 Very specific material function that projects into world space and then maps a normal map in that direction and bends its normals to face in the new direction.  For test purposes only. (May remove eventually)  Outputs worls space normals
 
-> 以上是引擎写在函数资产上的原文，实读。
+> 引擎写在函数资产上的原文，尚未翻译。
 
 `expose_to_library = false`，菜单里不出现，只能在别的函数内部调用。
 
@@ -26,10 +26,10 @@ Very specific material function that projects into world space and then maps a n
 
 ## 3. 输出引脚（实读）
 
-| 引脚 |
-|---|
-| `Sine Wave World Normal` |
-| `SineWave` |
+| 引脚 | 类型 |
+|---|---|
+| `Sine Wave World Normal` | Float（任意） |
+| `SineWave` | Float（任意） |
 
 ## 4. 内部构成
 
@@ -37,4 +37,4 @@ Very specific material function that projects into world space and then maps a n
 
 ---
 
-*引脚、默认值、描述、节点数实读于 UE 5.8.4 · 引擎原文*
+*引脚、默认值、描述、节点数实读于 UE 5.8.4 · 引擎原文（英文）*

@@ -24,11 +24,11 @@
 
 ## 3. 输出引脚（实读）
 
-| 引脚 | 说明 |
-|---|---|
-| `Undeformed UVs` | — |
-| `UVs` | — |
-| `Distortion` | Add uvs to the distortion before using this value as uvs. |
+| 引脚 | 类型 | 说明 |
+|---|---|---|
+| `Undeformed UVs` | Vector2 | — |
+| `UVs` | Float（任意） | — |
+| `Distortion` | Float（任意） | Add uvs to the distortion before using this value as uvs. |
 
 ## 4. 内部构成
 

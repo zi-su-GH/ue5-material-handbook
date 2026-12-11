@@ -2,7 +2,7 @@
 
 > 路径 `/Engine/Functions/Engine_MaterialFunctions01/Gradient/GeneratedRoundRect`
 > 目录 `Engine_MaterialFunctions01/Gradient` · 5 入 1 出 · 20 个内部节点
-> 引擎描述：Draws a box in 2D Space. Controls for size and falloff.
+> 引擎描述：在二维空间画一个方框，尺寸和羽化可调。
 > 入选依据：目录 Gradient 全收
 
 ---
@@ -17,17 +17,17 @@
 
 | 引脚 | 类型 | 默认 | 内部去向 | 说明 |
 |---|---|---|---|---|
-| `UV Coords` | Vector2 | — | `Subtract#4`.A | The Position Coordinates to measure the box. Default is World Position and can be left default in most cases. |
-| `Box Dimensions` | Vector2 | — | `Subtract#0`.A | Width and Height of the box |
-| `CornerRadius` | Scalar | — | `Divide`.B、`Subtract#0`.B | Falloff of the edge gradient in units. |
-| `Center` | Vector2 | — | `Subtract#4`.B | The Center Point location of the box |
-| `Sharpness` | Scalar | — | `Add`.A | The Center Point location of the box |
+| `UV Coords` | Vector2 | — | `Subtract#4`.A | 量方框用的位置坐标。默认世界坐标，多数情况不用改。 |
+| `Box Dimensions` | Vector2 | — | `Subtract#0`.A | 方框的宽和高。 |
+| `CornerRadius` | Scalar | — | `Divide`.B、`Subtract#0`.B | 边缘渐变的羽化宽度，单位是距离。 |
+| `Center` | Vector2 | — | `Subtract#4`.B | 方框的中心点位置。 |
+| `Sharpness` | Scalar | — | `Add`.A | 方框的中心点位置。 |
 
 ## 3. 输出引脚（实读）
 
-| 引脚 | 来源 |
-|---|---|
-| `Result` | `Saturate` |
+| 引脚 | 类型 | 来源 |
+|---|---|---|
+| `Result` | Float（任意） | `Saturate` |
 
 ## 4. 内部结构
 

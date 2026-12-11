@@ -8,7 +8,7 @@
 
 Reads a Distance field texture
 
-> 以上是引擎写在函数资产上的原文，实读。
+> 引擎写在函数资产上的原文，尚未翻译。
 
 `expose_to_library = false`，菜单里不出现，只能在别的函数内部调用。
 
@@ -23,9 +23,9 @@ Reads a Distance field texture
 
 ## 3. 输出引脚（实读）
 
-| 引脚 |
-|---|
-| `Result` |
+| 引脚 | 类型 |
+|---|---|
+| `Result` | Vector3 |
 
 ## 4. 内部构成
 
@@ -33,4 +33,4 @@ Reads a Distance field texture
 
 ---
 
-*引脚、默认值、描述、节点数实读于 UE 5.8.4 · 引擎原文*
+*引脚、默认值、描述、节点数实读于 UE 5.8.4 · 引擎原文（英文）*

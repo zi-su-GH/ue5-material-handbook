@@ -2,7 +2,7 @@
 
 > 路径 `/Engine/Functions/Substrate/MF_TransmittanceToMeanFreePath`
 > 目录 `Substrate` · 4 入 1 出 · 49 个内部节点
-> 引擎描述：Compute extinction coefficient and convert to mean free path according to OpenPBR spec. https://academysoftwarefoundation.github.io/OpenPBR/#model/dielectricbase/translucentbase
+> 引擎描述：按 OpenPBR 规范算消光系数并转成平均自由程。
 > 入选依据：入度 2
 
 ---
@@ -24,9 +24,9 @@
 
 ## 3. 输出引脚（实读）
 
-| 引脚 | 来源 |
-|---|---|
-| `MeanFreePath` | `If#0` |
+| 引脚 | 类型 | 来源 |
+|---|---|---|
+| `MeanFreePath` | Unknown | `If#0` |
 
 ## 4. 内部结构
 

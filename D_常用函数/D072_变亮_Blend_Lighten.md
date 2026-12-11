@@ -2,7 +2,7 @@
 
 > 路径 `/Engine/Functions/Engine_MaterialFunctions03/Blends/Blend_Lighten`
 > 目录 `Engine_MaterialFunctions03/Blends` · 2 入 1 出 · 6 个内部节点
-> 引擎描述：Returns the lighter of the two values for each pixel.
+> 引擎描述：每个像素取两者中更亮的。
 > 入选依据：目录 Blends 全收
 
 ---
@@ -17,14 +17,14 @@
 
 | 引脚 | 类型 | 默认 | 内部去向 | 说明 |
 |---|---|---|---|---|
-| `Base` | Vector3 | — | `Custom`.In1 | Base texture input |
-| `Blend` | Vector3 | — | `Custom`.In2 | Blend texture input |
+| `Base` | Vector3 | — | `Custom`.In1 | 底色贴图输入。 |
+| `Blend` | Vector3 | — | `Custom`.In2 | 混合贴图输入。 |
 
 ## 3. 输出引脚（实读）
 
-| 引脚 | 来源 | 说明 |
-|---|---|---|
-| `Result` | `Custom` | Returns the lighter of the two values for each pixel. |
+| 引脚 | 类型 | 来源 | 说明 |
+|---|---|---|---|
+| `Result` | Vector3 | `Custom` | 每个像素取两者中更亮的。 |
 
 ## 4. 内部结构
 

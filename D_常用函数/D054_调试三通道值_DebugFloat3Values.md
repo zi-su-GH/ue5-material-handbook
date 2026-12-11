@@ -2,7 +2,7 @@
 
 > 路径 `/Engine/Functions/Engine_MaterialFunctions02/Utility/DebugFloat3Values`
 > 目录 `Engine_MaterialFunctions02/Utility` · 5 入 2 出 · 25 个内部节点
-> 引擎描述：Plug a vector into the function and then preview the output to view the numeric values of the input vector.
+> 引擎描述：接一个向量进来，预览输出就能看到它的数值。
 > 入选依据：入度 2
 
 ---
@@ -17,18 +17,18 @@
 
 | 引脚 | 类型 | 默认 | 内部去向 | 说明 |
 |---|---|---|---|---|
-| `Vector3` | Vector3 | — | `MaterialFunctionCall#17`.Float3 | Enter a Vector to view. |
-| `MaximumNumberOfDigits` | Scalar | — | `MaterialFunctionCall#9`.MaximumNumberOfDigits、`MaterialFunctionCall#11`.MaximumNumberOfDigits、`MaterialFunctionCall#12`.MaximumNumberOfDigits | Max number of digits on either side of the decimal place. |
+| `Vector3` | Vector3 | — | `MaterialFunctionCall#17`.Float3 | 接要查看的向量。 |
+| `MaximumNumberOfDigits` | Scalar | — | `MaterialFunctionCall#9`.MaximumNumberOfDigits、`MaterialFunctionCall#11`.MaximumNumberOfDigits、`MaterialFunctionCall#12`.MaximumNumberOfDigits | 小数点两边各显示几位。 |
 | `UVs` | Vector2 | — | `MaterialFunctionCall#16`.UVs | — |
 | `DebugTextLocation RG_UpperRight BA_LowerLeft` | Vector4 | — | `ComponentMask#22`、`ComponentMask#23` | — |
-| `Component Spacing` | Vector4 | — | `MaterialFunctionCall#9`.DebugTextLocation RG_UpperRight BA_LowerLeft、`MaterialFunctionCall#11`.DebugTextLocation RG_UpperRight BA_LowerLeft、`MaterialFunctionCall#12`.DebugTextLocation RG_UpperRight BA_LowerLeft | RG_UpperRight BA_LowerLeft |
+| `Component Spacing` | Vector4 | — | `MaterialFunctionCall#9`.DebugTextLocation RG_UpperRight BA_LowerLeft、`MaterialFunctionCall#11`.DebugTextLocation RG_UpperRight BA_LowerLeft、`MaterialFunctionCall#12`.DebugTextLocation RG_UpperRight BA_LowerLeft | RG 在右上，BA 在左下。 |
 
 ## 3. 输出引脚（实读）
 
-| 引脚 | 来源 |
-|---|---|
-| `ColorCodedOutput` | `AppendVector#15` |
-| `GreyScaleOutput` | `DotProduct` |
+| 引脚 | 类型 | 来源 |
+|---|---|---|
+| `ColorCodedOutput` | Float（任意） | `AppendVector#15` |
+| `GreyScaleOutput` | Float（任意） | `DotProduct` |
 
 ## 4. 内部结构
 

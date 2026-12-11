@@ -8,7 +8,7 @@
 
 Distance Limited Reflections give some parallax to cubemaps by fixing them in a point in space and performing a ray sphere intersection. Can be used to help anchor manually placed cubemaps in the world.
 
-> 以上是引擎写在函数资产上的原文，实读。
+> 引擎写在函数资产上的原文，尚未翻译。
 
 这个函数在材质函数菜单里可以直接拖出。
 
@@ -24,10 +24,10 @@ Distance Limited Reflections give some parallax to cubemaps by fixing them in a 
 
 ## 3. 输出引脚（实读）
 
-| 引脚 | 说明 |
-|---|---|
-| `Result` | — |
-| `Sphere Hit Mask` | Rays that do not hit the sphere will write black pixels into the output color as well as this mask output. |
+| 引脚 | 类型 | 说明 |
+|---|---|---|
+| `Result` | Unknown | — |
+| `Sphere Hit Mask` | Float（任意） | Rays that do not hit the sphere will write black pixels into the output color as well as this mask output. |
 
 ## 4. 内部构成
 
@@ -35,4 +35,4 @@ Distance Limited Reflections give some parallax to cubemaps by fixing them in a 
 
 ---
 
-*引脚、默认值、描述、节点数实读于 UE 5.8.4 · 引擎原文*
+*引脚、默认值、描述、节点数实读于 UE 5.8.4 · 引擎原文（英文）*

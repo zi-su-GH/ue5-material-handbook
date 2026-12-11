@@ -8,7 +8,7 @@
 
 The material function performs a number of functions to turn a particle sprite, or plane, into a velocity aligned capsule.
 
-> 以上是引擎写在函数资产上的原文，实读。
+> 引擎写在函数资产上的原文，尚未翻译。
 
 这个函数在材质函数菜单里可以直接拖出。
 
@@ -19,7 +19,7 @@ The material function performs a number of functions to turn a particle sprite, 
 | 引脚 | 类型 | 默认 | 说明 |
 |---|---|---|---|
 | `Particle Position` | Vector3 | — | — |
-| `Normalized Particle Direction` | Vector3 | — | Note: the particle will disappear if the system is fed a particle direction of  (0,0,0). |
+| `Normalized Particle Direction` | Vector3 | — | Note: the particle will disappear if the system is fed a particle direction of (0,0,0). |
 | `Capsule Diameter` | Scalar | — | — |
 | `Capsule Pivot Alignment` | Scalar | — | 1 will align the leading edge of the capsule to the particle position, -1 will align the trailing edge. |
 | `Scale Along Velocity Vector` | Scalar | — | Note: By default, an equation using the "Scale Over Velocity Parameters" sets this value. Plugging an input into this field will allow one to manually control the scale factor. |
@@ -35,15 +35,15 @@ The material function performs a number of functions to turn a particle sprite, 
 
 ## 3. 输出引脚（实读）
 
-| 引脚 | 说明 |
-|---|---|
-| `Front Face Mask` | The forward most edge returns a 1 whereas the receding edge returns a 0. |
-| `Opacity Mask` | — |
-| `World Space Normals` | These normals are in world space. Ensure that tangent space normals are unchecked in your material's details panel. |
-| `World Position Offset` | Note that the output of this material function subtracts world position from the results. This produces the correct results when plugged directly into world position offset. |
-| `Pixel Depth Offset` | — |
-| `Texture Coordinates` | These uvs are distorted to better represent a 3D capsule. |
-| `Scale Factor` | This output can be used to modulate your particles emissive value etc. |
+| 引脚 | 类型 | 说明 |
+|---|---|---|
+| `Front Face Mask` | Float（任意） | The forward most edge returns a 1 whereas the receding edge returns a 0. |
+| `Opacity Mask` | Float（任意） | — |
+| `World Space Normals` | Float（任意） | These normals are in world space. Ensure that tangent space normals are unchecked in your material's details panel. |
+| `World Position Offset` | Unknown | Note that the output of this material function subtracts world position from the results. This produces the correct results when plugged directly into world position offset. |
+| `Pixel Depth Offset` | Float（任意） | — |
+| `Texture Coordinates` | Float（任意） | These uvs are distorted to better represent a 3D capsule. |
+| `Scale Factor` | Float（任意） | This output can be used to modulate your particles emissive value etc. |
 
 ## 4. 内部构成
 
@@ -51,4 +51,4 @@ The material function performs a number of functions to turn a particle sprite, 
 
 ---
 
-*引脚、默认值、描述、节点数实读于 UE 5.8.4 · 引擎原文*
+*引脚、默认值、描述、节点数实读于 UE 5.8.4 · 引擎原文（英文）*

@@ -23,11 +23,11 @@
 
 ## 3. 输出引脚（实读）
 
-| 引脚 | 说明 |
-|---|---|
-| `Result` | UnMasked RGB image, may contain stretching, use output mask |
-| `Alpha` | UnMasked image alpha, may contain stretching, use output mask |
-| `Mask` | Mask for the area of correct projection |
+| 引脚 | 类型 | 说明 |
+|---|---|---|
+| `Result` | Vector3 | UnMasked RGB image, may contain stretching, use output mask |
+| `Alpha` | Float（任意） | UnMasked image alpha, may contain stretching, use output mask |
+| `Mask` | Float（任意） | Mask for the area of correct projection |
 
 ## 4. 内部构成
 

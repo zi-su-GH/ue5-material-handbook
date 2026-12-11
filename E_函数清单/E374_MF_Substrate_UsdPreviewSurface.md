@@ -19,7 +19,7 @@
 | `diffuseColor` | Vector3 | — | Parameter used as diffuseColor when using the specular workflow, when using metallic workflow this is interpreted as albedo. |
 | `emissiveColor` | Vector3 | — | Emissive component. |
 | `specularColor` | Vector3 | — | Used only in the specular workflow. Specular color to be used. This is the color at 0 incidence. Edge color is assumed white. Transition between the two colors according to Schlick fresnel approximation. |
-| `metallic` | Scalar | — | Used only in the metalness workflow.     1 for metallic surfaces and 0 for non-metallic. - If metallic is 1, then both F0 (reflectivity at 0 degree incidence) and edge F90 reflectivity will simply be the Albedo.               - If metallic is 0, then Albedo is ignored in the calculation of F0 and F90; F0 is derived from ior via ( (1-ior)/(1+ior) )^2 and F90 is white.                                In between, we interpolate. |
+| `metallic` | Scalar | — | Used only in the metalness workflow. 1 for metallic surfaces and 0 for non-metallic. - If metallic is 1, then both F0 (reflectivity at 0 degree incidence) and edge F90 reflectivity will simply be the Albedo. - If metallic is 0, then Albedo is ignored in the calculation of F0 and F90; F0 is derived from ior via ( (1-ior)/(1+ior) )^2 and F90 is white. In between, we interpolate. |
 | `roughness` | Scalar | — | Roughness for the specular lobe. The value ranges from 0 to 1, which goes from a perfectly specular surface at 0.0 to maximum roughness of the specular lobe. This value is usually squared before use with a GGX or Beckmann lobe. |
 | `clearcoat` | Scalar | — | Second specular lobe amount. The color is white. |
 | `clearcoatRoughness` | Scalar | — | Roughness for the second specular lobe. |
@@ -29,17 +29,17 @@
 | `ior` | Scalar | — | Index of Refraction to be used for translucent objects and objects with specular components, including the clearcoat if clearcoat > 0. |
 | `normal` | Vector3 | — | Expects normal in tangent space [(-1,-1,-1), (1,1,1)]This means your texture reader implementation should provide data to this node that is properly scaled and readyto be consumed as a tangent space normal. |
 | `displacement` | Scalar | — | Displacement in the direction of the normal. |
-| `occlusion` | Scalar | — | Occlusion signal. This provides extra information about theocclusion of different parts of the mesh that this material is appliedto. Occlusion only makes sense as a surface-varying signal, andpathtracers will likely choose to ignore it.  An occlusion value of 0.0means the surface point is fully occluded by other parts of the surface,and a value of 1.0 means the surface point is completely unoccluded byother parts of the surface. |
+| `occlusion` | Scalar | — | Occlusion signal. This provides extra information about theocclusion of different parts of the mesh that this material is appliedto. Occlusion only makes sense as a surface-varying signal, andpathtracers will likely choose to ignore it. An occlusion value of 0.0means the surface point is fully occluded by other parts of the surface,and a value of 1.0 means the surface point is completely unoccluded byother parts of the surface. |
 | `useSpecularWorkflow` | Scalar | — | This node can fundamentally operate in two modes : Specular workflow where you provide a texture/value to the specularColor input. Or, Metallic workflow where you provide a texture/value to the metallic input. Depending on the 0 or 1 value of this parameter, the following parameters are conditionally enabled: -useSpecularWorkflow = 1: (Specular workflow) -useSpecularWorkflow = 0: (Metalness workflow) |
 
 ## 3. 输出引脚（实读）
 
-| 引脚 |
-|---|
-| `Occlusion` |
-| `Refraction (IOR)` |
-| `Displacement` |
-| `Substrate UsdPreviewSurface` |
+| 引脚 | 类型 |
+|---|---|
+| `Occlusion` | Float（任意） |
+| `Refraction (IOR)` | Unknown |
+| `Displacement` | Float（任意） |
+| `Substrate UsdPreviewSurface` | Substrate |
 
 ## 4. 内部构成
 

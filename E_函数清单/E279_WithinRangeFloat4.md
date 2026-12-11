@@ -8,7 +8,7 @@
 
 Returns 1 if a value is within the provided range limits. 0 otherwise.
 
-> 以上是引擎写在函数资产上的原文，实读。
+> 引擎写在函数资产上的原文，尚未翻译。
 
 这个函数在材质函数菜单里可以直接拖出。
 
@@ -24,10 +24,10 @@ Returns 1 if a value is within the provided range limits. 0 otherwise.
 
 ## 3. 输出引脚（实读）
 
-| 引脚 | 说明 |
-|---|---|
-| `AnyComponentsWithinRange` | Returns a vector with each components set to 1 if the component's value is within the provided range limits. 0 otherwise. |
-| `AllComponentsWithinRange` | Returns 1 if all components of the value vector are within the provided range. 0 otherwise. |
+| 引脚 | 类型 | 说明 |
+|---|---|---|
+| `AnyComponentsWithinRange` | Float（任意） | Returns a vector with each components set to 1 if the component's value is within the provided range limits. 0 otherwise. |
+| `AllComponentsWithinRange` | Float（任意） | Returns 1 if all components of the value vector are within the provided range. 0 otherwise. |
 
 ## 4. 内部构成
 
@@ -35,4 +35,4 @@ Returns 1 if a value is within the provided range limits. 0 otherwise.
 
 ---
 
-*引脚、默认值、描述、节点数实读于 UE 5.8.4 · 引擎原文*
+*引脚、默认值、描述、节点数实读于 UE 5.8.4 · 引擎原文（英文）*

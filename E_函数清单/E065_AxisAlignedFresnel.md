@@ -8,7 +8,7 @@
 
 Gives a fresnel type falloff that is only perpendicular to the specified axis. Useful for fading the edges of a cylinder even when looking straight down along the axis of the cylinder.
 
-> 以上是引擎写在函数资产上的原文，实读。
+> 引擎写在函数资产上的原文，尚未翻译。
 
 这个函数在材质函数菜单里可以直接拖出。
 
@@ -24,10 +24,10 @@ Gives a fresnel type falloff that is only perpendicular to the specified axis. U
 
 ## 3. 输出引脚（实读）
 
-| 引脚 | 说明 |
-|---|---|
-| `Fresnel` | The resulting fresnel with Power Exponent applied. |
-| `Cylinder Thickness` | This returns the value for how far a ray would travel through a cylinder, where a value of 1 equals 1 diameter of the cylinder. It does not handle end caps, only the sides of the cylinder. |
+| 引脚 | 类型 | 说明 |
+|---|---|---|
+| `Fresnel` | Float（任意） | The resulting fresnel with Power Exponent applied. |
+| `Cylinder Thickness` | Float（任意） | This returns the value for how far a ray would travel through a cylinder, where a value of 1 equals 1 diameter of the cylinder. It does not handle end caps, only the sides of the cylinder. |
 
 ## 4. 内部构成
 
@@ -35,4 +35,4 @@ Gives a fresnel type falloff that is only perpendicular to the specified axis. U
 
 ---
 
-*引脚、默认值、描述、节点数实读于 UE 5.8.4 · 引擎原文*
+*引脚、默认值、描述、节点数实读于 UE 5.8.4 · 引擎原文（英文）*

@@ -8,7 +8,7 @@
 
 Procedurally generates a horizontal or vertical band from the default TextureCoordinates.
 
-> 以上是引擎写在函数资产上的原文，实读。
+> 引擎写在函数资产上的原文，尚未翻译。
 
 这个函数在材质函数菜单里可以直接拖出。
 
@@ -23,14 +23,14 @@ Procedurally generates a horizontal or vertical band from the default TextureCoo
 | `Sharpness` | Scalar | — | Controls the falloff of the band, 100 will be very sharp and aliased. |
 | `Offset` | Scalar | — | This value will slide the band around. |
 | `Direction Switch` | Static_Bool | — | Bool to set direction of the band, default is horizontal. |
-| `Compare` | Scalar | — | The value the input is compared against to generate the band.  Default is .5 |
+| `Compare` | Scalar | — | The value the input is compared against to generate the band. Default is .5 |
 | `Bands` | Scalar | — | Modifies the number of bands |
 
 ## 3. 输出引脚（实读）
 
-| 引脚 |
-|---|
-| `Result` |
+| 引脚 | 类型 |
+|---|---|
+| `Result` | Float（任意） |
 
 ## 4. 内部构成
 
@@ -38,4 +38,4 @@ Procedurally generates a horizontal or vertical band from the default TextureCoo
 
 ---
 
-*引脚、默认值、描述、节点数实读于 UE 5.8.4 · 引擎原文*
+*引脚、默认值、描述、节点数实读于 UE 5.8.4 · 引擎原文（英文）*

@@ -8,7 +8,7 @@
 
 Returns object level information.
 
-> 以上是引擎写在函数资产上的原文，实读。
+> 引擎写在函数资产上的原文，尚未翻译。
 
 `expose_to_library = false`，菜单里不出现，只能在别的函数内部调用。
 
@@ -22,12 +22,12 @@ Returns object level information.
 
 ## 3. 输出引脚（实读）
 
-| 引脚 | 说明 |
-|---|---|
-| `Object Pivot Location` | Object pivot point in world space. |
-| `Object Scale` | Returns a scalar value that is equal to the objects uniform scale. |
-| `Object Scale XYZ` | Returns a vector value that is equal to the objects scale on the x,y and z axes. |
-| `World Vector` | Local vector input transformed into world space. |
+| 引脚 | 类型 | 说明 |
+|---|---|---|
+| `Object Pivot Location` | Float（任意） | Object pivot point in world space. |
+| `Object Scale` | Float（任意） | Returns a scalar value that is equal to the objects uniform scale. |
+| `Object Scale XYZ` | Float（任意） | Returns a vector value that is equal to the objects scale on the x,y and z axes. |
+| `World Vector` | Float（任意） | Local vector input transformed into world space. |
 
 ## 4. 内部构成
 
@@ -35,4 +35,4 @@ Returns object level information.
 
 ---
 
-*引脚、默认值、描述、节点数实读于 UE 5.8.4 · 引擎原文*
+*引脚、默认值、描述、节点数实读于 UE 5.8.4 · 引擎原文（英文）*

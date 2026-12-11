@@ -8,7 +8,7 @@
 
 Remaps UVs from 0-1 to the specified range. Useful for when you want control of range rather than tiling.
 
-> 以上是引擎写在函数资产上的原文，实读。
+> 引擎写在函数资产上的原文，尚未翻译。
 
 这个函数在材质函数菜单里可以直接拖出。
 
@@ -23,12 +23,12 @@ Remaps UVs from 0-1 to the specified range. Useful for when you want control of 
 
 ## 3. 输出引脚（实读）
 
-| 引脚 |
-|---|
-| `Range` |
-| `UV` |
-| `x` |
-| `y` |
+| 引脚 | 类型 |
+|---|---|
+| `Range` | Vector4 |
+| `UV` | Float（任意） |
+| `x` | Float（任意） |
+| `y` | Float（任意） |
 
 ## 4. 内部构成
 
@@ -36,4 +36,4 @@ Remaps UVs from 0-1 to the specified range. Useful for when you want control of 
 
 ---
 
-*引脚、默认值、描述、节点数实读于 UE 5.8.4 · 引擎原文*
+*引脚、默认值、描述、节点数实读于 UE 5.8.4 · 引擎原文（英文）*

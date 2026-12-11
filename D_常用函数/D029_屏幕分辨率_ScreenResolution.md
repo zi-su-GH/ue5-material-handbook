@@ -2,7 +2,7 @@
 
 > 路径 `/Engine/Functions/Engine_MaterialFunctions02/ScreenResolution`
 > 目录 `Engine_MaterialFunctions02` · 0 入 2 出 · 4 个内部节点
-> 引擎描述：Retrieves the visible screen resolution and the render target size.
+> 引擎描述：取可见屏幕分辨率和渲染目标尺寸。
 > 入选依据：入度 3
 
 ---
@@ -17,10 +17,10 @@
 
 ## 3. 输出引脚（实读）
 
-| 引脚 | 来源 |
-|---|---|
-| `Visible Resolution` | `ViewSize` |
-| `Buffer Resolution` | `ViewProperty` |
+| 引脚 | 类型 | 来源 |
+|---|---|---|
+| `Visible Resolution` | Float（任意） | `ViewSize` |
+| `Buffer Resolution` | Float（任意） | `ViewProperty` |
 
 ## 4. 内部结构
 

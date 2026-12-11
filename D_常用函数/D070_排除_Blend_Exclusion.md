@@ -2,7 +2,7 @@
 
 > 路径 `/Engine/Functions/Engine_MaterialFunctions03/Blends/Blend_Exclusion`
 > 目录 `Engine_MaterialFunctions03/Blends` · 2 入 1 出 · 13 个内部节点
-> 引擎描述：Halves the Blend and Base, combines them together, then partially inverts the results.
+> 引擎描述：两者各取一半相加，再对结果做部分取反。
 > 入选依据：目录 Blends 全收
 
 ---
@@ -17,14 +17,14 @@
 
 | 引脚 | 类型 | 默认 | 内部去向 | 说明 |
 |---|---|---|---|---|
-| `Base` | Vector3 | — | `Add#0`.A | Base texture input |
-| `Blend` | Vector3 | — | `Add#1`.A | Blend texture input |
+| `Base` | Vector3 | — | `Add#0`.A | 底色贴图输入。 |
+| `Blend` | Vector3 | — | `Add#1`.A | 混合贴图输入。 |
 
 ## 3. 输出引脚（实读）
 
-| 引脚 | 来源 | 说明 |
-|---|---|---|
-| `Result` | `Subtract` | Adds the base and blend together. |
+| 引脚 | 类型 | 来源 | 说明 |
+|---|---|---|---|
+| `Result` | Float（任意） | `Subtract` | 底色与混合色相加。 |
 
 ## 4. 内部结构
 

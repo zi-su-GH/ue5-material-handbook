@@ -6,9 +6,9 @@
 
 ## 1. 用途
 
-Enter a value into the material function and read its return value as a number in uv space.
+把一个值喂进函数，在 UV 空间里以数字形式读出它的返回值。
 
-> 以上是引擎写在函数资产上的原文，实读。
+> 引擎写在函数资产上的说明，实读；中文是译的。
 
 `expose_to_library = false`，菜单里不出现，只能在别的函数内部调用。
 
@@ -19,15 +19,15 @@ Enter a value into the material function and read its return value as a number i
 | 引脚 | 类型 | 默认 | 说明 |
 |---|---|---|---|
 | `Number` | Scalar | — | — |
-| `MaximumNumberOfDigits` | Scalar | — | Max number of displayed integers. |
+| `MaximumNumberOfDigits` | Scalar | — | 最多显示几位整数。 |
 | `DebugTextLocation RG_UpperRight BA_LowerLeft` | Vector4 | — | — |
 | `UVs` | Vector2 | — | — |
 
 ## 3. 输出引脚（实读）
 
-| 引脚 |
-|---|
-| `Result` |
+| 引脚 | 类型 |
+|---|---|
+| `Result` | Float（任意） |
 
 ## 4. 内部构成
 
@@ -35,4 +35,4 @@ Enter a value into the material function and read its return value as a number i
 
 ---
 
-*引脚、默认值、描述、节点数实读于 UE 5.8.4 · 引擎原文*
+*引脚、默认值、描述、节点数实读于 UE 5.8.4 · 引擎原文（中译）*

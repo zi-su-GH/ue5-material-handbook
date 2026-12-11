@@ -2,7 +2,7 @@
 
 > 路径 `/Engine/Functions/Engine_MaterialFunctions02/WorldPositionOffset/ObjectPivotPoint`
 > 目录 `Engine_MaterialFunctions02/WorldPositionOffset` · 0 入 2 出 · 5 个内部节点
-> 引擎描述：Returns the object's pivot point in world space. This is not compatible with the pixel shader.
+> 引擎描述：返回物体枢轴点的世界坐标。不能在像素着色器里用。
 > 入选依据：入度 2
 
 ---
@@ -17,10 +17,10 @@
 
 ## 3. 输出引脚（实读）
 
-| 引脚 | 来源 | 说明 |
-|---|---|---|
-| `Object Pivot Location` | `TransformPosition#6` | Returns the object's pivot point in world space. This only works with the vertex shader. |
-| `Mesh Particle Pivot Location` | `TransformPosition#0` | Returns the object's pivot point in world space. This only works with the vertex shader. |
+| 引脚 | 类型 | 来源 | 说明 |
+|---|---|---|---|
+| `Object Pivot Location` | Float（任意） | `TransformPosition#6` | 返回物体枢轴点的世界坐标。只在顶点着色器里有效。 |
+| `Mesh Particle Pivot Location` | Float（任意） | `TransformPosition#0` | 返回物体枢轴点的世界坐标。只在顶点着色器里有效。 |
 
 ## 4. 内部结构
 

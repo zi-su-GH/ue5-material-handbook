@@ -2,7 +2,7 @@
 
 > 路径 `/Engine/Functions/Engine_MaterialFunctions03/Blends/Blend_Difference`
 > 目录 `Engine_MaterialFunctions03/Blends` · 2 入 1 出 · 7 个内部节点
-> 引擎描述：Subtracts the Blend from the Base, Abs the results to ensure the results are positive.
+> 引擎描述：底色减混合色，再取绝对值保证为正。
 > 入选依据：目录 Blends 全收
 
 ---
@@ -17,14 +17,14 @@
 
 | 引脚 | 类型 | 默认 | 内部去向 | 说明 |
 |---|---|---|---|---|
-| `Base` | Vector3 | — | `Subtract`.A | Base texture input |
-| `Blend` | Vector3 | — | `Subtract`.B | Blend texture input |
+| `Base` | Vector3 | — | `Subtract`.A | 底色贴图输入。 |
+| `Blend` | Vector3 | — | `Subtract`.B | 混合贴图输入。 |
 
 ## 3. 输出引脚（实读）
 
-| 引脚 | 来源 | 说明 |
-|---|---|---|
-| `Result` | `Abs` | Adds the base and blend together. |
+| 引脚 | 类型 | 来源 | 说明 |
+|---|---|---|---|
+| `Result` | Float（任意） | `Abs` | 底色与混合色相加。 |
 
 ## 4. 内部结构
 

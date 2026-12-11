@@ -2,7 +2,7 @@
 
 > 路径 `/Engine/Functions/Engine_MaterialFunctions02/Utility/BlendAngleCorrectedNormals`
 > 目录 `Engine_MaterialFunctions02/Utility` · 2 入 1 出 · 16 个内部节点
-> 引擎描述：Corrects the normal direction of normal map that is overlayed on other normal maps. (Typically this would be a detail map.)
+> 引擎描述：修正叠加在其他法线图上的法线方向，通常用于细节法线图。
 > 入选依据：入度 8
 
 ---
@@ -18,13 +18,13 @@
 | 引脚 | 类型 | 默认 | 内部去向 | 说明 |
 |---|---|---|---|---|
 | `BaseNormal` | Vector3 | — | `ComponentMask#6`、`ComponentMask#7` | — |
-| `AdditionalNormal` | Vector3 | — | `ComponentMask#8`、`ComponentMask#9` | Insert a tiling normal map or other normal map to blend with the base normal. |
+| `AdditionalNormal` | Vector3 | — | `ComponentMask#8`、`ComponentMask#9` | 接一张平铺法线图或其他法线图，与基础法线混合。 |
 
 ## 3. 输出引脚（实读）
 
-| 引脚 | 来源 |
-|---|---|
-| `Result` | `Normalize` |
+| 引脚 | 类型 | 来源 |
+|---|---|---|
+| `Result` | Float（任意） | `Normalize` |
 
 ## 4. 内部结构
 

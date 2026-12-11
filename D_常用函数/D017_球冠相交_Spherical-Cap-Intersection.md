@@ -2,7 +2,7 @@
 
 > 路径 `/Engine/Functions/Engine_MaterialFunctions01/Shading/Spherical-Cap-Intersection`
 > 目录 `Engine_MaterialFunctions01/Shading` · 5 入 2 出 · 36 个内部节点
-> 引擎描述：Mathematically computes the area of two spherecap intersections. This will return the occlusion ratio given a sphere occluder and a light angle. Returns the inverse, so it returns 1 when there was no occlusion of the light cone and 0 when there is full occlusion of the light cone. Units are specified in degrees. Note that this function is used to generate static textures for use in final shading, not meant to be used in realtime.
+> 引擎描述：用数学方法算两个球冠相交的面积，给定球体遮挡物和光源角度返回遮挡比。返回的是反相值：光锥完全没被遮挡返回 1，完全遮挡返回 0，单位是度。这个函数用来离线生成静态贴图，不用于实时。
 > 入选依据：入度 2
 
 ---
@@ -17,18 +17,18 @@
 
 | 引脚 | 类型 | 默认 | 内部去向 | 说明 |
 |---|---|---|---|---|
-| `Angle Between Cones` | Scalar | — | `Divide#19`.A | This is the angle between the vector to the occluder center and the light vector. In Degrees. |
-| `View Occlusion Angle` | Scalar | — | `Divide#17`.A | This is the angle of occlusion from the occluder. As the occluder gets closer to the camera, occlusion reaches 1. As the occluder gets infinitely far from the camera, the occlusion approaches 0. In Degrees. |
-| `Light Source Angle` | Scalar | — | `Divide#18`.A | If you only care about the spherecap intersection area, it does not matter if you consider this a light vector or just one of the two cone angles. When using the illumination output, this cone determines the illumination fraction. A larger source angle causes a blurrier penumbra. Specified in Degrees. |
-| `Use Smoothstep` | Static_Bool | — | `StaticSwitch#0`.Value | When True, area intersection will be approximated using smoothstep instead of being calculated analytically. Smoothstep gives cleaner results with small light source angles (less than 1.0). |
-| `Use Radians` | Static_Bool | — | `StaticSwitch#1`.Value | By default the angles are read as degrees. This option lets you specify the angles in radians to save a few instructions or if you are just hardcore. |
+| `Angle Between Cones` | Scalar | — | `Divide#19`.A | 指向遮挡物中心的向量与光源向量的夹角，单位度。 |
+| `View Occlusion Angle` | Scalar | — | `Divide#17`.A | 遮挡物造成的遮挡角。离相机越近遮挡趋近 1，越远趋近 0。单位度。 |
+| `Light Source Angle` | Scalar | — | `Divide#18`.A | 只看球冠相交面积时，这个值当光源向量还是当两个锥角之一都行。用光照输出时，这个锥角决定光照比例；角度越大半影越糊。单位度。 |
+| `Use Smoothstep` | Static_Bool | — | `StaticSwitch#0`.Value | 开启后用 smoothstep 近似求交，不走解析解。光源角度小于 1 度时 smoothstep 结果更干净。 |
+| `Use Radians` | Static_Bool | — | `StaticSwitch#1`.Value | 默认角度按度读。开启后按弧度，省几条指令。 |
 
 ## 3. 输出引脚（实读）
 
-| 引脚 | 来源 | 说明 |
-|---|---|---|
-| `Illumination` | `OneMinus#13` | Returns 1 when there was no occlusion of the light cone and 0 when there is full occlusion of the light cone. |
-| `Area of intersection` | `If#8` | Returns 1 when there was no occlusion of the light cone and 0 when there is full occlusion of the light cone. |
+| 引脚 | 类型 | 来源 | 说明 |
+|---|---|---|---|
+| `Illumination` | Float（任意） | `OneMinus#13` | 光锥完全没被遮挡返回 1，完全遮挡返回 0。 |
+| `Area of intersection` | Unknown | `If#8` | 光锥完全没被遮挡返回 1，完全遮挡返回 0。 |
 
 ## 4. 内部结构
 

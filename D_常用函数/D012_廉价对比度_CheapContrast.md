@@ -2,7 +2,7 @@
 
 > 路径 `/Engine/Functions/Engine_MaterialFunctions01/ImageAdjustment/CheapContrast`
 > 目录 `Engine_MaterialFunctions01/ImageAdjustment` · 2 入 1 出 · 10 个内部节点
-> 引擎描述：Cheaply adds contrast similar to pulling in edges in Photoshops Levels tool
+> 引擎描述：低成本加对比度，效果类似 Photoshop 色阶里把两端往里拉。
 > 入选依据：入度 16
 
 ---
@@ -18,13 +18,13 @@
 | 引脚 | 类型 | 默认 | 内部去向 | 说明 |
 |---|---|---|---|---|
 | `In` | Scalar | — | `LinearInterpolate`.Alpha | — |
-| `Contrast` | Scalar | — | `Add`.A、`Subtract`.B | 0 is default contrast |
+| `Contrast` | Scalar | — | `Add`.A、`Subtract`.B | 0 表示对比度不变。 |
 
 ## 3. 输出引脚（实读）
 
-| 引脚 | 来源 |
-|---|---|
-| `Result` | `ComponentMask` |
+| 引脚 | 类型 | 来源 |
+|---|---|---|
+| `Result` | Float（任意） | `ComponentMask` |
 
 ## 4. 内部结构
 

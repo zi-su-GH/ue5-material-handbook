@@ -22,10 +22,10 @@
 
 ## 3. 输出引脚（实读）
 
-| 引脚 | 说明 |
-|---|---|
-| `Thickness` | The resulting thickness. Should be unchanged compare to the input. |
-| `Coverage` | The resulting modified coverage. |
+| 引脚 | 类型 | 说明 |
+|---|---|---|
+| `Thickness` | Float（任意） | The resulting thickness. Should be unchanged compare to the input. |
+| `Coverage` | Float（任意） | The resulting modified coverage. |
 
 ## 4. 内部构成
 

@@ -2,7 +2,7 @@
 
 > 路径 `/Engine/Functions/Engine_MaterialFunctions01/Gradient/LinearGradient`
 > 目录 `Engine_MaterialFunctions01/Gradient` · 1 入 2 出 · 6 个内部节点
-> 引擎描述：Uses UV Channel 0 to generate a linear gradient along the U or V axis
+> 引擎描述：用 UV0 沿 U 或 V 轴生成线性渐变。
 > 入选依据：入度 8
 
 ---
@@ -21,10 +21,10 @@ UV0 上沿 U 或 V 的 0–1 线性渐变。两者都是 `ComponentMask` 的封�
 
 ## 3. 输出引脚（实读）
 
-| 引脚 | 来源 | 说明 |
-|---|---|---|
-| `UGradient` | `ComponentMask#4` | Gradient along U axis of UV0 |
-| `VGradient` | `ComponentMask#8` | Gradient along V axis of UV0 |
+| 引脚 | 类型 | 来源 | 说明 |
+|---|---|---|---|
+| `UGradient` | Float（任意） | `ComponentMask#4` | 沿 UV0 的 U 轴渐变。 |
+| `VGradient` | Float（任意） | `ComponentMask#8` | 沿 UV0 的 V 轴渐变。 |
 
 ## 4. 内部结构
 

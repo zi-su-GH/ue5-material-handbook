@@ -2,7 +2,7 @@
 
 > 路径 `/Engine/Functions/Engine_MaterialFunctions01/ImageAdjustment/SCurve`
 > 目录 `Engine_MaterialFunctions01/ImageAdjustment` · 2 入 1 出 · 27 个内部节点
-> 引擎描述：Applies an S curve image adjustment
+> 引擎描述：施加 S 曲线图像调整。
 > 入选依据：入度 2
 
 ---
@@ -22,9 +22,9 @@
 
 ## 3. 输出引脚（实读）
 
-| 引脚 | 来源 |
-|---|---|
-| `Result` | `LinearInterpolate` |
+| 引脚 | 类型 | 来源 |
+|---|---|---|
+| `Result` | Float（任意） | `LinearInterpolate` |
 
 ## 4. 内部结构
 

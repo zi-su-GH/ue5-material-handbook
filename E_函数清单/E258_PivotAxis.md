@@ -8,7 +8,7 @@
 
 Creates a common pivot location on arbitrary axes. This is helpful for creating flag motion. Instead of using a single pivot point near the top of the flag, use a shared z point and unique xy location data to create a more realistic connection along the object's width. Note: this shader node only supports uniform scaling. Also, the rotate about axis axis and the pivot axis/pos should not coincide.
 
-> 以上是引擎写在函数资产上的原文，实读。
+> 引擎写在函数资产上的原文，尚未翻译。
 
 这个函数在材质函数菜单里可以直接拖出。
 
@@ -22,9 +22,9 @@ Creates a common pivot location on arbitrary axes. This is helpful for creating 
 
 ## 3. 输出引脚（实读）
 
-| 引脚 | 说明 |
-|---|---|
-| `Pivot` | This can be used as the pivot point in the rotate about axis node. |
+| 引脚 | 类型 | 说明 |
+|---|---|---|
+| `Pivot` | Float（任意） | This can be used as the pivot point in the rotate about axis node. |
 
 ## 4. 内部构成
 
@@ -32,4 +32,4 @@ Creates a common pivot location on arbitrary axes. This is helpful for creating 
 
 ---
 
-*引脚、默认值、描述、节点数实读于 UE 5.8.4 · 引擎原文*
+*引脚、默认值、描述、节点数实读于 UE 5.8.4 · 引擎原文（英文）*

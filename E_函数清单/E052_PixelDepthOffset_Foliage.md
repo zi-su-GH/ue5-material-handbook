@@ -8,7 +8,7 @@
 
 This function helps set up PixelDepthOffset for foliage meshes.
 
-> 以上是引擎写在函数资产上的原文，实读。
+> 引擎写在函数资产上的原文，尚未翻译。
 
 这个函数在材质函数菜单里可以直接拖出。
 
@@ -27,11 +27,11 @@ This function helps set up PixelDepthOffset for foliage meshes.
 
 ## 3. 输出引脚（实读）
 
-| 引脚 | 说明 |
-|---|---|
-| `World Position Offset` | Pulle the object fowards the camera by object Radius. Connect this to WorldPositionOffset in the material. |
-| `Custom UVs` | This output needs to be hooked up to one of the material's unused CustomUV input pins. Then the matching TextureCoordinate node needs to be input on the INPUT side of this function node. |
-| `Pixel Depth Offset` | — |
+| 引脚 | 类型 | 说明 |
+|---|---|---|
+| `World Position Offset` | Float（任意） | Pulle the object fowards the camera by object Radius. Connect this to WorldPositionOffset in the material. |
+| `Custom UVs` | Float（任意） | This output needs to be hooked up to one of the material's unused CustomUV input pins. Then the matching TextureCoordinate node needs to be input on the INPUT side of this function node. |
+| `Pixel Depth Offset` | Float（任意） | — |
 
 ## 4. 内部构成
 
@@ -39,4 +39,4 @@ This function helps set up PixelDepthOffset for foliage meshes.
 
 ---
 
-*引脚、默认值、描述、节点数实读于 UE 5.8.4 · 引擎原文*
+*引脚、默认值、描述、节点数实读于 UE 5.8.4 · 引擎原文（英文）*

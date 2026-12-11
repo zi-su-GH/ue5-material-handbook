@@ -2,7 +2,7 @@
 
 > 路径 `/Engine/Functions/Engine_MaterialFunctions02/Utility/LinearSine`
 > 目录 `Engine_MaterialFunctions02/Utility` · 4 入 3 出 · 34 个内部节点
-> 引擎描述：A sine-like function that transitions linearly in the 0-1 range using a period of 1.
+> 引擎描述：类似正弦，但在 0–1 内线性过渡，周期为 1。
 > 入选依据：入度 5
 
 ---
@@ -17,18 +17,18 @@
 
 | 引脚 | 类型 | 默认 | 内部去向 | 说明 |
 |---|---|---|---|---|
-| `Value` | Scalar | — | `Add`.A、`StaticSwitch#1`.False | Insert a gradient or float value to operate on |
-| `Period` | Scalar | — | `Divide`.B、`Multiply#0`.B | Insert float value. Defaults to 1. |
-| `-1 to 1` | Static_Bool | — | `StaticSwitch#0`.Value、`StaticSwitch#2`.Value | Constant bias scale the sine wave to a -1 to 1 range if true.  The default value is false. |
-| `Sine Phase` | Static_Bool | — | `StaticSwitch#1`.Value | Aligns phase with standard sine function. Defaults to true. |
+| `Value` | Scalar | — | `Add`.A、`StaticSwitch#1`.False | 接要处理的渐变或浮点值。 |
+| `Period` | Scalar | — | `Divide`.B、`Multiply#0`.B | 接浮点值，默认 1。 |
+| `-1 to 1` | Static_Bool | — | `StaticSwitch#0`.Value、`StaticSwitch#2`.Value | 开启后把正弦波偏置缩放到 −1 到 1。默认关。 |
+| `Sine Phase` | Static_Bool | — | `StaticSwitch#1`.Value | 相位对齐标准正弦函数。默认开。 |
 
 ## 3. 输出引脚（实读）
 
-| 引脚 | 来源 | 说明 |
-|---|---|---|
-| `Linear Sine` | `StaticSwitch#0` | Returns 0-1 linear sine with a period of 1 |
-| `Rounded Linear Sine ` | `StaticSwitch#2` | Returns 0-1 linear sine with rounded edges with a period of 1 |
-| `Direction` | `LinearInterpolate#2` | Returns 0 or 1 based on whether the slope of the sine wave is traveling downward (0) or upward(1). |
+| 引脚 | 类型 | 来源 | 说明 |
+|---|---|---|---|
+| `Linear Sine` | Unknown | `StaticSwitch#0` | 输出 0–1 的线性正弦，周期为 1。 |
+| `Rounded Linear Sine ` | Unknown | `StaticSwitch#2` | 输出 0–1 的线性正弦，边缘做了圆滑，周期为 1。 |
+| `Direction` | Float（任意） | `LinearInterpolate#2` | 正弦波下降段输出 0，上升段输出 1。 |
 
 ## 4. 内部结构
 

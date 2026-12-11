@@ -19,7 +19,7 @@
 |---|---|---|---|---|
 | `Scale` | Scalar | — | `Multiply#9`.B | — |
 | `Diffuse` | Vector3 | — | `Multiply#10`.A | — |
-| `DetailDiffuse` | Texture2D | — | `TextureSample#10`.Tex | Should have highpass run on it and have sRGB unchecked |
+| `DetailDiffuse` | Texture2D | — | `TextureSample#10`.Tex | 这张图要先做高通，并关掉 sRGB。 |
 | `DiffuseIntensity` | Scalar | — | `LinearInterpolate`.Alpha | — |
 | `Normal` | Vector3 | — | `Add#6`.B | — |
 | `DetailNormal` | Texture2D | — | `TextureSample#9`.Tex | — |
@@ -27,10 +27,10 @@
 
 ## 3. 输出引脚（实读）
 
-| 引脚 | 来源 | 说明 |
-|---|---|---|
-| `Diffuse` | `Clamp` | Multiply against your diffuse |
-| `Normal` | `Add#6` | Add to  your normal |
+| 引脚 | 类型 | 来源 | 说明 |
+|---|---|---|---|
+| `Diffuse` | Float（任意） | `Clamp` | 乘到你的漫反射上。 |
+| `Normal` | Float（任意） | `Add#6` | 加到你的法线上。 |
 
 ## 4. 内部结构
 

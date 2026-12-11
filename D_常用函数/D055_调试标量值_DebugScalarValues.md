@@ -2,7 +2,7 @@
 
 > 路径 `/Engine/Functions/Engine_MaterialFunctions02/Utility/DebugScalarValues`
 > 目录 `Engine_MaterialFunctions02/Utility` · 4 入 1 出 · 127 个内部节点
-> 引擎描述：Enter a value into the material function and read its return value as a number in uv space.
+> 引擎描述：把一个值喂进函数，在 UV 空间里以数字形式读出它的返回值。
 > 入选依据：入度 4
 
 ---
@@ -18,15 +18,15 @@
 | 引脚 | 类型 | 默认 | 内部去向 | 说明 |
 |---|---|---|---|---|
 | `Number` | Scalar | — | `Abs#1`、`Reroute#6`、`Add#1`.A 等 4 处 | — |
-| `MaximumNumberOfDigits` | Scalar | — | `Multiply#12`.B、`Add#13`.A、`Add#13`.B | Max number of displayed integers. |
+| `MaximumNumberOfDigits` | Scalar | — | `Multiply#12`.B、`Add#13`.A、`Add#13`.B | 最多显示几位整数。 |
 | `UVs` | Vector2 | — | `MaterialFunctionCall#8`.UVs | — |
 | `DebugTextLocation RG_UpperRight BA_LowerLeft` | Vector4 | — | `ComponentMask#12`、`ComponentMask#13` | — |
 
 ## 3. 输出引脚（实读）
 
-| 引脚 | 来源 |
-|---|---|
-| `Result` | `ComponentMask#17` |
+| 引脚 | 类型 | 来源 |
+|---|---|---|
+| `Result` | Float（任意） | `ComponentMask#17` |
 
 ## 4. 内部结构
 

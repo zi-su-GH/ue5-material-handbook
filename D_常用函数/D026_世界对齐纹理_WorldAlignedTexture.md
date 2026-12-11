@@ -2,7 +2,7 @@
 
 > 路径 `/Engine/Functions/Engine_MaterialFunctions01/Texturing/WorldAlignedTexture`
 > 目录 `Engine_MaterialFunctions01/Texturing` · 6 入 3 出 · 38 个内部节点
-> 引擎描述：Tiles a texture in worldspace
+> 引擎描述：在世界空间平铺贴图。
 > 入选依据：人工判断（已有篇目）
 
 ---
@@ -19,18 +19,18 @@
 |---|---|---|---|---|
 | `World Space Normal` | Vector3 | — | `ComponentMask#7`、`ComponentMask#5` | — |
 | `TextureObject` | Texture2D | — | `TextureSample#5`.Tex、`TextureSample#0`.Tex、`TextureSample#3`.Tex | — |
-| `TextureSize` | Vector3 | — | `Abs#7` | Size of texture in worldspace units |
+| `TextureSize` | Vector3 | — | `Abs#7` | 贴图在世界空间里的尺寸（厘米）。 |
 | `WorldPosition` | Vector3 | — | `Divide`.A | — |
-| `Export Float 4` | Static_Bool | — | `StaticSwitch#0`.Value、`StaticSwitch#2`.Value、`StaticSwitch#4`.Value | Default = False |
+| `Export Float 4` | Static_Bool | — | `StaticSwitch#0`.Value、`StaticSwitch#2`.Value、`StaticSwitch#4`.Value | 默认关。 |
 | `ProjectionTransitionContrast` | Scalar | — | `MaterialFunctionCall#2`.Contrast、`MaterialFunctionCall#0`.Contrast | — |
 
 ## 3. 输出引脚（实读）
 
-| 引脚 | 来源 |
-|---|---|
-| `XYZ Texture` | `LinearInterpolate#1` |
-| `XY Texture` | `LinearInterpolate#0` |
-| `Z Texture` | `StaticSwitch#4` |
+| 引脚 | 类型 | 来源 |
+|---|---|---|
+| `XYZ Texture` | Float（任意） | `LinearInterpolate#1` |
+| `XY Texture` | Float（任意） | `LinearInterpolate#0` |
+| `Z Texture` | Unknown | `StaticSwitch#4` |
 
 ## 4. 内部结构
 

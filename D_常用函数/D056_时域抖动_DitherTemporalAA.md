@@ -2,7 +2,7 @@
 
 > 路径 `/Engine/Functions/Engine_MaterialFunctions02/Utility/DitherTemporalAA`
 > 目录 `Engine_MaterialFunctions02/Utility` · 2 入 1 出 · 16 个内部节点
-> 引擎描述：Stipple pattern/Dither  in screen space and time to work well with TemporalAA for things like masked translucency or anisotropic materials
+> 引擎描述：屏幕空间加时间的点阵抖动，配合 TAA 使用，做遮罩半透明或各向异性材质。
 > 入选依据：入度 2
 
 ---
@@ -18,13 +18,13 @@
 | 引脚 | 类型 | 默认 | 内部去向 | 说明 |
 |---|---|---|---|---|
 | `Alpha Threshold` | Scalar | — | `Add#7`.A | — |
-| `Random` | Scalar | — | `Multiply#1`.B | 0=no random 1:random(default) |
+| `Random` | Scalar | — | `Multiply#1`.B | 0 不随机，1 随机（默认）。 |
 
 ## 3. 输出引脚（实读）
 
-| 引脚 | 来源 |
-|---|---|
-| `Result` | `Add#6` |
+| 引脚 | 类型 | 来源 |
+|---|---|---|
+| `Result` | Float（任意） | `Add#6` |
 
 ## 4. 内部结构
 

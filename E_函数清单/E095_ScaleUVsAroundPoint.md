@@ -16,16 +16,16 @@
 
 | 引脚 | 类型 | 默认 | 说明 |
 |---|---|---|---|
-| `Offset XY Texturesize Z` | Vector3 | — | X and Y should specify the desired center of scaling in pixels. Z should be the texture size in pixels (ie, 1024).  Currently only supports square textures! |
-| `Texture Scale` | Vector2 | — | Scale factor. Default = 1 |
-| `UVs` | Vector2 | — | UVs. Only need to plug in if you want a different UV channel. |
+| `Offset XY Texturesize Z` | Vector3 | — | X and Y should specify the desired center of scaling in pixels. Z should be the texture size in pixels (ie, 1024). Currently only supports square textures! |
+| `Texture Scale` | Vector2 | — | 缩放系数，默认 1。 |
+| `UVs` | Vector2 | — | UV。只有想换 UV 通道时才需要接。 |
 
 ## 3. 输出引脚（实读）
 
-| 引脚 |
-|---|
-| `UVs` |
-| `0-1 mask` |
+| 引脚 | 类型 |
+|---|---|
+| `UVs` | Float（任意） |
+| `0-1 mask` | Float（任意） |
 
 ## 4. 内部构成
 

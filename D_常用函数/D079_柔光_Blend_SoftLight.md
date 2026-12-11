@@ -2,7 +2,7 @@
 
 > 路径 `/Engine/Functions/Engine_MaterialFunctions03/Blends/Blend_SoftLight`
 > 目录 `Engine_MaterialFunctions03/Blends` · 2 入 1 出 · 33 个内部节点
-> 引擎描述：Softer version of Overlay, solid white or black as blend will not result in solid color.
+> 引擎描述：Overlay 的柔和版；混合色取纯白或纯黑时不会得到纯色。
 > 入选依据：目录 Blends 全收
 
 ---
@@ -17,14 +17,14 @@ Overlay 的柔和版，对比变化温和。做微妙的光影调整。
 
 | 引脚 | 类型 | 默认 | 内部去向 | 说明 |
 |---|---|---|---|---|
-| `Blend` | Vector3 | — | `Multiply#8`.A、`Multiply#6`.A、`ComponentMask#7` 等 5 处 | Blend texture input |
-| `Base` | Vector3 | — | `Multiply#9`.A、`OneMinus#6`、`Multiply#0`.A | Base texture input |
+| `Blend` | Vector3 | — | `Multiply#8`.A、`Multiply#6`.A、`ComponentMask#7` 等 5 处 | 混合贴图输入。 |
+| `Base` | Vector3 | — | `Multiply#9`.A、`OneMinus#6`、`Multiply#0`.A | 底色贴图输入。 |
 
 ## 3. 输出引脚（实读）
 
-| 引脚 | 来源 | 说明 |
-|---|---|---|
-| `Result` | `AppendVector#2` | Emulates Photoshop's Overlay blend.  The order of inputs does change the result. |
+| 引脚 | 类型 | 来源 | 说明 |
+|---|---|---|---|
+| `Result` | Float（任意） | `AppendVector#2` | 模拟 Photoshop 的叠加混合。输入顺序会改变结果。 |
 
 ## 4. 内部结构
 

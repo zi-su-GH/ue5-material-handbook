@@ -8,7 +8,7 @@
 
 This function Ray Marches a heightmap to return shadow density.
 
-> 以上是引擎写在函数资产上的原文，实读。
+> 引擎写在函数资产上的原文，尚未翻译。
 
 这个函数在材质函数菜单里可以直接拖出。
 
@@ -33,11 +33,11 @@ This function Ray Marches a heightmap to return shadow density.
 
 ## 3. 输出引脚（实读）
 
-| 引脚 | 说明 |
-|---|---|
-| `Light Energy` | — |
-| `Raw Heightmap Value` | This is a single lookup used from the specified heightmap texture and channel. |
-| `Step Complexity` | Step Complexity can show how the cost of this function is dependent on viewing angle and lighting direction and number of steps, as well as the heightmap content. |
+| 引脚 | 类型 | 说明 |
+|---|---|---|
+| `Light Energy` | Float（任意） | — |
+| `Raw Heightmap Value` | Float（任意） | This is a single lookup used from the specified heightmap texture and channel. |
+| `Step Complexity` | Vector3 | Step Complexity can show how the cost of this function is dependent on viewing angle and lighting direction and number of steps, as well as the heightmap content. |
 
 ## 4. 内部构成
 
@@ -45,4 +45,4 @@ This function Ray Marches a heightmap to return shadow density.
 
 ---
 
-*引脚、默认值、描述、节点数实读于 UE 5.8.4 · 引擎原文*
+*引脚、默认值、描述、节点数实读于 UE 5.8.4 · 引擎原文（英文）*

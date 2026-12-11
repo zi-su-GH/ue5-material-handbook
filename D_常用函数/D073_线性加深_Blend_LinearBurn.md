@@ -2,7 +2,7 @@
 
 > 路径 `/Engine/Functions/Engine_MaterialFunctions03/Blends/Blend_LinearBurn`
 > 目录 `Engine_MaterialFunctions03/Blends` · 2 入 1 出 · 8 个内部节点
-> 引擎描述：Adds the two textures then subtracts one from the result
+> 引擎描述：两者相加，再减 1。
 > 入选依据：目录 Blends 全收
 
 ---
@@ -17,14 +17,14 @@
 
 | 引脚 | 类型 | 默认 | 内部去向 | 说明 |
 |---|---|---|---|---|
-| `Base` | Vector3 | — | `Add#1`.A | Base texture input |
-| `Blend` | Vector3 | — | `Add#1`.B | Blend texture input |
+| `Base` | Vector3 | — | `Add#1`.A | 底色贴图输入。 |
+| `Blend` | Vector3 | — | `Add#1`.B | 混合贴图输入。 |
 
 ## 3. 输出引脚（实读）
 
-| 引脚 | 来源 | 说明 |
-|---|---|---|
-| `Result` | `Add#2` | Adds the two textures then subtracts one from the result |
+| 引脚 | 类型 | 来源 | 说明 |
+|---|---|---|---|
+| `Result` | Float（任意） | `Add#2` | 两者相加，再减 1。 |
 
 ## 4. 内部结构
 

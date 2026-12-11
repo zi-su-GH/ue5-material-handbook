@@ -6,9 +6,9 @@
 
 ## 1. 用途
 
-Cheaply adds contrast similar to pulling in edges in Photoshops Levels tool
+低成本加对比度，效果类似 Photoshop 色阶里把两端往里拉。
 
-> 以上是引擎写在函数资产上的原文，实读。
+> 引擎写在函数资产上的说明，实读；中文是译的。
 
 这个函数在材质函数菜单里可以直接拖出。
 
@@ -19,13 +19,13 @@ Cheaply adds contrast similar to pulling in edges in Photoshops Levels tool
 | 引脚 | 类型 | 默认 | 说明 |
 |---|---|---|---|
 | `In` | Vector3 | — | — |
-| `Contrast` | Scalar | — | 0 is default contrast |
+| `Contrast` | Scalar | — | 0 表示对比度不变。 |
 
 ## 3. 输出引脚（实读）
 
-| 引脚 |
-|---|
-| `Result` |
+| 引脚 | 类型 |
+|---|---|
+| `Result` | Float（任意） |
 
 ## 4. 内部构成
 
@@ -33,4 +33,4 @@ Cheaply adds contrast similar to pulling in edges in Photoshops Levels tool
 
 ---
 
-*引脚、默认值、描述、节点数实读于 UE 5.8.4 · 引擎原文*
+*引脚、默认值、描述、节点数实读于 UE 5.8.4 · 引擎原文（中译）*

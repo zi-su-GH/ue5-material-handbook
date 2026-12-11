@@ -2,7 +2,7 @@
 
 > 路径 `/Engine/Functions/Engine_MaterialFunctions01/Texturing/TriplanarCameraVector`
 > 目录 `Engine_MaterialFunctions01/Texturing` · 5 入 1 出 · 26 个内部节点
-> 引擎描述：Applies a texture to the background, similar to a cubemap but uses the same 2d texture for all sides
+> 引擎描述：给背景贴图，像立方体贴图，但六面用同一张 2D 图。
 > 入选依据：人工判断（已有篇目）
 
 ---
@@ -21,13 +21,13 @@
 | `CameraVector` | Vector3 | — | `DotProduct#14`.A、`DotProduct#15`.A、`Multiply`.A | — |
 | `Tiling` | Vector3 | — | `Multiply`.B | — |
 | `Offset` | Vector3 | — | `Add`.A | — |
-| `AxisFadeContrast` | Scalar | — | `MaterialFunctionCall#28`.Power、`MaterialFunctionCall#29`.Power | Used to fade the seams between the 6 textures |
+| `AxisFadeContrast` | Scalar | — | `MaterialFunctionCall#28`.Power、`MaterialFunctionCall#29`.Power | 用来淡化六张贴图之间的接缝。 |
 
 ## 3. 输出引脚（实读）
 
-| 引脚 | 来源 |
-|---|---|
-| `Result` | `LinearInterpolate#14` |
+| 引脚 | 类型 | 来源 |
+|---|---|---|
+| `Result` | Float（任意） | `LinearInterpolate#14` |
 
 ## 4. 内部结构
 

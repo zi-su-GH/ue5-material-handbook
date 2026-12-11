@@ -17,15 +17,15 @@
 
 | 引脚 | 类型 | 默认 | 内部去向 | 说明 |
 |---|---|---|---|---|
-| `Texture Scale` | Vector2 | — | `Divide#4`.B、`Divide#5`.B | Scale factor. Default = 1 |
-| `UVs` | Vector2 | — | `Divide#4`.A | UVs. Only need to plug in if you want a different UV channel. |
+| `Texture Scale` | Vector2 | — | `Divide#4`.B、`Divide#5`.B | 缩放系数，默认 1。 |
+| `UVs` | Vector2 | — | `Divide#4`.A | UV。只有想换 UV 通道时才需要接。 |
 
 ## 3. 输出引脚（实读）
 
-| 引脚 | 来源 |
-|---|---|
-| `UVs` | `Subtract` |
-| `0-1 mask` | `Multiply` |
+| 引脚 | 类型 | 来源 |
+|---|---|---|
+| `UVs` | Float（任意） | `Subtract` |
+| `0-1 mask` | Float（任意） | `Multiply` |
 
 ## 4. 内部结构
 

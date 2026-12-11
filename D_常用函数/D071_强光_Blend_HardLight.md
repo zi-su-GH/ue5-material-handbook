@@ -2,7 +2,7 @@
 
 > 路径 `/Engine/Functions/Engine_MaterialFunctions03/Blends/Blend_HardLight`
 > 目录 `Engine_MaterialFunctions03/Blends` · 2 入 1 出 · 32 个内部节点
-> 引擎描述：Harsher version of Soft Light blend
+> 引擎描述：柔光模式的加强版。
 > 入选依据：目录 Blends 全收
 
 ---
@@ -17,14 +17,14 @@ Overlay 的强化版，对比更狠。
 
 | 引脚 | 类型 | 默认 | 内部去向 | 说明 |
 |---|---|---|---|---|
-| `Blend` | Vector3 | — | `Multiply#2`.A、`ComponentMask#12`、`ComponentMask#13` 等 5 处 | Blend texture input |
-| `Base` | Vector3 | — | `OneMinus#4`、`Multiply#5`.A | Base texture input |
+| `Blend` | Vector3 | — | `Multiply#2`.A、`ComponentMask#12`、`ComponentMask#13` 等 5 处 | 混合贴图输入。 |
+| `Base` | Vector3 | — | `OneMinus#4`、`Multiply#5`.A | 底色贴图输入。 |
 
 ## 3. 输出引脚（实读）
 
-| 引脚 | 来源 | 说明 |
-|---|---|---|
-| `Result` | `Abs` | Harsher version of Soft Light blend |
+| 引脚 | 类型 | 来源 | 说明 |
+|---|---|---|---|
+| `Result` | Float（任意） | `Abs` | 柔光模式的加强版。 |
 
 ## 4. 内部结构
 

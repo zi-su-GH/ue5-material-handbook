@@ -2,7 +2,7 @@
 
 > 路径 `/Engine/Functions/Engine_MaterialFunctions02/Math/CreateThirdOrthogonalVector`
 > 目录 `Engine_MaterialFunctions02/Math` · 2 入 3 出 · 13 个内部节点
-> 引擎描述：Takes two vectors and generates a third orthogonal vector from them. It also ensures that all of the vectors are orthogonal to each other.  The first vectors directon is favored over the second.
+> 引擎描述：由两个向量生成第三个正交向量，三者互相垂直。第一个向量的方向优先。
 > 入选依据：入度 11
 
 ---
@@ -22,11 +22,11 @@
 
 ## 3. 输出引脚（实读）
 
-| 引脚 | 来源 |
-|---|---|
-| `Vector1` | `Normalize#14` |
-| `Vector2` | `MaterialFunctionCall#2` |
-| `Vector3` | `MaterialFunctionCall#1` |
+| 引脚 | 类型 | 来源 |
+|---|---|---|
+| `Vector1` | Float（任意） | `Normalize#14` |
+| `Vector2` | Float（任意） | `MaterialFunctionCall#2` |
+| `Vector3` | Float（任意） | `MaterialFunctionCall#1` |
 
 ## 4. 内部结构
 

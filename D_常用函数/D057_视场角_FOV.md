@@ -2,7 +2,7 @@
 
 > 路径 `/Engine/Functions/Engine_MaterialFunctions02/Utility/FOV`
 > 目录 `Engine_MaterialFunctions02/Utility` · 0 入 3 出 · 10 个内部节点
-> 引擎描述：Returns the current cameras FOV setting
+> 引擎描述：返回当前相机的 FOV。
 > 入选依据：入度 2
 
 ---
@@ -17,11 +17,11 @@
 
 ## 3. 输出引脚（实读）
 
-| 引脚 | 来源 | 说明 |
-|---|---|---|
-| `FOV ` | `ComponentMask#23` | Returns the fov before expensive conversions are run. |
-| `FOV in radians` | `ComponentMask#22` | — |
-| `FOV angle in degrees` | `ComponentMask#19` | — |
+| 引脚 | 类型 | 来源 | 说明 |
+|---|---|---|---|
+| `FOV ` | Float（任意） | `ComponentMask#23` | 返回还没做昂贵换算之前的 FOV。 |
+| `FOV in radians` | Float（任意） | `ComponentMask#22` | — |
+| `FOV angle in degrees` | Float（任意） | `ComponentMask#19` | — |
 
 ## 4. 内部结构
 

@@ -8,7 +8,7 @@
 
 This material function decodes the skeletal mesh animation textures and bone index data packed by the 3DS MAXScript located here: ...Engine\Extras\3dsMaxScripts\StaticMeshSkeletalAnimation.ms. For more information please refer to the guide button with the script and online documentation.
 
-> 以上是引擎写在函数资产上的原文，实读。
+> 引擎写在函数资产上的原文，尚未翻译。
 
 这个函数在材质函数菜单里可以直接拖出。
 
@@ -29,11 +29,11 @@ This material function decodes the skeletal mesh animation textures and bone ind
 
 ## 3. 输出引脚（实读）
 
-| 引脚 |
-|---|
-| `World Position Offset` |
-| `World Space Normals` |
-| `Advanced: Mesh Rotation Axis And Angle` |
+| 引脚 | 类型 |
+|---|---|
+| `World Position Offset` | Float（任意） |
+| `World Space Normals` | Float（任意） |
+| `Advanced: Mesh Rotation Axis And Angle` | Float（任意） |
 
 ## 4. 内部构成
 
@@ -41,4 +41,4 @@ This material function decodes the skeletal mesh animation textures and bone ind
 
 ---
 
-*引脚、默认值、描述、节点数实读于 UE 5.8.4 · 引擎原文*
+*引脚、默认值、描述、节点数实读于 UE 5.8.4 · 引擎原文（英文）*

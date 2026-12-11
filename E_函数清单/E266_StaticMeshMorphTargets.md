@@ -8,7 +8,7 @@
 
 Unpacks Morph Data From the 3ds Max Morph Packer Script
 
-> 以上是引擎写在函数资产上的原文，实读。
+> 引擎写在函数资产上的原文，尚未翻译。
 
 这个函数在材质函数菜单里可以直接拖出。
 
@@ -20,13 +20,13 @@ Unpacks Morph Data From the 3ds Max Morph Packer Script
 
 ## 3. 输出引脚（实读）
 
-| 引脚 | 说明 |
-|---|---|
-| `Morph Target 1 Normals` | — |
-| `---------------` | — |
-| `Morph Target 1 WPO` | — |
-| `Morph Target 2 WPO` | — |
-| `Pivot Position WS` | Returns the pivot point information for each element in world space if that option was chosen in the script at the time the model was processed. The output of this pin is in world space. |
+| 引脚 | 类型 | 说明 |
+|---|---|---|
+| `Morph Target 1 Normals` | Float（任意） | — |
+| `---------------` | Scalar | Vector2 | Vector3 | Vector4 | Float（任意） | MaterialAttributes | Substrate | — |
+| `Morph Target 1 WPO` | Float（任意） | — |
+| `Morph Target 2 WPO` | Float（任意） | — |
+| `Pivot Position WS` | Float（任意） | Returns the pivot point information for each element in world space if that option was chosen in the script at the time the model was processed. The output of this pin is in world space. |
 
 ## 4. 内部构成
 
@@ -34,4 +34,4 @@ Unpacks Morph Data From the 3ds Max Morph Packer Script
 
 ---
 
-*引脚、默认值、描述、节点数实读于 UE 5.8.4 · 引擎原文*
+*引脚、默认值、描述、节点数实读于 UE 5.8.4 · 引擎原文（英文）*

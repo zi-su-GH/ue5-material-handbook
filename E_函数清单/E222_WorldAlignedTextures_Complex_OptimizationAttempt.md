@@ -6,9 +6,9 @@
 
 ## 1. 用途
 
-Tiles a texture in worldspace
+在世界空间平铺贴图。
 
-> 以上是引擎写在函数资产上的原文，实读。
+> 引擎写在函数资产上的说明，实读；中文是译的。
 
 `expose_to_library = false`，菜单里不出现，只能在别的函数内部调用。
 
@@ -19,8 +19,8 @@ Tiles a texture in worldspace
 | 引脚 | 类型 | 默认 | 说明 |
 |---|---|---|---|
 | `Diffuse Texture Object` | Texture2D | — | — |
-| `TextureSize` | Vector3 | — | Size of texture in worldspace units |
-| `Texture Size Z projection` | Vector3 | — | Size of texture in worldspace units |
+| `TextureSize` | Vector3 | — | 贴图在世界空间里的尺寸（厘米）。 |
+| `Texture Size Z projection` | Vector3 | — | 贴图在世界空间里的尺寸（厘米）。 |
 | `Use seperate settings for Z projection` | Static_Bool | — | — |
 | `Use seperate texture for Z projection` | Static_Bool | — | — |
 | `Z Plane Diffuse Texture Object` | Texture2D | — | — |
@@ -28,38 +28,38 @@ Tiles a texture in worldspace
 | `ProjectionTransitionContrast` | Scalar | — | — |
 | `Use Texture Alpha Heightmap to Refine the Transistion` | Static_Bool | — | Defaults to false. |
 | `HeightLerpTransitionContrast` | Scalar | — | — |
-| `PickTheDiffuseHeightChannel` | Static_Bool | — | Default = False |
-| `TheDiffuseHeightChannel` | Vector4 | — | (If pick the diffuse height channel == true)  (1,0,0,0) will use the diffuse red channel as the height map. (0,1,0,0) will use the green channel etc. |
+| `PickTheDiffuseHeightChannel` | Static_Bool | — | 默认关。 |
+| `TheDiffuseHeightChannel` | Vector4 | — | (If pick the diffuse height channel == true) (1,0,0,0) will use the diffuse red channel as the height map. (0,1,0,0) will use the green channel etc. |
 | `    -------------` | Static_Bool | — | ------------- |
 | `NormalTextureObject` | Texture2D | — | — |
-| `World Space Normals` | Static_Bool | — | This switch defaults to true. If left true ensure that tangent space normals is turned off in the shaders properties panel.   . |
+| `World Space Normals` | Static_Bool | — | This switch defaults to true. If left true ensure that tangent space normals is turned off in the shaders properties panel. . |
 | `UseHighQualityNormals` | Static_Bool | — | This switch defaults to true |
-| `OptimizeHighQualityNormals (see comment)` | Static_Bool | — | This switch defaults to false. This switch moves several operations out of the pixel shader and into the vertex shader. Which should be faster to run in most cases.  Enable high quality normals and connect all of the UV outputs. from this function to the corresponding custom uv inputs on the base shader. Multiple world aligned normal functions can use this technique at the same time. Only one node needs to connect to the uv inputs. |
+| `OptimizeHighQualityNormals (see comment)` | Static_Bool | — | This switch defaults to false. This switch moves several operations out of the pixel shader and into the vertex shader. Which should be faster to run in most cases. Enable high quality normals and connect all of the UV outputs. from this function to the corresponding custom uv inputs on the base shader. Multiple world aligned normal functions can use this technique at the same time. Only one node needs to connect to the uv inputs. |
 | `  -------------` | Static_Bool | — | ------------- |
-| `Export Float 4` | Static_Bool | — | Default = False |
+| `Export Float 4` | Static_Bool | — | 默认关。 |
 | `     -------------` | Static_Bool | — | ------------- |
 | `WorldPosition` | Vector3 | — | — |
 | `World Space Normal` | Vector3 | — | — |
 
 ## 3. 输出引脚（实读）
 
-| 引脚 |
-|---|
-| `XYZ Diffuse Texture` |
-| `XY Diffuse Texture` |
-| `Z Diffuse Texture` |
-| `-------------` |
-| `Normal XYZ Texture` |
-| `Normal XYZ Flat Top` |
-| `Normal XY Texture` |
-| `Normal Z Texture` |
-| `-------` |
-| `Opti Normal - Custom UV 2` |
-| `Opti Normal - Custom UV 3` |
-| `Opti Normal - Custom UV 4` |
-| `Opti Normal - Custom UV 5` |
-| `Opti Normal - Custom UV 6` |
-| `Opti Normal - Custom UV 7` |
+| 引脚 | 类型 |
+|---|---|
+| `XYZ Diffuse Texture` | Float（任意） |
+| `XY Diffuse Texture` | Float（任意） |
+| `Z Diffuse Texture` | Unknown |
+| `-------------` | Scalar | Vector2 | Vector3 | Vector4 | Float（任意） | MaterialAttributes | Substrate |
+| `Normal XYZ Texture` | Unknown |
+| `Normal XYZ Flat Top` | Unknown |
+| `Normal XY Texture` | Unknown |
+| `Normal Z Texture` | Unknown |
+| `-------` | Scalar | Vector2 | Vector3 | Vector4 | Float（任意） | MaterialAttributes | Substrate |
+| `Opti Normal - Custom UV 2` | Scalar | Vector2 | Vector3 | Vector4 | Float（任意） | MaterialAttributes | Substrate |
+| `Opti Normal - Custom UV 3` | Scalar | Vector2 | Vector3 | Vector4 | Float（任意） | MaterialAttributes | Substrate |
+| `Opti Normal - Custom UV 4` | Scalar | Vector2 | Vector3 | Vector4 | Float（任意） | MaterialAttributes | Substrate |
+| `Opti Normal - Custom UV 5` | Scalar | Vector2 | Vector3 | Vector4 | Float（任意） | MaterialAttributes | Substrate |
+| `Opti Normal - Custom UV 6` | Scalar | Vector2 | Vector3 | Vector4 | Float（任意） | MaterialAttributes | Substrate |
+| `Opti Normal - Custom UV 7` | Scalar | Vector2 | Vector3 | Vector4 | Float（任意） | MaterialAttributes | Substrate |
 
 ## 4. 内部构成
 
@@ -67,4 +67,4 @@ Tiles a texture in worldspace
 
 ---
 
-*引脚、默认值、描述、节点数实读于 UE 5.8.4 · 引擎原文*
+*引脚、默认值、描述、节点数实读于 UE 5.8.4 · 引擎原文（中译）*

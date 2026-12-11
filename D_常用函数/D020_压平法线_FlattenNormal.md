@@ -2,7 +2,7 @@
 
 > 路径 `/Engine/Functions/Engine_MaterialFunctions01/Texturing/FlattenNormal`
 > 目录 `Engine_MaterialFunctions01/Texturing` · 2 入 1 出 · 5 个内部节点
-> 引擎描述：Lerps a NormalMap with 0,0,1
+> 引擎描述：把法线图和 (0,0,1) 插值。
 > 入选依据：人工判断（已有篇目）
 
 ---
@@ -22,9 +22,9 @@
 
 ## 3. 输出引脚（实读）
 
-| 引脚 | 来源 |
-|---|---|
-| `Result` | `LinearInterpolate` |
+| 引脚 | 类型 | 来源 |
+|---|---|---|
+| `Result` | Float（任意） | `LinearInterpolate` |
 
 ## 4. 内部结构
 

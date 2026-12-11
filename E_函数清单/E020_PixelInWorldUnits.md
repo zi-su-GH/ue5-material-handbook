@@ -21,9 +21,9 @@
 
 ## 3. 输出引脚（实读）
 
-| 引脚 |
-|---|
-| `PixelInWorldUnits` |
+| 引脚 | 类型 |
+|---|---|
+| `PixelInWorldUnits` | Float（任意） |
 
 ## 4. 内部构成
 

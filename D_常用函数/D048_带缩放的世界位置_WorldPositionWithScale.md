@@ -2,7 +2,7 @@
 
 > 路径 `/Engine/Functions/Engine_MaterialFunctions02/Texturing/WorldPositionWithScale`
 > 目录 `Engine_MaterialFunctions02/Texturing` · 1 入 3 出 · 9 个内部节点
-> 引擎描述：WorldPosition divided by a number and split into common configurations.
+> 引擎描述：世界坐标除以一个数，再拆成几种常用组合输出。
 > 入选依据：入度 2
 
 ---
@@ -21,11 +21,11 @@
 
 ## 3. 输出引脚（实读）
 
-| 引脚 | 来源 |
-|---|---|
-| `XYZ` | `ComponentMask#13` |
-| `XY` | `ComponentMask#14` |
-| `Z` | `ComponentMask#17` |
+| 引脚 | 类型 | 来源 |
+|---|---|---|
+| `XYZ` | Float（任意） | `ComponentMask#13` |
+| `XY` | Float（任意） | `ComponentMask#14` |
+| `Z` | Float（任意） | `ComponentMask#17` |
 
 ## 4. 内部结构
 

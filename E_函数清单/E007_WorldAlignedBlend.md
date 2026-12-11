@@ -25,11 +25,11 @@
 
 ## 3. 输出引脚（实读）
 
-| 引脚 | 说明 |
-|---|---|
-| `Alpha` | Default Output uses PixelNormalWS. Gives the best result but won't allow you to blend normal maps, since it would be a reentrant expression. Use one of the other two outputs for blending Normals. |
-| `w/ Explicit Normal` | Useful if you want a specific normal map to affect the blend. Useful if you need the added detail and need to blend a normal map. For a cliff/grass material use this and specify the Rock's normal on the input side. |
-| `w/Vertex Normals` | The simplest blend that will only be based on the mesh's vertices, not any normal maps. Will work anywhere. |
+| 引脚 | 类型 | 说明 |
+|---|---|---|
+| `Alpha` | Unknown | Default Output uses PixelNormalWS. Gives the best result but won't allow you to blend normal maps, since it would be a reentrant expression. Use one of the other two outputs for blending Normals. |
+| `w/ Explicit Normal` | Unknown | Useful if you want a specific normal map to affect the blend. Useful if you need the added detail and need to blend a normal map. For a cliff/grass material use this and specify the Rock's normal on the input side. |
+| `w/Vertex Normals` | Unknown | The simplest blend that will only be based on the mesh's vertices, not any normal maps. Will work anywhere. |
 
 ## 4. 内部构成
 

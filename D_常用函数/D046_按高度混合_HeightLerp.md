@@ -2,7 +2,7 @@
 
 > 路径 `/Engine/Functions/Engine_MaterialFunctions02/Texturing/HeightLerp`
 > 目录 `Engine_MaterialFunctions02/Texturing` · 5 入 3 出 · 18 个内部节点
-> 引擎描述：Lerp between two values or textures based off of a height map and a transition value.
+> 引擎描述：按一张高度图和过渡值，在两个值或贴图之间插值。
 > 入选依据：入度 3
 
 ---
@@ -17,19 +17,19 @@
 
 | 引脚 | 类型 | 默认 | 内部去向 | 说明 |
 |---|---|---|---|---|
-| `A` | Vector3 | — | `LinearInterpolate`.A | Enter a color or texture. This texture Acts as the base. |
-| `B` | Vector3 | — | `LinearInterpolate`.B | Enter a color or texture. This texture is exposed as the Transistion Phase increases. |
-| `Transition Phase` | Scalar | — | `Multiply`.A | Enter a value between 0-1. |
-| `Height Texture` | Scalar | — | `Subtract`.A | Enter a grayscale heightmap with values between 0-1. |
-| `Contrast` | Scalar | — | `MaterialFunctionCall`.Contrast | Uses cheap contrast function and adds one instruction. |
+| `A` | Vector3 | — | `LinearInterpolate`.A | 输入颜色或贴图，作为底色。 |
+| `B` | Vector3 | — | `LinearInterpolate`.B | 输入颜色或贴图，随过渡相位增大逐渐显现。 |
+| `Transition Phase` | Scalar | — | `Multiply`.A | 输入 0–1 的值。 |
+| `Height Texture` | Scalar | — | `Subtract`.A | 输入灰度高度图，值在 0–1。 |
+| `Contrast` | Scalar | — | `MaterialFunctionCall`.Contrast | 内部用廉价对比度函数，多一条指令。 |
 
 ## 3. 输出引脚（实读）
 
-| 引脚 | 来源 | 说明 |
-|---|---|---|
-| `Results` | `LinearInterpolate` | Lerped result of value a and b based off of the input heightmap and transition value. |
-| `Alpha` | `ComponentMask#22` | Value used in lerp function. |
-| `Lerp Alpha No Contrast` | `ComponentMask#3` | Value used in lerp function. |
+| 引脚 | 类型 | 来源 | 说明 |
+|---|---|---|---|
+| `Results` | Float（任意） | `LinearInterpolate` | 按高度图和过渡值在 a、b 之间插值的结果。 |
+| `Alpha` | Float（任意） | `ComponentMask#22` | 插值系数。 |
+| `Lerp Alpha No Contrast` | Float（任意） | `ComponentMask#3` | 插值系数。 |
 
 ## 4. 内部结构
 

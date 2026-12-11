@@ -8,7 +8,7 @@
 
 Generate a Catmull-Rom spline.
 
-> 以上是引擎写在函数资产上的原文，实读。
+> 引擎写在函数资产上的原文，尚未翻译。
 
 这个函数在材质函数菜单里可以直接拖出。
 
@@ -27,13 +27,13 @@ Generate a Catmull-Rom spline.
 
 ## 3. 输出引脚（实读）
 
-| 引脚 | 说明 |
-|---|---|
-| `UnnormalizedTangent` | — |
-| `T position` | A world position sampled at t. |
-| `T Tangent` | Vector down the length of the spline. |
-| `T Bi-normal` | — |
-| `T Normal` | — |
+| 引脚 | 类型 | 说明 |
+|---|---|---|
+| `UnnormalizedTangent` | Float（任意） | — |
+| `T position` | Float（任意） | A world position sampled at t. |
+| `T Tangent` | Float（任意） | Vector down the length of the spline. |
+| `T Bi-normal` | Float（任意） | — |
+| `T Normal` | Float（任意） | — |
 
 ## 4. 内部构成
 
@@ -41,4 +41,4 @@ Generate a Catmull-Rom spline.
 
 ---
 
-*引脚、默认值、描述、节点数实读于 UE 5.8.4 · 引擎原文*
+*引脚、默认值、描述、节点数实读于 UE 5.8.4 · 引擎原文（英文）*

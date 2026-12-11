@@ -8,7 +8,7 @@
 
 The material function will align a particle, or plane, to a normalized velocity vector, and scale on that axis while maintaining it's screen-alignment. The distortion along the velocity vector disappears when the vector and the viewer's line of sight align. The module can be used to represent velocity aligned ellipsoidal shapes on quads.
 
-> 以上是引擎写在函数资产上的原文，实读。
+> 引擎写在函数资产上的原文，尚未翻译。
 
 这个函数在材质函数菜单里可以直接拖出。
 
@@ -33,11 +33,11 @@ The material function will align a particle, or plane, to a normalized velocity 
 
 ## 3. 输出引脚（实读）
 
-| 引脚 | 说明 |
-|---|---|
-| `Opacity Mask` | — |
-| `World Space Normal` | These normals are in world space. Ensure that tangent space normals are unchecked in your material's details panel. |
-| `World Position Offset` | — |
+| 引脚 | 类型 | 说明 |
+|---|---|---|
+| `Opacity Mask` | Vector3 | — |
+| `World Space Normal` | Float（任意） | These normals are in world space. Ensure that tangent space normals are unchecked in your material's details panel. |
+| `World Position Offset` | Float（任意） | — |
 
 ## 4. 内部构成
 
@@ -45,4 +45,4 @@ The material function will align a particle, or plane, to a normalized velocity 
 
 ---
 
-*引脚、默认值、描述、节点数实读于 UE 5.8.4 · 引擎原文*
+*引脚、默认值、描述、节点数实读于 UE 5.8.4 · 引擎原文（英文）*

@@ -20,7 +20,7 @@
 | `base_color` | Vector3 | — | Albedo, in the case of dielectrics or the F0 color in the case of metals. |
 | `base_diffuse_roughness` | Scalar | — | Roughness of the diffuse microfacets |
 | `base_metalness` | Scalar | — | Blend factor for the mixture of the metallic base with the dielectric-base [ 0, 1 ] |
-| `specular_weight` | Scalar | — | Scalar multiplier to specular color  [ 0, 1 ] |
+| `specular_weight` | Scalar | — | Scalar multiplier to specular color [ 0, 1 ] |
 | `specular_color` | Vector3 | — | Tints either the dielectric fresnel factor or the reflection albedo depending on the setting of the metallic property |
 | `specular_roughness` | Scalar | — | Roughness of NDF of specular lobe |
 | `specular_ior` | Scalar | — | IOR of the specular lobe (range 1 -> 3) |
@@ -60,11 +60,11 @@
 
 ## 3. 输出引脚（实读）
 
-| 引脚 |
-|---|
-| `OpenPBR_FrontMaterial` |
-| `OpacityMask` |
-| `Refraction (IOR)` |
+| 引脚 | 类型 |
+|---|---|
+| `OpenPBR_FrontMaterial` | Substrate |
+| `OpacityMask` | Float（任意） |
+| `Refraction (IOR)` | Unknown |
 
 ## 4. 内部构成
 

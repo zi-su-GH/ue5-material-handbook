@@ -2,7 +2,7 @@
 
 > 路径 `/Engine/Functions/Engine_MaterialFunctions02/Math/MakeVectorsOrthogonal`
 > 目录 `Engine_MaterialFunctions02/Math` · 3 入 3 出 · 14 个内部节点
-> 引擎描述：Makes vectors orthagonal by using the cross product of the vectors.
+> 引擎描述：用两个向量的叉积让它们正交。
 > 入选依据：入度 7
 
 ---
@@ -23,11 +23,11 @@
 
 ## 3. 输出引脚（实读）
 
-| 引脚 | 来源 |
-|---|---|
-| `Vector1` | `CrossProduct#8` |
-| `Vector2` | `CrossProduct#10` |
-| `Vector3` | `CrossProduct#12` |
+| 引脚 | 类型 | 来源 |
+|---|---|---|
+| `Vector1` | Float（任意） | `CrossProduct#8` |
+| `Vector2` | Float（任意） | `CrossProduct#10` |
+| `Vector3` | Float（任意） | `CrossProduct#12` |
 
 ## 4. 内部结构
 

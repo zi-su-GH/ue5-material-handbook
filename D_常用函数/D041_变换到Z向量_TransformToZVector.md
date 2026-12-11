@@ -2,7 +2,7 @@
 
 > 路径 `/Engine/Functions/Engine_MaterialFunctions02/Math/TransformToZVector`
 > 目录 `Engine_MaterialFunctions02/Math` · 3 入 1 出 · 10 个内部节点
-> 引擎描述：This transforms a vector based on a Z vector and generated orthogonal X and Y vectors. Useful for transforming worldposition based on Hit normals etc.
+> 引擎描述：按 Z 向量生成正交的 X、Y，再变换向量。常用于按命中法线变换世界坐标。
 > 入选依据：入度 2
 
 ---
@@ -19,13 +19,13 @@
 |---|---|---|---|---|
 | `Vector to Transform` | Vector3 | — | `Subtract`.A | — |
 | `Z Vector` | Vector3 | — | `Normalize`.VectorInput | — |
-| `Center Location` | Vector3 | — | `Subtract`.B | Center Location will be subtracted from the Transformed Vector which is useful for centering the transformed vectors around something like ObjectPosition for example. Defaults to 0. |
+| `Center Location` | Vector3 | — | `Subtract`.B | 中心点会从变换结果里减掉，用来让变换后的向量以某个点（比如物体位置）为中心。默认 0。 |
 
 ## 3. 输出引脚（实读）
 
-| 引脚 | 来源 |
-|---|---|
-| `Result` | `MaterialFunctionCall#25` |
+| 引脚 | 类型 | 来源 |
+|---|---|---|
+| `Result` | Float（任意） | `MaterialFunctionCall#25` |
 
 ## 4. 内部结构
 

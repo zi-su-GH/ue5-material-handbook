@@ -8,7 +8,7 @@
 
 Pushes the Diffuse and Normal textures along the flow map vectors. See Material'/Engine/Functions/Engine_MaterialFunctions02/ExampleContent/FlowMaps.FlowMaps' for setting suggestions or additional techniques.
 
-> 以上是引擎写在函数资产上的原文，实读。
+> 引擎写在函数资产上的原文，尚未翻译。
 
 这个函数在材质函数菜单里可以直接拖出。
 
@@ -29,12 +29,12 @@ Pushes the Diffuse and Normal textures along the flow map vectors. See Material'
 
 ## 3. 输出引脚（实读）
 
-| 引脚 | 说明 |
-|---|---|
-| `Diffuse` | — |
-| `Diffuse Alpha` | — |
-| `Normal` | — |
-| `Distortion` | R= amount of distortion for lerp sample A. G= distortion amount for Lerp input B.  B= Lerp Alpha. A= Lerped Distortion amounts. This is useful for modulating normals by the amount of movement that occurs in the texture. I.e. Lerp ((0,0,1), (This nodes normal output), (This nodes distortions alpha channel)) to only display the normals where the waves are currently highest. |
+| 引脚 | 类型 | 说明 |
+|---|---|---|
+| `Diffuse` | Float（任意） | — |
+| `Diffuse Alpha` | Float（任意） | — |
+| `Normal` | Float（任意） | — |
+| `Distortion` | Float（任意） | R= amount of distortion for lerp sample A. G= distortion amount for Lerp input B. B= Lerp Alpha. A= Lerped Distortion amounts. This is useful for modulating normals by the amount of movement that occurs in the texture. I.e. Lerp ((0,0,1), (This nodes normal output), (This nodes distortions alpha channel)) to only display the normals where the waves are currently highest. |
 
 ## 4. 内部构成
 
@@ -42,4 +42,4 @@ Pushes the Diffuse and Normal textures along the flow map vectors. See Material'
 
 ---
 
-*引脚、默认值、描述、节点数实读于 UE 5.8.4 · 引擎原文*
+*引脚、默认值、描述、节点数实读于 UE 5.8.4 · 引擎原文（英文）*

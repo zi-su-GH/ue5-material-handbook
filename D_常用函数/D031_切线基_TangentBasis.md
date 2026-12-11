@@ -2,7 +2,7 @@
 
 > 路径 `/Engine/Functions/Engine_MaterialFunctions02/TangentBasis`
 > 目录 `Engine_MaterialFunctions02` · 0 入 3 出 · 12 个内部节点
-> 引擎描述：Retrieves the tangent basis in world space
+> 引擎描述：取世界空间的切线基。
 > 入选依据：入度 3
 
 ---
@@ -17,11 +17,11 @@
 
 ## 3. 输出引脚（实读）
 
-| 引脚 | 来源 |
-|---|---|
-| `X U` | `Normalize#2` |
-| `Y V` | `Normalize#5` |
-| `Z W` | `Normalize#6` |
+| 引脚 | 类型 | 来源 |
+|---|---|---|
+| `X U` | Float（任意） | `Normalize#2` |
+| `Y V` | Float（任意） | `Normalize#5` |
+| `Z W` | Float（任意） | `Normalize#6` |
 
 ## 4. 内部结构
 

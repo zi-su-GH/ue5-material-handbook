@@ -17,15 +17,15 @@
 
 | 引脚 | 类型 | 默认 | 内部去向 | 说明 |
 |---|---|---|---|---|
-| `XY` | Vector2 | — | `ComponentMask#0`、`ComponentMask#2` | Input the Vector2 you want swizzled |
-| `XYZ` | Vector3 | — | `ComponentMask#4`、`ComponentMask#5`、`ComponentMask#7` | Input Vector3 you want Swizzled |
+| `XY` | Vector2 | — | `ComponentMask#0`、`ComponentMask#2` | 接要重排分量的 Vector2。 |
+| `XYZ` | Vector3 | — | `ComponentMask#4`、`ComponentMask#5`、`ComponentMask#7` | 接要重排分量的 Vector3。 |
 
 ## 3. 输出引脚（实读）
 
-| 引脚 | 来源 |
-|---|---|
-| `YX` | `AppendVector#0` |
-| `YXZ` | `AppendVector#4` |
+| 引脚 | 类型 | 来源 |
+|---|---|---|
+| `YX` | Float（任意） | `AppendVector#0` |
+| `YXZ` | Float（任意） | `AppendVector#4` |
 
 ## 4. 内部结构
 

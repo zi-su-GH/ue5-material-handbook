@@ -8,7 +8,7 @@
 
 This material function decodes the skeletal mesh animation textures and bone index data packed by the 3DS MAXScript located here: ...Engine\Extras\3dsMaxScripts\StaticMeshSkeletalAnimation.ms. When using this material function in a chain, feed the output vectors to the subsequent material function. You'll only need to pipe the normal texture input into the last material function. The last instance of the function should be connected to the base materials custom uv inputs.  For more information please refer to the guide button with the script and online documentation.
 
-> 以上是引擎写在函数资产上的原文，实读。
+> 引擎写在函数资产上的原文，尚未翻译。
 
 这个函数在材质函数菜单里可以直接拖出。
 
@@ -31,21 +31,21 @@ This material function decodes the skeletal mesh animation textures and bone ind
 
 ## 3. 输出引脚（实读）
 
-| 引脚 |
-|---|
-| `World Position Offset` |
-| `World Space Normals` |
-| `Custom UV 2` |
-| `Custom UV 3` |
-| `Custom UV 4` |
-| `Custom UV 5` |
-| `Custom UV 6` |
-| `Updated Vertex Shader X Vector` |
-| `Updated Vertex Shader Y Vector` |
-| `Updated Vertex Shader Z Vector` |
-| `Updated Pixel Shader X Vector` |
-| `Updated Pixel Shader Y Vector` |
-| `Updated Pixel Shader Z Vector` |
+| 引脚 | 类型 |
+|---|---|
+| `World Position Offset` | Float（任意） |
+| `World Space Normals` | Float（任意） |
+| `Custom UV 2` | Float（任意） |
+| `Custom UV 3` | Float（任意） |
+| `Custom UV 4` | Float（任意） |
+| `Custom UV 5` | Float（任意） |
+| `Custom UV 6` | Float（任意） |
+| `Updated Vertex Shader X Vector` | Float（任意） |
+| `Updated Vertex Shader Y Vector` | Float（任意） |
+| `Updated Vertex Shader Z Vector` | Float（任意） |
+| `Updated Pixel Shader X Vector` | Float（任意） |
+| `Updated Pixel Shader Y Vector` | Float（任意） |
+| `Updated Pixel Shader Z Vector` | Float（任意） |
 
 ## 4. 内部构成
 
@@ -53,4 +53,4 @@ This material function decodes the skeletal mesh animation textures and bone ind
 
 ---
 
-*引脚、默认值、描述、节点数实读于 UE 5.8.4 · 引擎原文*
+*引脚、默认值、描述、节点数实读于 UE 5.8.4 · 引擎原文（英文）*

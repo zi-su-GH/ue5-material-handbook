@@ -8,7 +8,7 @@
 
 Gives independent texturing control for both sides of a two-sided material.  Will have no effect on non-two sided materials.
 
-> 以上是引擎写在函数资产上的原文，实读。
+> 引擎写在函数资产上的原文，尚未翻译。
 
 这个函数在材质函数菜单里可以直接拖出。
 
@@ -23,10 +23,10 @@ Gives independent texturing control for both sides of a two-sided material.  Wil
 
 ## 3. 输出引脚（实读）
 
-| 引脚 | 说明 |
-|---|---|
-| `Texture Blend Output` | Result |
-| `Mask` | Outputs only the mask, ignoring texturing |
+| 引脚 | 类型 | 说明 |
+|---|---|---|
+| `Texture Blend Output` | Float（任意） | Result |
+| `Mask` | Float（任意） | Outputs only the mask, ignoring texturing |
 
 ## 4. 内部构成
 
@@ -34,4 +34,4 @@ Gives independent texturing control for both sides of a two-sided material.  Wil
 
 ---
 
-*引脚、默认值、描述、节点数实读于 UE 5.8.4 · 引擎原文*
+*引脚、默认值、描述、节点数实读于 UE 5.8.4 · 引擎原文（英文）*

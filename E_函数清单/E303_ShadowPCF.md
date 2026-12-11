@@ -8,7 +8,7 @@
 
 Computes adjusted UV for gather, UV interpolation, and SlopeBias for PCF
 
-> 以上是引擎写在函数资产上的原文，实读。
+> 引擎写在函数资产上的原文，尚未翻译。
 
 `expose_to_library = false`，菜单里不出现，只能在别的函数内部调用。
 
@@ -30,13 +30,13 @@ Computes adjusted UV for gather, UV interpolation, and SlopeBias for PCF
 
 ## 3. 输出引脚（实读）
 
-| 引脚 | 说明 |
-|---|---|
-| `AdjustedUV` | — |
-| `Lerp` | — |
-| `SlopeBias` | — |
-| `Backface` | Zero if output is backface, based on vertex normal |
-| `Clip` | One if output is outside frustum |
+| 引脚 | 类型 | 说明 |
+|---|---|---|
+| `AdjustedUV` | Float（任意） | — |
+| `Lerp` | Float（任意） | — |
+| `SlopeBias` | Float（任意） | — |
+| `Backface` | Float（任意） | Zero if output is backface, based on vertex normal |
+| `Clip` | Unknown | One if output is outside frustum |
 
 ## 4. 内部构成
 
@@ -44,4 +44,4 @@ Computes adjusted UV for gather, UV interpolation, and SlopeBias for PCF
 
 ---
 
-*引脚、默认值、描述、节点数实读于 UE 5.8.4 · 引擎原文*
+*引脚、默认值、描述、节点数实读于 UE 5.8.4 · 引擎原文（英文）*

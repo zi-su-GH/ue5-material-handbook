@@ -2,7 +2,7 @@
 
 > 路径 `/Engine/Functions/Engine_MaterialFunctions03/Blends/Blend_Overlay`
 > 目录 `Engine_MaterialFunctions03/Blends` · 2 入 1 出 · 29 个内部节点
-> 引擎描述：Emulates Photoshop's overlay blend mode.  Lighter pixels will become lighter, darker will become darker.
+> 引擎描述：模拟 Photoshop 的叠加模式：亮的更亮，暗的更暗。
 > 入选依据：目录 Blends 全收
 
 ---
@@ -17,14 +17,14 @@
 
 | 引脚 | 类型 | 默认 | 内部去向 | 说明 |
 |---|---|---|---|---|
-| `Blend` | Vector3 | — | `Multiply#9`.B、`OneMinus#6` | Blend texture input |
-| `Base` | Vector3 | — | `Multiply#8`.A、`ComponentMask#7`、`ComponentMask#5` 等 5 处 | Base texture input |
+| `Blend` | Vector3 | — | `Multiply#9`.B、`OneMinus#6` | 混合贴图输入。 |
+| `Base` | Vector3 | — | `Multiply#8`.A、`ComponentMask#7`、`ComponentMask#5` 等 5 处 | 底色贴图输入。 |
 
 ## 3. 输出引脚（实读）
 
-| 引脚 | 来源 | 说明 |
-|---|---|---|
-| `Result` | `AppendVector#2` | Emulates Photoshop's Overlay blend.  The order of inputs does change the result. |
+| 引脚 | 类型 | 来源 | 说明 |
+|---|---|---|---|
+| `Result` | Float（任意） | `AppendVector#2` | 模拟 Photoshop 的叠加混合。输入顺序会改变结果。 |
 
 ## 4. 内部结构
 

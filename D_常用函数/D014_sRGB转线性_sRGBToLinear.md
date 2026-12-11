@@ -2,7 +2,7 @@
 
 > 路径 `/Engine/Functions/Engine_MaterialFunctions01/ImageAdjustment/sRGBToLinear`
 > 目录 `Engine_MaterialFunctions01/ImageAdjustment` · 1 入 1 出 · 12 个内部节点
-> 引擎描述：Convert sRGB to Linear
+> 引擎描述：sRGB 转线性。
 > 入选依据：入度 5
 
 ---
@@ -17,13 +17,13 @@
 
 | 引脚 | 类型 | 默认 | 内部去向 | 说明 |
 |---|---|---|---|---|
-| `sRGB` | Scalar | — | `If`.A、`Multiply#0`.A、`Add`.A | sRGB Value |
+| `sRGB` | Scalar | — | `If`.A、`Multiply#0`.A、`Add`.A | sRGB 值。 |
 
 ## 3. 输出引脚（实读）
 
-| 引脚 | 来源 |
-|---|---|
-| `Linear` | `If` |
+| 引脚 | 类型 | 来源 |
+|---|---|---|
+| `Linear` | Unknown | `If` |
 
 ## 4. 内部结构
 

@@ -2,7 +2,7 @@
 
 > 路径 `/Engine/Functions/Engine_MaterialFunctions02/PivotPainter2/ms_PivotPainter2_DecodeAxisVector`
 > 目录 `Engine_MaterialFunctions02/PivotPainter2` · 1 入 1 出 · 5 个内部节点
-> 引擎描述：Transforms Pivot Painter 2.0's local space vector info into world space vectors.
+> 引擎描述：把 Pivot Painter 2.0 的局部空间向量转成世界空间向量。
 > 入选依据：入度 2
 
 ---
@@ -17,13 +17,13 @@ Pivot Painter 2 配套：把局部空间向量解码回世界空间。
 
 | 引脚 | 类型 | 默认 | 内部去向 | 说明 |
 |---|---|---|---|---|
-| `Axis Vector RGB` | Vector3 | — | `ConstantBiasScale` | Input RGB vector information from a Pivot Painter 2 texture that output those values. |
+| `Axis Vector RGB` | Vector3 | — | `ConstantBiasScale` | 接 Pivot Painter 2 输出该值的贴图 RGB。 |
 
 ## 3. 输出引脚（实读）
 
-| 引脚 | 来源 | 说明 |
-|---|---|---|
-| `Result` | `Normalize` | The input axis vector information has now been transformed to world space. |
+| 引脚 | 类型 | 来源 | 说明 |
+|---|---|---|---|
+| `Result` | Float（任意） | `Normalize` | 输入轴向量已转换到世界空间。 |
 
 ## 4. 内部结构
 

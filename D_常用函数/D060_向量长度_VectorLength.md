@@ -2,7 +2,7 @@
 
 > 路径 `/Engine/Functions/Engine_MaterialFunctions02/Utility/VectorLength`
 > 目录 `Engine_MaterialFunctions02/Utility` · 2 入 2 出 · 7 个内部节点
-> 引擎描述：Returns a vectors length.
+> 引擎描述：返回向量长度。
 > 入选依据：入度 14
 
 ---
@@ -22,10 +22,10 @@
 
 ## 3. 输出引脚（实读）
 
-| 引脚 | 来源 |
-|---|---|
-| `V3 Length` | `Distance#4` |
-| `V2 Length` | `Distance#5` |
+| 引脚 | 类型 | 来源 |
+|---|---|---|
+| `V3 Length` | Float（任意） | `Distance#4` |
+| `V2 Length` | Float（任意） | `Distance#5` |
 
 ## 4. 内部结构
 
