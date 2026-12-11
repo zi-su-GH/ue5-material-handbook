@@ -31,7 +31,7 @@
 
 共 16 个节点：`Constant` ×3、`FunctionOutput` ×2、`FunctionInput` ×2、`Divide` ×2、`SphereMask` ×2、`Add` ×1、`TextureCoordinate` ×1、`Subtract` ×1、`MaterialFunctionCall` ×1、`Multiply` ×1。
 
-关键参数：`Constant` = 1；`Constant` = 0.5。
+关键参数：`Constant` = 1；`Constant` = 0.5 ×2。
 
 内部调用：`BreakOutFloat2Components`。
 

@@ -30,7 +30,7 @@
 
 共 9 个节点：`Constant3Vector` ×2、`FunctionInput` ×2、`FunctionOutput` ×1、`Normalize` ×1、`RotateAboutAxis` ×1、`Constant` ×1、`Add` ×1。
 
-关键参数：`Constant3Vector` = (1, 1, 1)；`Constant` = 0；`Constant3Vector` = (0, 1, 0)。
+关键参数：`Constant3Vector` = (1, 1, 1)；`Constant3Vector` = (0, 1, 0)；`Constant` = 0。
 
 全部连线（上游 → 下游.引脚）：
 

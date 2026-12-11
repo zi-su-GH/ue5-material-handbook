@@ -30,8 +30,6 @@
 
 共 16 个节点：`Add` ×4、`FunctionInput` ×2、`Multiply` ×2、`FunctionOutput` ×1、`Constant2Vector` ×1、`MaterialFunctionCall` ×1、`TextureSample` ×1、`Custom` ×1、`ViewProperty` ×1、`AppendVector` ×1、`ScreenPosition` ×1。
 
-关键参数：`Constant2Vector` = (64.0, 64.0)。
-
 内部调用：`ScreenAlignedPixelToPixelUVs`。
 
 纹理采样节点 1 个。

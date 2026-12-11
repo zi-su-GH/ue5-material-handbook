@@ -36,7 +36,7 @@
 
 共 82 个节点：`Multiply` ×13、`Subtract` ×9、`CameraPositionWS` ×7、`FunctionInput` ×6、`Constant` ×5、`Add` ×4、`Distance` ×4、`CameraVectorWS` ×4、`FunctionOutput` ×3、`Divide` ×3、`If` ×3、`StaticSwitch` ×3、`SquareRoot` ×2、`DotProduct` ×2、`ActorPositionWS` ×2、`Custom` ×2、`StaticBool` ×2、`MaterialFunctionCall` ×2、`Normalize` ×1、`Clamp` ×1、`SceneDepth` ×1、`Abs` ×1、`Min` ×1、`Max` ×1。
 
-关键参数：`Constant` = 0；`Constant` = 1。
+关键参数：`Constant` = 0 ×4；`Constant` = 1。
 
 内部调用：`CameraDirectionVector`、`WorldPositionBehindTranslucency`。
 

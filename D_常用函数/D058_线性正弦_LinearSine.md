@@ -34,7 +34,7 @@
 
 共 34 个节点：`Constant` ×6、`Multiply` ×6、`FunctionInput` ×4、`FunctionOutput` ×3、`StaticSwitch` ×3、`LinearInterpolate` ×2、`ConstantBiasScale` ×2、`StaticBool` ×2、`Frac` ×1、`OneMinus` ×1、`Floor` ×1、`Subtract` ×1、`Divide` ×1、`Add` ×1。
 
-关键参数：`Constant` = 2；`Constant` = 3；`Constant` = 0.5；`Constant` = 1；`Constant` = 0.25。
+关键参数：`Constant` = 2 ×2；`Constant` = 3；`Constant` = 0.5；`Constant` = 1；`Constant` = 0.25。
 
 连线 42 条。节点数超过 30 不逐条列，每个输出接的是什么看 §3 的「来源」列。
 

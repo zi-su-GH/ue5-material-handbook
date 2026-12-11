@@ -38,7 +38,7 @@
 
 共 72 个节点：`Multiply` ×10、`StaticSwitch` ×8、`ComponentMask` ×7、`FunctionInput` ×7、`Transform` ×5、`AppendVector` ×5、`FunctionOutput` ×4、`Normalize` ×4、`TextureSample` ×3、`LinearInterpolate` ×3、`MaterialFunctionCall` ×3、`Abs` ×3、`Constant` ×2、`StaticBool` ×2、`Reroute` ×2、`TextureObject` ×1、`Divide` ×1、`WorldPosition` ×1、`Constant3Vector` ×1。
 
-关键参数：`Constant` = 1；`Constant` = 0；`Constant3Vector` = (-1, -1, 1)。
+关键参数：`Constant3Vector` = (-1, -1, 1)；`Constant` = 1；`Constant` = 0。
 
 内部调用：`CheapContrast`、`WorldAlignedNormals_HighQuality`。
 

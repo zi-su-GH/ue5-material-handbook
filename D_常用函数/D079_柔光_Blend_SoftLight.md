@@ -30,7 +30,7 @@ Overlay 的柔和版，对比变化温和。做微妙的光影调整。
 
 共 33 个节点：`ComponentMask` ×9、`Multiply` ×6、`OneMinus` ×5、`If` ×3、`Constant` ×3、`AppendVector` ×2、`FunctionInput` ×2、`TextureSample` ×2、`FunctionOutput` ×1。
 
-关键参数：`Constant` = 2；`Constant` = 0.5。
+关键参数：`Constant` = 2 ×2；`Constant` = 0.5。
 
 纹理采样节点 2 个。
 

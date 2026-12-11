@@ -30,7 +30,7 @@
 
 共 27 个节点：`Constant` ×7、`Multiply` ×5、`Clamp` ×3、`Power` ×2、`FunctionInput` ×2、`Add` ×2、`OneMinus` ×2、`FunctionOutput` ×1、`ComponentMask` ×1、`TextureCoordinate` ×1、`LinearInterpolate` ×1。
 
-关键参数：`Constant` = 0.5；`Constant` = 2；`Constant` = -0.5；`Constant` = 500。
+关键参数：`Constant` = 0.5 ×3；`Constant` = 2 ×2；`Constant` = -0.5；`Constant` = 500。
 
 全部连线（上游 → 下游.引脚）：
 

@@ -32,7 +32,7 @@
 
 共 49 个节点：`NamedRerouteUsage` ×11、`NamedRerouteDeclaration` ×10、`FunctionInput` ×4、`Divide` ×3、`Subtract` ×3、`If` ×3、`Constant3Vector` ×3、`Min` ×2、`LinearInterpolate` ×2、`FunctionOutput` ×1、`Logarithm` ×1、`MaterialFunctionCall` ×1、`Add` ×1、`Reroute` ×1、`Max` ×1、`SubstrateTransmittanceToMFP` ×1、`Multiply` ×1。
 
-关键参数：`Constant3Vector` = (0, 0, 0)；`Constant3Vector` = (1, 1, 1)。
+关键参数：`Constant3Vector` = (0, 0, 0)；`Constant3Vector` = (1, 1, 1)；`Constant3Vector` = (0, 0, 0)。
 
 内部调用：`BreakOutFloat3Components`。
 

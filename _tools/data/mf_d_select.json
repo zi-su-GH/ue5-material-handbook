@@ -83,7 +83,8 @@
 "ms_PivotPainter2_ReturnParentTextureInfo",
 "ms_PivotPainter2_UnpackIntegerAsFloat",
 "sRGBToLinear",
-"HueShift"
+"HueShift",
+"TextureVariation"
 ],
 "why": {
 "CameraDepthFade": "入度 2",
@@ -169,6 +170,7 @@
 "WorldAlignedTexture": "人工判断（已有篇目）",
 "WorldAlignedNormal": "人工判断（已有篇目）",
 "TriplanarCameraVector": "人工判断（已有篇目）",
-"HueShift": "用户指定（入度 1，不满足前三条规则）"
+"HueShift": "用户指定（入度 1，不满足前三条规则）",
+"TextureVariation": "用户指定（Texturing 目录 119 节点，expose 可拖出）"
 }
 }

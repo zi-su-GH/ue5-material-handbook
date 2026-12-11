@@ -82,5 +82,6 @@
 "Lerp_ScratchGrime2": "D081",
 "MF_TransmittanceToMeanFreePath": "D082",
 "Substrate-IOR-To-F0": "D083",
-"HueShift": "D084"
+"HueShift": "D084",
+"TextureVariation": "D085"
 }

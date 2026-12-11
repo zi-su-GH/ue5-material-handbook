@@ -34,7 +34,7 @@
 
 共 36 个节点：`Constant` ×5、`FunctionInput` ×5、`Divide` ×4、`OneMinus` ×3、`FunctionOutput` ×2、`Cosine` ×2、`MaterialFunctionCall` ×2、`Multiply` ×2、`Custom` ×2、`If` ×2、`StaticSwitch` ×2、`Min` ×1、`Max` ×1、`Subtract` ×1、`Add` ×1、`StaticBool` ×1。
 
-关键参数：`Constant` = 2；`Constant` = 57.2958；`Constant` = 0；`Constant` = 1。
+关键参数：`Constant` = 2 ×2；`Constant` = 57.2958；`Constant` = 0；`Constant` = 1。
 
 内部调用：`Pi`。
 

@@ -241,25 +241,38 @@ def structure_section(nodes, calls, notes):
     comp = "、".join(f"`{t}` ×{k}" for t, k in cnt.most_common())
     parts = [f"共 {len(nodes)} 个节点：{comp}。"]
 
-    params = []
+    params, seen, consts = [], {}, {}
     for n in nodes:
         p = n.get("p") or {}
-        if "constant" in p:
+        t = n["t"]
+        if "parameter_name" in p:
+            name = p["parameter_name"]
+            val = p.get("default_value")
+            if isinstance(val, (int, float)):
+                seen.setdefault(name, set()).add(round(float(val), 4))
+            else:
+                seen.setdefault(name, set())
+        elif "constant" in p and t == "Constant3Vector":
             v = p["constant"]
-            params.append(f"`{n['t']}` = ({v[0]:g}, {v[1]:g}, {v[2]:g})")
-        elif "r" in p and "g" in p:
-            params.append(f"`{n['t']}` = ({p['r']}, {p['g']})")
-        elif "r" in p:
+            params.append(f"`{t}` = ({v[0]:g}, {v[1]:g}, {v[2]:g})")
+        elif "r" in p and t == "Constant":
             try:
-                params.append(f"`{n['t']}` = {const_name(float(p['r']))}")
+                cv = const_name(float(p["r"]))
             except (TypeError, ValueError):
-                params.append(f"`{n['t']}` = {p['r']}")
-        elif "parameter_name" in p:
-            params.append(f"`{n['t']}` 参数名 `{p['parameter_name']}`")
+                cv = str(p["r"])
+            consts[cv] = consts.get(cv, 0) + 1
+    for cv, cnt in consts.items():
+        params.append(f"`Constant` = {cv}" + (f" ×{cnt}" if cnt > 1 else ""))
+    for name, vals in seen.items():
+        if vals:
+            shown = " / ".join(f"{v:g}" for v in sorted(vals))
+            extra = "（同名节点默认值不一致）" if len(vals) > 1 else ""
+            params.append(f"参数 `{name}` = {shown}{extra}")
+        else:
+            params.append(f"参数 `{name}`")
     if params:
-        uniq = list(dict.fromkeys(params))
-        parts.append("关键参数：" + "；".join(uniq[:12]) +
-                     (f"；等 {len(uniq)} 项" if len(uniq) > 12 else "") + "。")
+        parts.append("关键参数：" + "；".join(params[:14]) +
+                     (f"；等 {len(params)} 项" if len(params) > 14 else "") + "。")
 
     if calls:
         parts.append("内部调用：" + "、".join(f"`{c}`" for c in sorted(set(calls))) + "。")

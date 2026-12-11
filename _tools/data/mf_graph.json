@@ -23797,5 +23797,1655 @@ null,
 ]
 }
 }
+],
+"TextureVariation": [
+{
+"t": "FunctionOutput",
+"id": "MaterialExpressionFunctionOutput_0",
+"o": "Shifted UVs",
+"in": [
+[
+"MaterialExpressionComponentMask_10",
+"ComponentMask",
+"None"
+]
+]
+},
+{
+"t": "Multiply",
+"id": "MaterialExpressionMultiply_5",
+"in": [
+[
+"MaterialExpressionTextureSampleParameter2D_0",
+"TextureSampleParameter2D",
+"A"
+],
+[
+"MaterialExpressionFunctionInput_3",
+"FunctionInput",
+"B"
+]
+]
+},
+{
+"t": "FunctionInput",
+"id": "MaterialExpressionFunctionInput_0",
+"n": "Heightmap",
+"in": [
+[
+"MaterialExpressionTextureObject_1",
+"TextureObject",
+"Preview"
+]
+]
+},
+{
+"t": "FunctionInput",
+"id": "MaterialExpressionFunctionInput_1",
+"n": "UVs",
+"in": [
+[
+"MaterialExpressionMaterialFunctionCall_2",
+"MaterialFunctionCall",
+"Preview"
+]
+]
+},
+{
+"t": "FunctionInput",
+"id": "MaterialExpressionFunctionInput_2",
+"n": "Variation Scale",
+"in": [
+[
+null,
+null,
+"Preview"
+]
+]
+},
+{
+"t": "TextureObject",
+"id": "MaterialExpressionTextureObject_1",
+"in": []
+},
+{
+"t": "FunctionInput",
+"id": "MaterialExpressionFunctionInput_3",
+"n": "Variation Levels",
+"in": [
+[
+null,
+null,
+"Preview"
+]
+]
+},
+{
+"t": "FunctionInput",
+"id": "MaterialExpressionFunctionInput_4",
+"n": "Heightmap Influence",
+"in": [
+[
+null,
+null,
+"Preview"
+]
+]
+},
+{
+"t": "FunctionOutput",
+"id": "MaterialExpressionFunctionOutput_2",
+"o": "Raw UVs",
+"in": [
+[
+"MaterialExpressionFunctionInput_1",
+"FunctionInput",
+"None"
+]
+]
+},
+{
+"t": "FunctionOutput",
+"id": "MaterialExpressionFunctionOutput_1",
+"o": "DDX",
+"in": [
+[
+"MaterialExpressionDDX_0",
+"DDX",
+"None"
+]
+]
+},
+{
+"t": "FunctionOutput",
+"id": "MaterialExpressionFunctionOutput_4",
+"o": "Random Offset",
+"in": [
+[
+"MaterialExpressionLinearInterpolate_7",
+"LinearInterpolate",
+"None"
+]
+]
+},
+{
+"t": "TextureSampleParameter2D",
+"id": "MaterialExpressionTextureSampleParameter2D_0",
+"in": [
+[
+"MaterialExpressionDivide_0",
+"Divide",
+"UVs"
+],
+[
+null,
+null,
+"Apply View MipBias"
+]
+],
+"p": {
+"parameter_name": "RandomVariationPattern"
+}
+},
+{
+"t": "MaterialFunctionCall",
+"id": "MaterialExpressionMaterialFunctionCall_2",
+"in": [
+[
+"MaterialExpressionConstant_0",
+"Constant",
+"Scale"
+]
+]
+},
+{
+"t": "Constant",
+"id": "MaterialExpressionConstant_0",
+"in": [],
+"p": {
+"r": 1000.0
+}
+},
+{
+"t": "Divide",
+"id": "MaterialExpressionDivide_0",
+"in": [
+[
+"MaterialExpressionFunctionInput_1",
+"FunctionInput",
+"A"
+],
+[
+"MaterialExpressionFunctionInput_2",
+"FunctionInput",
+"B"
+]
+]
+},
+{
+"t": "ComponentMask",
+"id": "MaterialExpressionComponentMask_8",
+"in": [
+[
+"MaterialExpressionComponentMask_3",
+"ComponentMask",
+"None"
+]
+],
+"p": {
+"r": true,
+"g": true,
+"b": false,
+"a": false
+}
+},
+{
+"t": "Multiply",
+"id": "MaterialExpressionMultiply_0",
+"in": [
+[
+"MaterialExpressionComponentMask_8",
+"ComponentMask",
+"A"
+],
+[
+"MaterialExpressionScalarParameter_2",
+"ScalarParameter",
+"B"
+]
+]
+},
+{
+"t": "ScalarParameter",
+"id": "MaterialExpressionScalarParameter_2",
+"in": [],
+"p": {
+"parameter_name": "Random Offset Variation",
+"default_value": 8.0
+}
+},
+{
+"t": "ComponentMask",
+"id": "MaterialExpressionComponentMask_9",
+"in": [
+[
+"MaterialExpressionComponentMask_4",
+"ComponentMask",
+"None"
+]
+],
+"p": {
+"r": true,
+"g": true,
+"b": false,
+"a": false
+}
+},
+{
+"t": "Multiply",
+"id": "MaterialExpressionMultiply_3",
+"in": [
+[
+"MaterialExpressionComponentMask_9",
+"ComponentMask",
+"A"
+],
+[
+"MaterialExpressionScalarParameter_8",
+"ScalarParameter",
+"B"
+]
+]
+},
+{
+"t": "Floor",
+"id": "MaterialExpressionFloor_2",
+"in": [
+[
+"MaterialExpressionReroute_8",
+"Reroute",
+"None"
+]
+]
+},
+{
+"t": "Reroute",
+"id": "MaterialExpressionReroute_8",
+"in": [
+[
+"MaterialExpressionMultiply_5",
+"Multiply",
+"None"
+]
+]
+},
+{
+"t": "TextureSample",
+"id": "MaterialExpressionTextureSample_4",
+"in": [
+[
+"MaterialExpressionReroute_17",
+"Reroute",
+"UVs"
+],
+[
+"MaterialExpressionReroute_6",
+"Reroute",
+"Tex"
+],
+[
+"MaterialExpressionFunctionOutput_1",
+"FunctionOutput",
+"DDX(UVs)"
+],
+[
+"MaterialExpressionFunctionOutput_3",
+"FunctionOutput",
+"DDY(UVs)"
+],
+[
+null,
+null,
+"Apply View MipBias"
+]
+]
+},
+{
+"t": "TextureSample",
+"id": "MaterialExpressionTextureSample_5",
+"in": [
+[
+"MaterialExpressionReroute_18",
+"Reroute",
+"UVs"
+],
+[
+"MaterialExpressionReroute_7",
+"Reroute",
+"Tex"
+],
+[
+"MaterialExpressionDDX_1",
+"DDX",
+"DDX(UVs)"
+],
+[
+"MaterialExpressionDDY_1",
+"DDY",
+"DDY(UVs)"
+],
+[
+null,
+null,
+"Apply View MipBias"
+]
+]
+},
+{
+"t": "Add",
+"id": "MaterialExpressionAdd_6",
+"in": [
+[
+"MaterialExpressionReroute_10",
+"Reroute",
+"A"
+],
+[
+"MaterialExpressionMultiply_0",
+"Multiply",
+"B"
+]
+]
+},
+{
+"t": "Reroute",
+"id": "MaterialExpressionReroute_10",
+"in": [
+[
+"MaterialExpressionFunctionOutput_2",
+"FunctionOutput",
+"None"
+]
+]
+},
+{
+"t": "Add",
+"id": "MaterialExpressionAdd_15",
+"in": [
+[
+"MaterialExpressionReroute_10",
+"Reroute",
+"A"
+],
+[
+"MaterialExpressionMultiply_3",
+"Multiply",
+"B"
+]
+]
+},
+{
+"t": "Subtract",
+"id": "MaterialExpressionSubtract_3",
+"in": [
+[
+"MaterialExpressionTextureSample_5",
+"TextureSample",
+"A"
+],
+[
+"MaterialExpressionTextureSample_4",
+"TextureSample",
+"B"
+]
+]
+},
+{
+"t": "LinearInterpolate",
+"id": "MaterialExpressionLinearInterpolate_2",
+"in": [
+[
+"MaterialExpressionReroute_30",
+"Reroute",
+"A"
+],
+[
+"MaterialExpressionReroute_38",
+"Reroute",
+"B"
+],
+[
+"MaterialExpressionSaturate_4",
+"Saturate",
+"Alpha"
+]
+]
+},
+{
+"t": "Reroute",
+"id": "MaterialExpressionReroute_11",
+"in": [
+[
+"MaterialExpressionReroute_8",
+"Reroute",
+"None"
+]
+]
+},
+{
+"t": "Frac",
+"id": "MaterialExpressionFrac_3",
+"in": [
+[
+"MaterialExpressionReroute_11",
+"Reroute",
+"None"
+]
+]
+},
+{
+"t": "ComponentMask",
+"id": "MaterialExpressionComponentMask_10",
+"in": [
+[
+"MaterialExpressionLinearInterpolate_2",
+"LinearInterpolate",
+"None"
+]
+],
+"p": {
+"r": true,
+"g": true,
+"b": false,
+"a": false
+}
+},
+{
+"t": "Reroute",
+"id": "MaterialExpressionReroute_17",
+"in": [
+[
+"MaterialExpressionStaticSwitch_0",
+"StaticSwitch",
+"None"
+]
+]
+},
+{
+"t": "Reroute",
+"id": "MaterialExpressionReroute_18",
+"in": [
+[
+"MaterialExpressionStaticSwitch_1",
+"StaticSwitch",
+"None"
+]
+]
+},
+{
+"t": "ScalarParameter",
+"id": "MaterialExpressionScalarParameter_8",
+"in": [],
+"p": {
+"parameter_name": "Random Offset Variation",
+"default_value": 8.0
+}
+},
+{
+"t": "MaterialFunctionCall",
+"id": "MaterialExpressionMaterialFunctionCall_1",
+"in": [
+[
+"MaterialExpressionMultiply_6",
+"Multiply",
+"UVs"
+],
+[
+null,
+null,
+"Offset"
+],
+[
+"MaterialExpressionReroute_28",
+"Reroute",
+"Vector"
+]
+]
+},
+{
+"t": "MaterialFunctionCall",
+"id": "MaterialExpressionMaterialFunctionCall_3",
+"in": [
+[
+"MaterialExpressionMultiply_8",
+"Multiply",
+"UVs"
+],
+[
+null,
+null,
+"Offset"
+],
+[
+"MaterialExpressionReroute_29",
+"Reroute",
+"Vector"
+]
+]
+},
+{
+"t": "Reroute",
+"id": "MaterialExpressionReroute_1",
+"in": [
+[
+"MaterialExpressionStaticSwitch_1",
+"StaticSwitch",
+"None"
+]
+]
+},
+{
+"t": "Reroute",
+"id": "MaterialExpressionReroute_2",
+"in": [
+[
+"MaterialExpressionStaticSwitch_0",
+"StaticSwitch",
+"None"
+]
+]
+},
+{
+"t": "Reroute",
+"id": "MaterialExpressionReroute_3",
+"in": [
+[
+"MaterialExpressionFunctionOutput_2",
+"FunctionOutput",
+"None"
+]
+]
+},
+{
+"t": "DDX",
+"id": "MaterialExpressionDDX_0",
+"in": [
+[
+"MaterialExpressionReroute_4",
+"Reroute",
+"Value"
+]
+]
+},
+{
+"t": "Reroute",
+"id": "MaterialExpressionReroute_4",
+"in": [
+[
+"MaterialExpressionReroute_3",
+"Reroute",
+"None"
+]
+]
+},
+{
+"t": "DDY",
+"id": "MaterialExpressionDDY_0",
+"in": [
+[
+"MaterialExpressionReroute_4",
+"Reroute",
+"Value"
+]
+]
+},
+{
+"t": "DDX",
+"id": "MaterialExpressionDDX_1",
+"in": [
+[
+"MaterialExpressionReroute_5",
+"Reroute",
+"Value"
+]
+]
+},
+{
+"t": "Reroute",
+"id": "MaterialExpressionReroute_5",
+"in": [
+[
+"MaterialExpressionReroute_4",
+"Reroute",
+"None"
+]
+]
+},
+{
+"t": "DDY",
+"id": "MaterialExpressionDDY_1",
+"in": [
+[
+"MaterialExpressionReroute_5",
+"Reroute",
+"Value"
+]
+]
+},
+{
+"t": "Add",
+"id": "MaterialExpressionAdd_0",
+"in": [
+[
+"MaterialExpressionFrac_3",
+"Frac",
+"A"
+],
+[
+"MaterialExpressionStaticSwitch_2",
+"StaticSwitch",
+"B"
+]
+]
+},
+{
+"t": "FunctionInput",
+"id": "MaterialExpressionFunctionInput_5",
+"n": "Random Rotation and Scale",
+"in": [
+[
+"MaterialExpressionStaticBool_0",
+"StaticBool",
+"Preview"
+]
+]
+},
+{
+"t": "StaticBool",
+"id": "MaterialExpressionStaticBool_0",
+"in": [],
+"p": {
+"value": false
+}
+},
+{
+"t": "StaticSwitch",
+"id": "MaterialExpressionStaticSwitch_0",
+"in": [
+[
+"MaterialExpressionMaterialFunctionCall_1",
+"MaterialFunctionCall",
+"True"
+],
+[
+"MaterialExpressionReroute_21",
+"Reroute",
+"False"
+],
+[
+"MaterialExpressionFunctionInput_5",
+"FunctionInput",
+"Value"
+]
+],
+"p": {
+"default_value": 0.0
+}
+},
+{
+"t": "StaticSwitch",
+"id": "MaterialExpressionStaticSwitch_1",
+"in": [
+[
+"MaterialExpressionMaterialFunctionCall_3",
+"MaterialFunctionCall",
+"True"
+],
+[
+"MaterialExpressionReroute_22",
+"Reroute",
+"False"
+],
+[
+"MaterialExpressionFunctionInput_5",
+"FunctionInput",
+"Value"
+]
+],
+"p": {
+"default_value": 0.0
+}
+},
+{
+"t": "Constant",
+"id": "MaterialExpressionConstant_5",
+"in": [],
+"p": {
+"r": 0.0
+}
+},
+{
+"t": "MaterialFunctionCall",
+"id": "MaterialExpressionMaterialFunctionCall_4",
+"in": [
+[
+"MaterialExpressionConstant_3",
+"Constant",
+"Alpha Threshold"
+],
+[
+null,
+null,
+"Random"
+]
+]
+},
+{
+"t": "Multiply",
+"id": "MaterialExpressionMultiply_1",
+"in": [
+[
+"MaterialExpressionMaterialFunctionCall_4",
+"MaterialFunctionCall",
+"A"
+],
+[
+"MaterialExpressionScalarParameter_0",
+"ScalarParameter",
+"B"
+]
+]
+},
+{
+"t": "ScalarParameter",
+"id": "MaterialExpressionScalarParameter_0",
+"in": [],
+"p": {
+"parameter_name": "Texture Variation Dithering",
+"default_value": 0.2
+}
+},
+{
+"t": "FunctionInput",
+"id": "MaterialExpressionFunctionInput_6",
+"n": "Use Dither",
+"in": [
+[
+"MaterialExpressionStaticBool_1",
+"StaticBool",
+"Preview"
+]
+]
+},
+{
+"t": "StaticSwitch",
+"id": "MaterialExpressionStaticSwitch_2",
+"in": [
+[
+"MaterialExpressionMultiply_2",
+"Multiply",
+"True"
+],
+[
+"MaterialExpressionConstant_5",
+"Constant",
+"False"
+],
+[
+"MaterialExpressionFunctionInput_6",
+"FunctionInput",
+"Value"
+]
+],
+"p": {
+"default_value": 0.0
+}
+},
+{
+"t": "Reroute",
+"id": "MaterialExpressionReroute_6",
+"in": [
+[
+"MaterialExpressionFunctionInput_0",
+"FunctionInput",
+"None"
+]
+]
+},
+{
+"t": "TextureSample",
+"id": "MaterialExpressionTextureSample_1",
+"in": [
+[
+"MaterialExpressionReroute_15",
+"Reroute",
+"UVs"
+],
+[
+"MaterialExpressionReroute_14",
+"Reroute",
+"Tex"
+],
+[
+"MaterialExpressionScalarParameter_1",
+"ScalarParameter",
+"Level"
+],
+[
+null,
+null,
+"Apply View MipBias"
+]
+]
+},
+{
+"t": "TextureSample",
+"id": "MaterialExpressionTextureSample_2",
+"in": [
+[
+"MaterialExpressionReroute_19",
+"Reroute",
+"UVs"
+],
+[
+"MaterialExpressionReroute_14",
+"Reroute",
+"Tex"
+],
+[
+"MaterialExpressionScalarParameter_1",
+"ScalarParameter",
+"Level"
+],
+[
+null,
+null,
+"Apply View MipBias"
+]
+]
+},
+{
+"t": "ScalarParameter",
+"id": "MaterialExpressionScalarParameter_1",
+"in": [],
+"p": {
+"parameter_name": "Texture Variation Height VS Mip",
+"default_value": 0.0
+}
+},
+{
+"t": "Reroute",
+"id": "MaterialExpressionReroute_7",
+"in": [
+[
+"MaterialExpressionReroute_6",
+"Reroute",
+"None"
+]
+]
+},
+{
+"t": "Reroute",
+"id": "MaterialExpressionReroute_14",
+"in": [
+[
+"MaterialExpressionReroute_7",
+"Reroute",
+"None"
+]
+]
+},
+{
+"t": "Reroute",
+"id": "MaterialExpressionReroute_15",
+"in": [
+[
+"MaterialExpressionReroute_17",
+"Reroute",
+"None"
+]
+]
+},
+{
+"t": "Reroute",
+"id": "MaterialExpressionReroute_19",
+"in": [
+[
+"MaterialExpressionReroute_18",
+"Reroute",
+"None"
+]
+]
+},
+{
+"t": "Reroute",
+"id": "MaterialExpressionReroute_21",
+"in": [
+[
+"MaterialExpressionAdd_6",
+"Add",
+"None"
+]
+]
+},
+{
+"t": "Reroute",
+"id": "MaterialExpressionReroute_22",
+"in": [
+[
+"MaterialExpressionAdd_15",
+"Add",
+"None"
+]
+]
+},
+{
+"t": "ShaderStageSwitch",
+"id": "MaterialExpressionShaderStageSwitch_0",
+"in": [
+[
+"MaterialExpressionStaticSwitch_3",
+"StaticSwitch",
+"PixelShader"
+],
+[
+"MaterialExpressionSubtract_1",
+"Subtract",
+"VertexShader"
+]
+]
+},
+{
+"t": "Subtract",
+"id": "MaterialExpressionSubtract_1",
+"in": [
+[
+"MaterialExpressionTextureSample_2",
+"TextureSample",
+"A"
+],
+[
+"MaterialExpressionTextureSample_1",
+"TextureSample",
+"B"
+]
+]
+},
+{
+"t": "StaticBool",
+"id": "MaterialExpressionStaticBool_1",
+"in": [],
+"p": {
+"value": false
+}
+},
+{
+"t": "Constant",
+"id": "MaterialExpressionConstant_3",
+"in": [],
+"p": {
+"r": 0.0
+}
+},
+{
+"t": "Multiply",
+"id": "MaterialExpressionMultiply_2",
+"in": [
+[
+"MaterialExpressionMultiply_1",
+"Multiply",
+"A"
+],
+[
+null,
+null,
+"B"
+]
+]
+},
+{
+"t": "FunctionOutput",
+"id": "MaterialExpressionFunctionOutput_3",
+"o": "DDY",
+"in": [
+[
+"MaterialExpressionDDY_0",
+"DDY",
+"None"
+]
+]
+},
+{
+"t": "Divide",
+"id": "MaterialExpressionDivide_1",
+"in": [
+[
+"MaterialExpressionAdd_4",
+"Add",
+"A"
+],
+[
+null,
+null,
+"B"
+]
+]
+},
+{
+"t": "Add",
+"id": "MaterialExpressionAdd_1",
+"in": [
+[
+"MaterialExpressionDivide_1",
+"Divide",
+"A"
+],
+[
+"MaterialExpressionDivide_2",
+"Divide",
+"B"
+]
+]
+},
+{
+"t": "TextureSample",
+"id": "MaterialExpressionTextureSample_9",
+"in": [
+[
+"MaterialExpressionAppendVector_1",
+"AppendVector",
+"UVs"
+],
+[
+null,
+null,
+"Tex"
+],
+[
+null,
+null,
+"Apply View MipBias"
+]
+]
+},
+{
+"t": "ComponentMask",
+"id": "MaterialExpressionComponentMask_3",
+"in": [
+[
+"MaterialExpressionTextureSample_9",
+"TextureSample",
+"None"
+]
+],
+"p": {
+"r": true,
+"g": true,
+"b": false,
+"a": false
+}
+},
+{
+"t": "ComponentMask",
+"id": "MaterialExpressionComponentMask_4",
+"in": [
+[
+"MaterialExpressionTextureSample_9",
+"TextureSample",
+"None"
+]
+],
+"p": {
+"r": false,
+"g": false,
+"b": true,
+"a": true
+}
+},
+{
+"t": "Reroute",
+"id": "MaterialExpressionReroute_28",
+"in": [
+[
+"MaterialExpressionReroute_9",
+"Reroute",
+"None"
+]
+]
+},
+{
+"t": "Reroute",
+"id": "MaterialExpressionReroute_29",
+"in": [
+[
+"MaterialExpressionReroute_0",
+"Reroute",
+"None"
+]
+]
+},
+{
+"t": "FunctionInput",
+"id": "MaterialExpressionFunctionInput_7",
+"n": "HQ Edge Comparison",
+"in": [
+[
+"MaterialExpressionStaticBool_2",
+"StaticBool",
+"Preview"
+]
+]
+},
+{
+"t": "StaticBool",
+"id": "MaterialExpressionStaticBool_2",
+"in": [],
+"p": {
+"value": true
+}
+},
+{
+"t": "StaticSwitch",
+"id": "MaterialExpressionStaticSwitch_3",
+"in": [
+[
+"MaterialExpressionSubtract_3",
+"Subtract",
+"True"
+],
+[
+"MaterialExpressionSubtract_7",
+"Subtract",
+"False"
+],
+[
+"MaterialExpressionFunctionInput_7",
+"FunctionInput",
+"Value"
+]
+],
+"p": {
+"default_value": 0.0
+}
+},
+{
+"t": "Reroute",
+"id": "MaterialExpressionReroute_30",
+"in": [
+[
+"MaterialExpressionReroute_2",
+"Reroute",
+"None"
+]
+]
+},
+{
+"t": "LinearInterpolate",
+"id": "MaterialExpressionLinearInterpolate_7",
+"in": [
+[
+"MaterialExpressionReroute_33",
+"Reroute",
+"A"
+],
+[
+"MaterialExpressionReroute_37",
+"Reroute",
+"B"
+],
+[
+"MaterialExpressionSaturate_4",
+"Saturate",
+"Alpha"
+]
+]
+},
+{
+"t": "Reroute",
+"id": "MaterialExpressionReroute_32",
+"in": [
+[
+"MaterialExpressionReroute_0",
+"Reroute",
+"None"
+]
+]
+},
+{
+"t": "Reroute",
+"id": "MaterialExpressionReroute_33",
+"in": [
+[
+"MaterialExpressionReroute_35",
+"Reroute",
+"None"
+]
+]
+},
+{
+"t": "Reroute",
+"id": "MaterialExpressionReroute_35",
+"in": [
+[
+"MaterialExpressionReroute_9",
+"Reroute",
+"None"
+]
+]
+},
+{
+"t": "Round",
+"id": "MaterialExpressionRound_0",
+"in": [
+[
+"MaterialExpressionAdd_8",
+"Add",
+"None"
+]
+]
+},
+{
+"t": "Saturate",
+"id": "MaterialExpressionSaturate_4",
+"in": [
+[
+"MaterialExpressionRound_0",
+"Round",
+"None"
+]
+]
+},
+{
+"t": "Add",
+"id": "MaterialExpressionAdd_8",
+"in": [
+[
+"MaterialExpressionReroute_36",
+"Reroute",
+"A"
+],
+[
+"MaterialExpressionMultiply_7",
+"Multiply",
+"B"
+]
+]
+},
+{
+"t": "Multiply",
+"id": "MaterialExpressionMultiply_7",
+"in": [
+[
+"MaterialExpressionFunctionInput_4",
+"FunctionInput",
+"A"
+],
+[
+"MaterialExpressionDotProduct_0",
+"DotProduct",
+"B"
+]
+]
+},
+{
+"t": "Reroute",
+"id": "MaterialExpressionReroute_36",
+"in": [
+[
+"MaterialExpressionAdd_0",
+"Add",
+"None"
+]
+]
+},
+{
+"t": "Reroute",
+"id": "MaterialExpressionReroute_37",
+"in": [
+[
+"MaterialExpressionReroute_32",
+"Reroute",
+"None"
+]
+]
+},
+{
+"t": "Reroute",
+"id": "MaterialExpressionReroute_38",
+"in": [
+[
+"MaterialExpressionReroute_1",
+"Reroute",
+"None"
+]
+]
+},
+{
+"t": "Constant",
+"id": "MaterialExpressionConstant_10",
+"in": [],
+"p": {
+"r": 0.5
+}
+},
+{
+"t": "Subtract",
+"id": "MaterialExpressionSubtract_7",
+"in": [
+[
+"MaterialExpressionConstant_10",
+"Constant",
+"A"
+],
+[
+"MaterialExpressionTextureSample_4",
+"TextureSample",
+"B"
+]
+]
+},
+{
+"t": "DotProduct",
+"id": "MaterialExpressionDotProduct_0",
+"in": [
+[
+"MaterialExpressionShaderStageSwitch_0",
+"ShaderStageSwitch",
+"A"
+],
+[
+"MaterialExpressionFunctionInput_8",
+"FunctionInput",
+"B"
+]
+]
+},
+{
+"t": "FunctionInput",
+"id": "MaterialExpressionFunctionInput_8",
+"n": "Mask Channel",
+"in": [
+[
+null,
+null,
+"Preview"
+]
+]
+},
+{
+"t": "Reroute",
+"id": "MaterialExpressionReroute_0",
+"in": [
+[
+"MaterialExpressionComponentMask_9",
+"ComponentMask",
+"None"
+]
+]
+},
+{
+"t": "Reroute",
+"id": "MaterialExpressionReroute_9",
+"in": [
+[
+"MaterialExpressionComponentMask_8",
+"ComponentMask",
+"None"
+]
+]
+},
+{
+"t": "Divide",
+"id": "MaterialExpressionDivide_2",
+"in": [
+[
+"MaterialExpressionConstant_4",
+"Constant",
+"A"
+],
+[
+null,
+null,
+"B"
+]
+]
+},
+{
+"t": "AppendVector",
+"id": "MaterialExpressionAppendVector_1",
+"in": [
+[
+"MaterialExpressionAdd_1",
+"Add",
+"A"
+],
+[
+"MaterialExpressionConstant_2",
+"Constant",
+"B"
+]
+]
+},
+{
+"t": "Constant",
+"id": "MaterialExpressionConstant_2",
+"in": [],
+"p": {
+"r": 0.5
+}
+},
+{
+"t": "Constant",
+"id": "MaterialExpressionConstant_4",
+"in": [],
+"p": {
+"r": 0.5
+}
+},
+{
+"t": "ComponentMask",
+"id": "MaterialExpressionComponentMask_1",
+"in": [
+[
+"MaterialExpressionComponentMask_8",
+"ComponentMask",
+"None"
+]
+],
+"p": {
+"r": true,
+"g": false,
+"b": false,
+"a": false
+}
+},
+{
+"t": "Subtract",
+"id": "MaterialExpressionSubtract_0",
+"in": [
+[
+"MaterialExpressionComponentMask_1",
+"ComponentMask",
+"A"
+],
+[
+null,
+null,
+"B"
+]
+]
+},
+{
+"t": "Multiply",
+"id": "MaterialExpressionMultiply_4",
+"in": [
+[
+"MaterialExpressionSubtract_0",
+"Subtract",
+"A"
+],
+[
+"MaterialExpressionScalarParameter_3",
+"ScalarParameter",
+"B"
+]
+]
+},
+{
+"t": "ScalarParameter",
+"id": "MaterialExpressionScalarParameter_3",
+"in": [],
+"p": {
+"parameter_name": "Random Scale Variation",
+"default_value": -0.5
+}
+},
+{
+"t": "Multiply",
+"id": "MaterialExpressionMultiply_6",
+"in": [
+[
+"MaterialExpressionAdd_6",
+"Add",
+"A"
+],
+[
+"MaterialExpressionAdd_2",
+"Add",
+"B"
+]
+]
+},
+{
+"t": "Multiply",
+"id": "MaterialExpressionMultiply_8",
+"in": [
+[
+"MaterialExpressionAdd_15",
+"Add",
+"A"
+],
+[
+"MaterialExpressionAdd_3",
+"Add",
+"B"
+]
+]
+},
+{
+"t": "Subtract",
+"id": "MaterialExpressionSubtract_2",
+"in": [
+[
+"MaterialExpressionComponentMask_2",
+"ComponentMask",
+"A"
+],
+[
+null,
+null,
+"B"
+]
+]
+},
+{
+"t": "ComponentMask",
+"id": "MaterialExpressionComponentMask_2",
+"in": [
+[
+"MaterialExpressionComponentMask_9",
+"ComponentMask",
+"None"
+]
+],
+"p": {
+"r": true,
+"g": false,
+"b": false,
+"a": false
+}
+},
+{
+"t": "Multiply",
+"id": "MaterialExpressionMultiply_9",
+"in": [
+[
+"MaterialExpressionSubtract_2",
+"Subtract",
+"A"
+],
+[
+"MaterialExpressionScalarParameter_4",
+"ScalarParameter",
+"B"
+]
+]
+},
+{
+"t": "ScalarParameter",
+"id": "MaterialExpressionScalarParameter_4",
+"in": [],
+"p": {
+"parameter_name": "Random Scale Variation",
+"default_value": -0.3
+}
+},
+{
+"t": "Add",
+"id": "MaterialExpressionAdd_2",
+"in": [
+[
+"MaterialExpressionMultiply_4",
+"Multiply",
+"A"
+],
+[
+null,
+null,
+"B"
+]
+]
+},
+{
+"t": "Add",
+"id": "MaterialExpressionAdd_3",
+"in": [
+[
+"MaterialExpressionMultiply_9",
+"Multiply",
+"A"
+],
+[
+null,
+null,
+"B"
+]
+]
+},
+{
+"t": "Add",
+"id": "MaterialExpressionAdd_4",
+"in": [
+[
+"MaterialExpressionFloor_2",
+"Floor",
+"A"
+],
+[
+"MaterialExpressionScalarParameter_5",
+"ScalarParameter",
+"B"
+]
+]
+},
+{
+"t": "ScalarParameter",
+"id": "MaterialExpressionScalarParameter_5",
+"in": [],
+"p": {
+"parameter_name": "Random Stripe Offset",
+"default_value": 9.0
+}
+}
 ]
 }

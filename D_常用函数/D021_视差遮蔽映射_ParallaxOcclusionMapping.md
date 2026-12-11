@@ -49,7 +49,7 @@
 
 共 127 个节点：`FunctionInput` ×17、`Multiply` ×12、`Divide` ×10、`ComponentMask` ×8、`Constant` ×8、`FunctionOutput` ×7、`MaterialFunctionCall` ×6、`StaticSwitch` ×5、`CameraVectorWS` ×4、`Abs` ×4、`FeatureLevelSwitch` ×4、`QualitySwitch` ×4、`StaticBool` ×4、`Custom` ×3、`DDX` ×3、`DDY` ×3、`DotProduct` ×2、`VertexNormalWS` ×2、`Transform` ×2、`Floor` ×2、`WorldPosition` ×2、`Add` ×2、`AppendVector` ×2、`OneMinus` ×2、`TextureCoordinate` ×1、`LinearInterpolate` ×1、`TextureObject` ×1、`Max` ×1、`Distance` ×1、`Normalize` ×1、`ScalarParameter` ×1、`Subtract` ×1、`Clamp` ×1。
 
-关键参数：`Constant` = 0；`Constant` = 1；`ScalarParameter` 参数名 `Max Expensive Steps Debug Color`。
+关键参数：`Constant` = 0 ×5；`Constant` = 1 ×3；参数 `Max Expensive Steps Debug Color`。
 
 内部调用：`CameraDirectionVector`、`TransformToZVector`、`VectorLength`。
 

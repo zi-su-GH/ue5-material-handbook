@@ -36,8 +36,6 @@
 
 共 25 个节点：`FunctionOutput` ×8、`Multiply` ×8、`Constant2Vector` ×8、`FunctionInput` ×1。
 
-关键参数：`Constant2Vector` = (1.0, 0.0)；`Constant2Vector` = (-1.0, 0.0)；`Constant2Vector` = (0.0, 1.0)；`Constant2Vector` = (0.0, -1.0)；`Constant2Vector` = (0.5, 0.5)；`Constant2Vector` = (-0.5, -0.5)；`Constant2Vector` = (-0.5, 0.5)；`Constant2Vector` = (0.5, -0.5)。
-
 全部连线（上游 → 下游.引脚）：
 
 ```

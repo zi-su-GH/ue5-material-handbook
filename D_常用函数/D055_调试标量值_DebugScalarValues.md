@@ -32,7 +32,7 @@
 
 共 127 个节点：`Reroute` ×21、`Constant` ×15、`Multiply` ×14、`Add` ×12、`ComponentMask` ×7、`Divide` ×6、`If` ×5、`Clamp` ×5、`FunctionInput` ×4、`AppendVector` ×4、`Power` ×4、`Frac` ×4、`Ceil` ×4、`TextureSample` ×3、`Floor` ×3、`OneMinus` ×2、`Subtract` ×2、`Abs` ×2、`SphereMask` ×2、`MaterialFunctionCall` ×2、`Constant2Vector` ×2、`FunctionOutput` ×1、`LinearInterpolate` ×1、`TextureCoordinate` ×1、`Saturate` ×1。
 
-关键参数：`Constant` = 10；`Constant` = 128.5；`Constant` = 0；`Constant` = 1；`Constant` = -0.5；`Constant2Vector` = (2.0, 0.10000000149011612)；`Constant2Vector` = (128.0, 128.0)；`Constant` = 0.5。
+关键参数：`Constant` = 10 ×4；`Constant` = 128.5；`Constant` = 0 ×4；`Constant` = 1 ×4；`Constant` = -0.5；`Constant` = 0.5。
 
 内部调用：`ComputeMipLevel`、`TextureCropping`。
 

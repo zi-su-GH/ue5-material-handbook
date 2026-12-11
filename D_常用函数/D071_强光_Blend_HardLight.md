@@ -30,7 +30,7 @@ Overlay 的强化版，对比更狠。
 
 共 32 个节点：`ComponentMask` ×9、`Constant` ×4、`Multiply` ×4、`If` ×3、`OneMinus` ×3、`AppendVector` ×2、`FunctionInput` ×2、`TextureSample` ×2、`FunctionOutput` ×1、`Abs` ×1、`Add` ×1。
 
-关键参数：`Constant` = 0.5；`Constant` = 2；`Constant` = -0.5。
+关键参数：`Constant` = 0.5；`Constant` = 2 ×2；`Constant` = -0.5。
 
 纹理采样节点 2 个。
 

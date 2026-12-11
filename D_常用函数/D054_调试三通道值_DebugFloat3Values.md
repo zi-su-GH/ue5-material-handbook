@@ -34,7 +34,7 @@
 
 共 25 个节点：`MaterialFunctionCall` ×5、`FunctionInput` ×5、`Constant2Vector` ×3、`FunctionOutput` ×2、`ComponentMask` ×2、`Subtract` ×2、`AppendVector` ×2、`TextureCoordinate` ×1、`Multiply` ×1、`DotProduct` ×1、`Constant3Vector` ×1。
 
-关键参数：`Constant2Vector` = (1.0, 3.0)；`Constant2Vector` = (0.0, 1.0)；`Constant2Vector` = (0.0, 2.0)；`Constant3Vector` = (1, 1, 1)。
+关键参数：`Constant3Vector` = (1, 1, 1)。
 
 内部调用：`BreakOutFloat3Components`、`DebugScalarValues`、`TextureCropping`。
 

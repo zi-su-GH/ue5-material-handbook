@@ -30,7 +30,7 @@ Overlay 的柔化版，用纯白或纯黑当混合图时退化成常规叠加。
 
 共 32 个节点：`ComponentMask` ×9、`Multiply` ×4、`Constant` ×4、`If` ×3、`AppendVector` ×2、`FunctionInput` ×2、`TextureSample` ×2、`OneMinus` ×2、`Custom` ×2、`FunctionOutput` ×1、`Add` ×1。
 
-关键参数：`Constant` = 2；`Constant` = 0.5；`Constant` = -0.5。
+关键参数：`Constant` = 2 ×2；`Constant` = 0.5；`Constant` = -0.5。
 
 纹理采样节点 2 个。
 
