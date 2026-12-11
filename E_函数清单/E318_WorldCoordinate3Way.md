@@ -2,40 +2,49 @@
 
 > 路径 `/Engine/Functions/Engine_MaterialFunctions03/Texturing/WorldCoordinate3Way`
 > 目录 `Engine_MaterialFunctions03/Texturing` · 13 入 4 出 · 44 个内部节点
+> 菜单可见：true
 
 ## 1. 用途
 
-> 自动生成条目。引脚名已有，用途解读待补。
+Takes textures and projects them in world-space onto the surface.
 
-## 2. 引脚
+> 以上是引擎写在函数资产上的原文，实读。
 
-### 输入
+这个函数在材质函数菜单里可以直接拖出。
 
-| 引脚 | 类型 |
+## 2. 输入引脚（实读）
+
+「说明」列是引擎写的原文，没写的直接省掉，不编。引脚名、类型、默认值都实读。
+
+| 引脚 | 类型 | 默认 | 说明 |
+|---|---|---|---|
+| `XY Texture` | Texture2D | — | — |
+| `XZ Texture` | Texture2D | — | — |
+| `YZ Texture` | Texture2D | — | — |
+| `XY Scale` | Scalar | — | Scale of XY projected texture in world units |
+| `XZ Scale` | Scalar | — | Scale of XZ projected texture in world units |
+| `YZ Scale` | Scalar | — | Scale of YZ projected texture in world units |
+| `Blend Exponent Y Z` | Scalar | — | Sets the power for the blend between the sides. |
+| `Blend Mult Y Z` | Scalar | — | Multiplies the blend between the side projections |
+| `Blend Exponent X` | Scalar | — | Sets the power for the blend between the top and the sides. |
+| `Blend Mult X` | Scalar | — | Multiplies the blend between the top and the sides |
+| `Single Texture` | Static_Bool | — | When true, only uses the texture in the XY entry for all three projections. |
+| `Normal` | Vector3 | — | Brings the normal into the blend. |
+| `WorldPosition` | Vector3 | — | Optional input for altered World position coordinates |
+
+## 3. 输出引脚（实读）
+
+| 引脚 | 说明 |
 |---|---|
-| `XY Texture` | Texture2D |
-| `XZ Texture` | Texture2D |
-| `YZ Texture` | Texture2D |
-| `XY Scale` | Scalar |
-| `XZ Scale` | Scalar |
-| `YZ Scale` | Scalar |
-| `Blend Exponent Y Z` | Scalar |
-| `Blend Mult Y Z` | Scalar |
-| `Blend Exponent X` | Scalar |
-| `Blend Mult X` | Scalar |
-| `Single Texture` | Static_Bool |
-| `Normal` | Vector3 |
-| `WorldPosition` | Vector3 |
+| `XYZ Output` | 3 way blended texturing |
+| `XY` | XY Plane texturing |
+| `XZ` | XZ Plane Texturing |
+| `YZ` | YZ Plane Texturing |
 
-### 输出
+## 4. 内部构成
 
-| 引脚 |
-|---|
-| `XYZ Output` |
-| `XY` |
-| `XZ` |
-| `YZ` |
+内部节点 44 个；没有调用其它函数。
 
 ---
 
-*生成于 2026-12-09 · 待补*
+*引脚、默认值、描述、节点数实读于 UE 5.8.4 · 引擎原文*

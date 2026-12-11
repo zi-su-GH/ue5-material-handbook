@@ -2,30 +2,39 @@
 
 > 路径 `/Engine/Functions/Engine_MaterialFunctions02/WorldPositionOffset/Sprite`
 > 目录 `Engine_MaterialFunctions02/WorldPositionOffset` · 5 入 2 出 · 31 个内部节点
+> 菜单可见：true
 
 ## 1. 用途
 
-> 自动生成条目。引脚名已有，用途解读待补。
+Use this function within the world position offset input to align plane meshes with the screen at any location.
 
-## 2. 引脚
+> 以上是引擎写在函数资产上的原文，实读。
 
-### 输入
+这个函数在材质函数菜单里可以直接拖出。
 
-| 引脚 | 类型 |
+## 2. 输入引脚（实读）
+
+「说明」列是引擎写的原文，没写的直接省掉，不编。引脚名、类型、默认值都实读。
+
+| 引脚 | 类型 | 默认 | 说明 |
+|---|---|---|---|
+| `XY scale` | Vector2 | — | — |
+| `Center Location` | Vector3 | — | The world position of the center of the sprite |
+| `0-1 UVs` | Vector2 | — | The quad should supply uvs that are mapped from the 0 to 1 uv range. |
+| `OverridePivot` | Static_Bool | — | — |
+| `Normals (Optional)` | Vector3 | — | This is an optional input. The function will correctly transform your normals. |
+
+## 3. 输出引脚（实读）
+
+| 引脚 | 说明 |
 |---|---|
-| `XY scale` | Vector2 |
-| `Center Location` | Vector3 |
-| `0-1 UVs` | Vector2 |
-| `OverridePivot` | Static_Bool |
-| `Normals (Optional)` | Vector3 |
+| `World position offset` | Plug this into the world position offset input. Please note that world position is already subtracted from the output. |
+| `Normals` | This will output transformed tangent space normals. |
 
-### 输出
+## 4. 内部构成
 
-| 引脚 |
-|---|
-| `World position offset` |
-| `Normals` |
+内部节点 31 个；调用了 `BreakOutFloat2Components`、`ComponentPivotLocation`。
 
 ---
 
-*生成于 2026-12-09 · 待补*
+*引脚、默认值、描述、节点数实读于 UE 5.8.4 · 引擎原文*

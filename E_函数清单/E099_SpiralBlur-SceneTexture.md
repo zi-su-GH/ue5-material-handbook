@@ -2,32 +2,41 @@
 
 > 路径 `/Engine/Functions/Engine_MaterialFunctions01/Texturing/SpiralBlur-SceneTexture`
 > 目录 `Engine_MaterialFunctions01/Texturing` · 7 入 2 出 · 13 个内部节点
+> 菜单可见：true
 
 ## 1. 用途
 
-> 自动生成条目。引脚名已有，用途解读待补。
+Performs a Spiral Blur with controllable number of steps and offests.
 
-## 2. 引脚
+> 以上是引擎写在函数资产上的原文，实读。
 
-### 输入
+这个函数在材质函数菜单里可以直接拖出。
 
-| 引脚 | 类型 |
+## 2. 输入引脚（实读）
+
+「说明」列是引擎写的原文，没写的直接省掉，不编。引脚名、类型、默认值都实读。
+
+| 引脚 | 类型 | 默认 | 说明 |
+|---|---|---|---|
+| `Distance` | Scalar | — | Total Distance of Blur in UV Space |
+| `Distance Steps` | Scalar | — | Number of steps along distance |
+| `Radial Steps` | Scalar | — | Number of radial steps to perform |
+| `Radial Offset` | Scalar | — | Number of radial steps to perform |
+| `TempAA Radial Blur` | Scalar | — | Number of radial steps to perform |
+| `TempAA Distance Blur` | Scalar | — | Number of radial steps to perform |
+| `Distance Mask` | Scalar | — | Supply a mask for objects closer to the surface to receive less blur |
+
+## 3. 输出引脚（实读）
+
+| 引脚 | 说明 |
 |---|---|
-| `Distance` | Scalar |
-| `Distance Steps` | Scalar |
-| `Radial Steps` | Scalar |
-| `Radial Offset` | Scalar |
-| `TempAA Radial Blur` | Scalar |
-| `TempAA Distance Blur` | Scalar |
-| `Distance Mask` | Scalar |
+| `Result` | — |
+| `SceneColor clamp to 0` | You will need to hook this up to your opacity chain for the scenetexture to work. Since it has been clamped to 0 you should simply Add this to the rest of your opacity chain |
 
-### 输出
+## 4. 内部构成
 
-| 引脚 |
-|---|
-| `Result` |
-| `SceneColor clamp to 0` |
+内部节点 13 个；没有调用其它函数。
 
 ---
 
-*生成于 2026-12-09 · 待补*
+*引脚、默认值、描述、节点数实读于 UE 5.8.4 · 引擎原文*

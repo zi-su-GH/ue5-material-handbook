@@ -2,34 +2,43 @@
 
 > 路径 `/Engine/Functions/Engine_MaterialFunctions02/WorldPositionOffset/GenerateASpline`
 > 目录 `Engine_MaterialFunctions02/WorldPositionOffset` · 6 入 5 出 · 64 个内部节点
+> 菜单可见：true
 
 ## 1. 用途
 
-> 自动生成条目。引脚名已有，用途解读待补。
+Generate a Catmull-Rom spline.
 
-## 2. 引脚
+> 以上是引擎写在函数资产上的原文，实读。
 
-### 输入
+这个函数在材质函数菜单里可以直接拖出。
 
-| 引脚 | 类型 |
+## 2. 输入引脚（实读）
+
+「说明」列是引擎写的原文，没写的直接省掉，不编。引脚名、类型、默认值都实读。
+
+| 引脚 | 类型 | 默认 | 说明 |
+|---|---|---|---|
+| `t` | Scalar | — | Spline sample position. (0-1) |
+| `P0` | Vector3 | — | Tangent handle 1 |
+| `P1` | Vector3 | — | Control point 1 |
+| `P2` | Vector3 | — | Control point 2 |
+| `P3` | Vector3 | — | Tangent Handle 2 |
+| `Normal/Bi-Normal Cross product vector` | Vector3 | — | The default value is object orientation. |
+
+## 3. 输出引脚（实读）
+
+| 引脚 | 说明 |
 |---|---|
-| `t` | Scalar |
-| `P0` | Vector3 |
-| `P1` | Vector3 |
-| `P2` | Vector3 |
-| `P3` | Vector3 |
-| `Normal/Bi-Normal Cross product vector` | Vector3 |
+| `UnnormalizedTangent` | — |
+| `T position` | A world position sampled at t. |
+| `T Tangent` | Vector down the length of the spline. |
+| `T Bi-normal` | — |
+| `T Normal` | — |
 
-### 输出
+## 4. 内部构成
 
-| 引脚 |
-|---|
-| `UnnormalizedTangent` |
-| `T position` |
-| `T Tangent` |
-| `T Bi-normal` |
-| `T Normal` |
+内部节点 64 个；没有调用其它函数。
 
 ---
 
-*生成于 2026-12-09 · 待补*
+*引脚、默认值、描述、节点数实读于 UE 5.8.4 · 引擎原文*

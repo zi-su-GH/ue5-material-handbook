@@ -2,30 +2,39 @@
 
 > 路径 `/Engine/Functions/Engine_MaterialFunctions01/ImageAdjustment/UnSharpMaskTexture`
 > 目录 `Engine_MaterialFunctions01/ImageAdjustment` · 6 入 1 出 · 43 个内部节点
+> 菜单可见：true
 
 ## 1. 用途
 
-> 自动生成条目。引脚名已有，用途解读待补。
+Performs a high pass type operation on an input texture object. This filters out low frequency information.
 
-## 2. 引脚
+> 以上是引擎写在函数资产上的原文，实读。
 
-### 输入
+这个函数在材质函数菜单里可以直接拖出。
 
-| 引脚 | 类型 |
+## 2. 输入引脚（实读）
+
+「说明」列是引擎写的原文，没写的直接省掉，不编。引脚名、类型、默认值都实读。
+
+| 引脚 | 类型 | 默认 | 说明 |
+|---|---|---|---|
+| `Texture Object` | Texture2D | — | — |
+| `UVs` | Vector2 | — | — |
+| `Amount` | Scalar | — | — |
+| `Sample Offset` | Scalar | — | The width of the unsharp mask offset in texels. |
+| `High Quality` | Static_Bool | — | When set to true, performs 8 sample instead of 4 to perform an average. Set to False by default. |
+| `TextureSize` | Scalar | — | Size of Texture. This overrides the derived texture size which often does not work for parameters. |
+
+## 3. 输出引脚（实读）
+
+| 引脚 | 说明 |
 |---|---|
-| `Texture Object` | Texture2D |
-| `UVs` | Vector2 |
-| `Amount` | Scalar |
-| `Sample Offset` | Scalar |
-| `High Quality` | Static_Bool |
-| `TextureSize` | Scalar |
+| `Result` | The high pass result. |
 
-### 输出
+## 4. 内部构成
 
-| 引脚 |
-|---|
-| `Result` |
+内部节点 43 个；调用了 `BlurSampleOffsets`。
 
 ---
 
-*生成于 2026-12-09 · 待补*
+*引脚、默认值、描述、节点数实读于 UE 5.8.4 · 引擎原文*

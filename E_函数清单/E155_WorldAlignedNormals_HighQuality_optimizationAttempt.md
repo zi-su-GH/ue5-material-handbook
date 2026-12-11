@@ -2,40 +2,49 @@
 
 > 路径 `/Engine/Functions/Engine_MaterialFunctions02/WorldAlignedNormals_HighQuality_optimizationAttempt`
 > 目录 `Engine_MaterialFunctions02` · 7 入 10 出 · 119 个内部节点
+> 菜单可见：false
 
 ## 1. 用途
 
-> 自动生成条目。引脚名已有，用途解读待补。
+Applies normal maps to objects and correctly orients them. See WorldAlignedTexture_Complex for a more thorough implementation.  This version of world aligned normals is ~20 instructions more. The Normals are in worldspace by default. Transform them from world to tangent.
 
-## 2. 引脚
+> 以上是引擎写在函数资产上的原文，实读。
 
-### 输入
+`expose_to_library = false`，菜单里不出现，只能在别的函数内部调用。
 
-| 引脚 | 类型 |
+## 2. 输入引脚（实读）
+
+「说明」列是引擎写的原文，没写的直接省掉，不编。引脚名、类型、默认值都实读。
+
+| 引脚 | 类型 | 默认 | 说明 |
+|---|---|---|---|
+| `Texture` | Texture2D | — | — |
+| `Negative World Position Divisor` | Vector3 | — | All inputs need to be negative. For example: (-512,-256,-1024) |
+| `World Position` | Vector3 | — | — |
+| `Z lerp Alpha` | Scalar | — | — |
+| `WorldNormal` | Vector3 | — | All inputs need to be negative. For example: (-512,-256,-1024) |
+| `X lerp alpha` | Scalar | — | — |
+| `Optimize (See Comment)` | Static_Bool | — | To use this feature the UV outputs from this node must be connected to the custom uv material pins. This will move the most expensive operations out of the pixel shader and into the vertex shader which should be more cost effective in most cases. |
+
+## 3. 输出引脚（实读）
+
+| 引脚 | 说明 |
 |---|---|
-| `Texture` | Texture2D |
-| `Negative World Position Divisor` | Vector3 |
-| `World Position` | Vector3 |
-| `Z lerp Alpha` | Scalar |
-| `WorldNormal` | Vector3 |
-| `X lerp alpha` | Scalar |
-| `Optimize (See Comment)` | Static_Bool |
+| `World Space Normals XYZ` | — |
+| `XY Flat Top Projection World Space Normals` | — |
+| `XY Projection World Space Normals` | — |
+| `Z Projection World Space Normals` | — |
+| `UV2` | If the optimized version is being used this output must be plugged into custom uv 2. |
+| `UV3` | If the optimized version is being used this output must be plugged into custom uv 3. |
+| `UV4` | If the optimized version is being used this output must be plugged into custom uv 4. |
+| `UV5` | If the optimized version is being used this output must be plugged into custom uv 5. |
+| `UV6` | If the optimized version is being used this output must be plugged into custom uv 6. |
+| `UV7` | If the optimized version is being used this output must be plugged into custom uv 7. |
 
-### 输出
+## 4. 内部构成
 
-| 引脚 |
-|---|
-| `World Space Normals XYZ` |
-| `XY Flat Top Projection World Space Normals` |
-| `XY Projection World Space Normals` |
-| `Z Projection World Space Normals` |
-| `UV2` |
-| `UV3` |
-| `UV4` |
-| `UV5` |
-| `UV6` |
-| `UV7` |
+内部节点 119 个；调用了 `BreakOutFloat2Components`、`BreakOutFloat3Components`、`CheapContrast`、`CreateThirdOrthogonalVector`、`MakeFloat3`、`Transform3x3Matrix`。
 
 ---
 
-*生成于 2026-12-09 · 待补*
+*引脚、默认值、描述、节点数实读于 UE 5.8.4 · 引擎原文*

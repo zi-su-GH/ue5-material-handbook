@@ -2,22 +2,27 @@
 
 > 路径 `/Engine/Functions/Engine_MaterialFunctions03/Texturing/LocalSpaceSurfaceMirroring`
 > 目录 `Engine_MaterialFunctions03/Texturing` · 3 入 3 出 · 19 个内部节点
+> 菜单可见：false
 
 ## 1. 用途
 
-> 自动生成条目。引脚名已有，用途解读待补。
+Generates mask results based on the local orientation of surfaces.  Useful for mirroring texture information based on the object's topology.
 
-## 2. 引脚
+> 以上是引擎写在函数资产上的原文，实读。
 
-### 输入
+`expose_to_library = false`，菜单里不出现，只能在别的函数内部调用。
 
-| 引脚 | 类型 |
-|---|---|
-| `In` | Scalar |
-| `Use NormalMap` | Static_Bool |
-| `Normal Map` | Vector3 |
+## 2. 输入引脚（实读）
 
-### 输出
+「说明」列是引擎写的原文，没写的直接省掉，不编。引脚名、类型、默认值都实读。
+
+| 引脚 | 类型 | 默认 | 说明 |
+|---|---|---|---|
+| `In` | Scalar | — | Biases the mask results. |
+| `Use NormalMap` | Static_Bool | — | Use texture-based normals instead of surface normals. |
+| `Normal Map` | Vector3 | — | Normal input for surface calculation |
+
+## 3. 输出引脚（实读）
 
 | 引脚 |
 |---|
@@ -25,6 +30,10 @@
 | `Local Y` |
 | `Local Z` |
 
+## 4. 内部构成
+
+内部节点 19 个；没有调用其它函数。
+
 ---
 
-*生成于 2026-12-09 · 待补*
+*引脚、默认值、描述、节点数实读于 UE 5.8.4 · 引擎原文*

@@ -2,28 +2,37 @@
 
 > 路径 `/Engine/Functions/Engine_MaterialFunctions02/WorldPositionOffset/CameraOffset`
 > 目录 `Engine_MaterialFunctions02/WorldPositionOffset` · 3 入 2 出 · 15 个内部节点
+> 菜单可见：true
 
 ## 1. 用途
 
-> 自动生成条目。引脚名已有，用途解读待补。
+Offset objects in the direction of the camera to either make them appear in front or behind other objects.
 
-## 2. 引脚
+> 以上是引擎写在函数资产上的原文，实读。
 
-### 输入
+这个函数在材质函数菜单里可以直接拖出。
 
-| 引脚 | 类型 |
+## 2. 输入引脚（实读）
+
+「说明」列是引擎写的原文，没写的直接省掉，不编。引脚名、类型、默认值都实读。
+
+| 引脚 | 类型 | 默认 | 说明 |
+|---|---|---|---|
+| `Offset Amount` | Scalar | — | Enter a negative or positive number to offset your model in the direction of the camera. Note that positive values will bring the model closer to the camera and cause rendering errors if the mesh greatly exceeds the models bounding box. |
+| `Clamp Padding` | Scalar | — | Amount of padding to prevent the clamped version of the offset value from clipping into the camera. |
+| `World Position` | Vector3 | — | Enter the model's vertex world position. Default Value = World Position. (Note: this used to default to actor position but world position is more useful and mimics the particle effects camera offset.) |
+
+## 3. 输出引脚（实读）
+
+| 引脚 | 说明 |
 |---|---|
-| `Offset Amount` | Scalar |
-| `Clamp Padding` | Scalar |
-| `World Position` | Vector3 |
+| `Clamped Camera Offset` | Camera offset clamped to avoid early camera intersections. Adjust the padding to change the amount of space reserved to avoid camera intersections. |
+| `Camera Offset` | Either add this value to other world position offset code or enter it directily intro the world position offset master material nub to offset your mesh. |
 
-### 输出
+## 4. 内部构成
 
-| 引脚 |
-|---|
-| `Clamped Camera Offset` |
-| `Camera Offset` |
+内部节点 15 个；没有调用其它函数。
 
 ---
 
-*生成于 2026-12-09 · 待补*
+*引脚、默认值、描述、节点数实读于 UE 5.8.4 · 引擎原文*

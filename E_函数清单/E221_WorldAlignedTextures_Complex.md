@@ -2,58 +2,67 @@
 
 > 路径 `/Engine/Functions/Engine_MaterialFunctions02/Texturing/WorldAlignedTextures_Complex`
 > 目录 `Engine_MaterialFunctions02/Texturing` · 19 入 16 出 · 136 个内部节点
+> 菜单可见：true
 
 ## 1. 用途
 
-> 自动生成条目。引脚名已有，用途解读待补。
+Tiles a texture in worldspace
 
-## 2. 引脚
+> 以上是引擎写在函数资产上的原文，实读。
 
-### 输入
+这个函数在材质函数菜单里可以直接拖出。
 
-| 引脚 | 类型 |
+## 2. 输入引脚（实读）
+
+「说明」列是引擎写的原文，没写的直接省掉，不编。引脚名、类型、默认值都实读。
+
+| 引脚 | 类型 | 默认 | 说明 |
+|---|---|---|---|
+| `Diffuse Texture Object` | Texture2D | — | — |
+| `Spec Texture Object` | Texture2D | — | The spec texture is unpacked as Red channel = specular, Green channel = Roughness, Blue Channel = Metallic when referencing the Material Attribute outputs. |
+| `TextureSize` | Vector3 | — | Size of texture in worldspace units |
+| `Texture Size Z projection` | Vector3 | — | Size of texture in worldspace units |
+| `Use seperate settings for Z projection` | Static_Bool | — | — |
+| `Use seperate texture for Z projection` | Static_Bool | — | — |
+| `Z Plane Diffuse Texture Object` | Texture2D | — | — |
+| `Z Plane Spec Texture Object` | Texture2D | — | The spec texture is unpacked as Red channel = specular, Green channel = Roughness, Blue Channel = Metallic when referencing the Material Attribute outputs. |
+| `ProjectionTransitionContrast` | Scalar | — | — |
+| `Use Texture Alpha Heightmap to Refine the Transistion` | Static_Bool | — | Defaults to false. |
+| `HeightLerpTransitionContrast` | Scalar | — | — |
+| `PickTheDiffuseHeightChannel` | Static_Bool | — | Default = False |
+| `TheDiffuseHeightChannel` | Vector4 | — | (If pick the diffuse height channel == true)  (1,0,0,0) will use the diffuse red channel as the height map. (0,1,0,0) will use the green channel etc. |
+| `NormalTextureObject` | Texture2D | — | — |
+| `World Space Normals` | Static_Bool | — | This switch defaults to true. If left true ensure that tangent space normals is turned off in the shaders properties panel. |
+| `Export Float 4 Diffuse` | Static_Bool | — | Default = False |
+| `Export Float 4 Spec` | Static_Bool | — | Default = False |
+| `WorldPosition` | Vector3 | — | — |
+| `World Space Normal` | Vector3 | — | — |
+
+## 3. 输出引脚（实读）
+
+| 引脚 | 说明 |
 |---|---|
-| `Diffuse Texture Object` | Texture2D |
-| `Spec Texture Object` | Texture2D |
-| `TextureSize` | Vector3 |
-| `Texture Size Z projection` | Vector3 |
-| `Use seperate settings for Z projection` | Static_Bool |
-| `Use seperate texture for Z projection` | Static_Bool |
-| `Z Plane Diffuse Texture Object` | Texture2D |
-| `Z Plane Spec Texture Object` | Texture2D |
-| `ProjectionTransitionContrast` | Scalar |
-| `Use Texture Alpha Heightmap to Refine the Transistion` | Static_Bool |
-| `HeightLerpTransitionContrast` | Scalar |
-| `PickTheDiffuseHeightChannel` | Static_Bool |
-| `TheDiffuseHeightChannel` | Vector4 |
-| `NormalTextureObject` | Texture2D |
-| `World Space Normals` | Static_Bool |
-| `Export Float 4 Diffuse` | Static_Bool |
-| `Export Float 4 Spec` | Static_Bool |
-| `WorldPosition` | Vector3 |
-| `World Space Normal` | Vector3 |
+| `XYZ Diffuse Texture` | — |
+| `XY Diffuse Texture` | — |
+| `Z Diffuse Texture` | — |
+| `-------------------------- ` | — |
+| `XYZ Spec` | — |
+| `XY Spec` | — |
+| `Z Spec` | — |
+| ` --------------------------` | — |
+| `Normal XYZ Texture` | — |
+| `Normal XYZ Flat Top` | — |
+| `Normal XY Texture` | — |
+| `Normal Z Texture` | — |
+| `  --------------------------` | — |
+| `XYZ Mat Attributes - See Tooltip` | The spec texture is unpacked as Red channel = specular, Green channel = Roughness, Blue Channel = Metallic. Diffuse alpha is in the opacity output if export float 4 is set to true. |
+| `XY Mat Attributes - See Tooltip` | The spec texture is unpacked as Red channel = specular, Green channel = Roughness, Blue Channel = Metallic. Diffuse alpha is in the opacity output if export float 4 is set to true. |
+| `Z Mat Attributes - See Tooltip` | The spec texture is unpacked as Red channel = specular, Green channel = Roughness, Blue Channel = Metallic. Diffuse alpha is in the opacity output if export float 4 is set to true. |
 
-### 输出
+## 4. 内部构成
 
-| 引脚 |
-|---|
-| `XYZ Diffuse Texture` |
-| `XY Diffuse Texture` |
-| `Z Diffuse Texture` |
-| `-------------------------- ` |
-| `XYZ Spec` |
-| `XY Spec` |
-| `Z Spec` |
-| ` --------------------------` |
-| `Normal XYZ Texture` |
-| `Normal XYZ Flat Top` |
-| `Normal XY Texture` |
-| `Normal Z Texture` |
-| `  --------------------------` |
-| `XYZ Mat Attributes - See Tooltip` |
-| `XY Mat Attributes - See Tooltip` |
-| `Z Mat Attributes - See Tooltip` |
+内部节点 136 个；调用了 `BreakOutFloat3Components`、`CheapContrast`、`HeightLerpWithTwoHeightMaps`、`WorldAlignedNormals_HighQuality`。
 
 ---
 
-*生成于 2026-12-09 · 待补*
+*引脚、默认值、描述、节点数实读于 UE 5.8.4 · 引擎原文*

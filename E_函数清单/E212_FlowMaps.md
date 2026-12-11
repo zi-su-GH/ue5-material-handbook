@@ -2,37 +2,46 @@
 
 > 路径 `/Engine/Functions/Engine_MaterialFunctions02/Texturing/Flowmaps`
 > 目录 `Engine_MaterialFunctions02/Texturing` · 9 入 5 出 · 93 个内部节点
+> 菜单可见：true
 
 ## 1. 用途
 
-> 自动生成条目。引脚名已有，用途解读待补。
+Pushes the Diffuse and Normal textures along the flow map vectors. See Material'/Engine/Functions/Engine_MaterialFunctions02/ExampleContent/FlowMaps.FlowMaps' for setting suggestions or additional techniques.
 
-## 2. 引脚
+> 以上是引擎写在函数资产上的原文，实读。
 
-### 输入
+这个函数在材质函数菜单里可以直接拖出。
 
-| 引脚 | 类型 |
+## 2. 输入引脚（实读）
+
+「说明」列是引擎写的原文，没写的直接省掉，不编。引脚名、类型、默认值都实读。
+
+| 引脚 | 类型 | 默认 | 说明 |
+|---|---|---|---|
+| `Diffuse` | Texture2D | — | This can be any texture not just a diffuse map. The rgb and alpha values are returned. |
+| `Normal Map` | Texture2D | — | — |
+| `Flow Vector Map (see tooltip)` | Vector2 | — | Flow direction from -1 to 1. Modulating the flowmap with a macro noise texture may help reduce tiling artifacts. Please note: There is a discrepancy between 3DS Max/Mayas representation of uvs and Unreals. The green channel is inverted. If the provided Photoshop action is used to generate the flow vector maps then this inversion will be corrected. Also note that any textures used as flow maps should have sRGB in the texture properties window disabled. Using low resolution textures with vector displacement texture compression enabled is preferable. |
+| `UV texture 2 offset` | Vector2 | — | — |
+| `Time (see tooltip)` | Scalar | — | Adding a large scale noise map to time will help offset any tiling artifacts. |
+| `UVs` | Vector2 | — | — |
+| `useMipLevel` | Static_Bool | — | — |
+| `Texture Size` | Vector2 | — | Input the diffuse or normal maps XY Size. (1024x1024 for example) |
+| `Texture Mip Bias` | Scalar | — | Numbers larger than one will make your diffuse and normal texture maps textures blurry. This is useful for shorelines. |
+
+## 3. 输出引脚（实读）
+
+| 引脚 | 说明 |
 |---|---|
-| `Diffuse` | Texture2D |
-| `Normal Map` | Texture2D |
-| `Flow Vector Map (see tooltip)` | Vector2 |
-| `UV texture 2 offset` | Vector2 |
-| `Time (see tooltip)` | Scalar |
-| `UVs` | Vector2 |
-| `useMipLevel` | Static_Bool |
-| `Texture Size` | Vector2 |
-| `Texture Mip Bias` | Scalar |
+| `Diffuse` | — |
+| `Diffuse Alpha` | — |
+| `Normal` | — |
+| `Distortion` | R= amount of distortion for lerp sample A. G= distortion amount for Lerp input B.  B= Lerp Alpha. A= Lerped Distortion amounts. This is useful for modulating normals by the amount of movement that occurs in the texture. I.e. Lerp ((0,0,1), (This nodes normal output), (This nodes distortions alpha channel)) to only display the normals where the waves are currently highest. |
+| `UVs` | R= amount of distortion for lerp sample A. G= distortion amount for Lerp input B.  B= Lerp Alpha. A= Lerped Distortion amounts. This is useful for modulating normals by the amount of movement that occurs in the texture. I.e. Lerp ((0,0,1), (This nodes normal output), (This nodes distortions alpha channel)) to only display the normals where the waves are currently highest. |
 
-### 输出
+## 4. 内部构成
 
-| 引脚 |
-|---|
-| `Diffuse` |
-| `Diffuse Alpha` |
-| `Normal` |
-| `Distortion` |
-| `UVs` |
+内部节点 93 个；调用了 `AddComponents`、`BlendAngleCorrectedNormals`、`ComputeMipLevel`、`LinearSine`、`MakeVectorsOrthogonal`、`TimeWithSpeedVariable`、`Transform3x3Matrix`。
 
 ---
 
-*生成于 2026-12-09 · 待补*
+*引脚、默认值、描述、节点数实读于 UE 5.8.4 · 引擎原文*

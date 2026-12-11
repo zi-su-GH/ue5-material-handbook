@@ -64,28 +64,31 @@ E_BODY = """# {no} · {name}
 
 > 路径 `{pkg}`
 > 目录 `{dir}` · {nin} 入 {nout} 出 · {nodes} 个内部节点
+> 菜单可见：{expose}
 
 ## 1. 用途
 
-> 自动生成条目。引脚名已有，用途解读待补。
+{purpose}
 
-## 2. 引脚
+{entry}
 
-### 输入
+## 2. 输入引脚（实读）
 
-| 引脚 | 类型 |
-|---|---|
+{note}
+
 {inputs}
 
-### 输出
+## 3. 输出引脚（实读）
 
-| 引脚 |
-|---|
 {outputs}
+
+## 4. 内部构成
+
+{structure}
 
 ---
 
-*生成于 2026-12-09 · 待补*
+*引脚、默认值、描述、节点数实读于 UE 5.8.4 · {src}*
 """
 
 
@@ -278,6 +281,77 @@ def structure_section(nodes, calls, notes):
     return text
 
 
+
+def e_inputs_table(ins):
+    rows = [x for x in ins if not x["n"].startswith("---")]
+    if not rows:
+        return "无输入引脚。"
+    has_desc = any((x["x"] or "").strip() for x in rows)
+    head = "| 引脚 | 类型 | 默认 |" + (" 说明 |" if has_desc else "")
+    sep = "|---|---|---|" + ("---|" if has_desc else "")
+    out = [head, sep]
+    for x in rows:
+        t = TYPE_MAP.get(x["t"], x["t"].title())
+        no_default = t in ("Texture2D", "Texture2DArray", "TextureCube", "VolumeTexture",
+                           "MaterialAttributes", "SparseVolumeTexture")
+        d = "—" if no_default else fmt_default(x["d"])
+        row = f"| `{x['n']}` | {t} | {d} |"
+        if has_desc:
+            row += f" {escape(x['x']) or '—'} |"
+        out.append(row)
+    return "\n".join(out)
+
+
+def e_outputs_table(outs):
+    if not outs:
+        return "无输出引脚。"
+    has_desc = any((x["x"] or "").strip() for x in outs)
+    head = "| 引脚 |" + (" 说明 |" if has_desc else "")
+    sep = "|---|" + ("---|" if has_desc else "")
+    out = [head, sep]
+    for x in outs:
+        row = f"| `{x['n']}` |"
+        if has_desc:
+            row += f" {escape(x['x']) or '—'} |"
+        out.append(row)
+    return "\n".join(out)
+
+
+def e_purpose(r, indeg):
+    """有引擎描述就用原文；没有就只陈述能确认的事实，不猜用途。"""
+    desc = (r["desc"] or "").strip()
+    ins = [x["n"] for x in r["inputs"] if not x["n"].startswith("---")]
+    outs = [x["n"] for x in r["outputs"]]
+    calls = sorted(set(r["calls"]))
+    if desc:
+        return escape(desc) + "\n\n> 以上是引擎写在函数资产上的原文，实读。", "引擎原文"
+
+    def listing(names, limit=6):
+        if not names:
+            return ""
+        shown = "、".join("`" + x + "`" for x in names[:limit])
+        return "（" + shown + (" 等" if len(names) > limit else "") + "）"
+
+    call_txt = ""
+    if calls:
+        shown = "、".join("`" + c + "`" for c in calls[:5])
+        call_txt = "，调用了 " + shown + (" 等" if len(calls) > 5 else "")
+    users = sorted({x["name"] for x in rows_all if r["name"] in x["calls"]})
+    user_txt = ""
+    if users:
+        shown = "、".join("`" + u + "`" for u in users[:5])
+        user_txt = ("它被 " + str(len(users)) + " 个函数调用：" + shown
+                    + (" 等" if len(users) > 5 else "") + "。")
+    else:
+        user_txt = "没有别的 Engine 函数调用它，是给材质直接用的入口。"
+    text = ("引擎没给这个函数写描述。能确认的是：它接收 "
+            + str(len(ins)) + " 个输入" + listing(ins)
+            + "，输出 " + str(len(outs)) + " 个" + listing(outs)
+            + "，内部 " + str(r["nodes"]) + " 个节点" + call_txt
+            + "。" + user_txt + "用途要看调用它的材质，这里不猜。")
+    return text, "按结构陈述"
+
+
 def fill_auto(path, mapping):
     if not os.path.exists(path):
         return None
@@ -296,6 +370,8 @@ def main():
     sel = load("mf_d_select.json")
     gpath = os.path.join(DATA, "mf_graph.json")
     graph = json.load(open(gpath, encoding="utf-8")) if os.path.exists(gpath) else {}
+    global rows_all
+    rows_all = list(rows.values())
 
     # 编号稳定：已有条目沿用 mf_d_order.json 里的号，新增条目追加到最大号之后。
     # 不按排序 enumerate，否则插进一个新名字会把后面所有编号总体后移、全部链接失效。
@@ -310,10 +386,15 @@ def main():
     json.dump(dict(sorted(order.items(), key=lambda x: x[1])),
               open(order_path, "w", encoding="utf-8"), ensure_ascii=False, indent=0)
 
+    indeg = {}
+    for rr in rows.values():
+        for c in set(rr["calls"]):
+            indeg[c] = indeg.get(c, 0) + 1
     d_names = sorted(sel["names"], key=lambda n: order[n])
     dset = set(d_names)
-    e_names = sorted([n for n in rows if n not in dset],
-                     key=lambda n: (dir_of(rows[n]["pkg"]), n))
+    eorder_path = os.path.join(DATA, "mf_e_order.json")
+    eorder = json.load(open(eorder_path, encoding="utf-8")) if os.path.exists(eorder_path) else {}
+    e_names = sorted([n for n in eorder if n in rows and n not in dset], key=lambda n: eorder[n])
 
     try:
         sys.path.insert(0, DATA)
@@ -354,20 +435,29 @@ def main():
                       f"{len(ins)}/{len(r['outputs'])} | {r['nodes']} | `{dir_of(r['pkg'])}` |")
 
     e_rows = ["| 编号 | 函数 | 入/出 | 目录 |", "|---|---|---|---|"]
+    note = ("「说明」列是引擎写的原文，没写的直接省掉，不编。"
+            "引脚名、类型、默认值都实读。")
     for i, n in enumerate(e_names, 1):
         r = rows[n]
-        no = f"E{i:03d}"
+        no = eorder[n]
         fname = f"{no}_{n}.md"
         path = os.path.join(E_DIR, fname)
         ins = real_inputs(r)
-        if not os.path.exists(path):
-            it = "\n".join(f"| `{x['n']}` | {TYPE_MAP.get(x['t'], x['t'].title())} |" for x in ins) or "| 无 | — |"
-            ot = "\n".join(f"| `{x['n']}` |" for x in r["outputs"]) or "| 无 |"
-            body = E_BODY.format(no=no, name=n, pkg=r["pkg"], dir=dir_of(r["pkg"]),
-                                 nin=len(ins), nout=len(r["outputs"]), nodes=r["nodes"],
-                                 inputs=it, outputs=ot)
-            open(path, "w", encoding="utf-8", newline="").write(body)
-            written_e += 1
+        purpose, src = e_purpose(r, indeg)
+        entry = ("这个函数在材质函数菜单里可以直接拖出。" if r["expose"] else
+                 "`expose_to_library = false`，菜单里不出现，只能在别的函数内部调用。")
+        calls = sorted(set(r["calls"]))
+        structure = f"内部节点 {r['nodes']} 个；" + (
+            "调用了 " + "、".join(f"`{c}`" for c in calls) + "。" if calls else "没有调用其它函数。")
+        body = E_BODY.format(no=no, name=n, pkg=r["pkg"], dir=dir_of(r["pkg"]),
+                             nin=len(ins), nout=len(r["outputs"]), nodes=r["nodes"],
+                             expose=str(bool(r["expose"])).lower(),
+                             purpose=purpose, entry=entry, note=note,
+                             inputs=e_inputs_table(r["inputs"]),
+                             outputs=e_outputs_table(r["outputs"]),
+                             structure=structure, src=src)
+        open(path, "w", encoding="utf-8", newline="").write(body)
+        written_e += 1
         e_rows.append(f"| [{no}](../E_函数清单/{fname}) | `{n}` | "
                       f"{len(ins)}/{len(r['outputs'])} | `{dir_of(r['pkg'])}` |")
 
